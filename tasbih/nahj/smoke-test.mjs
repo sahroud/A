@@ -26,8 +26,8 @@ try {
   await page.waitForFunction(() => document.querySelector('#nahjContent')?.innerText.includes('فهرست حکمت‌ها'));
   assert.equal(await page.locator('#nahjNumber option').count(), 481, 'Wisdom selector should contain All + 480 wisdom entries');
   assert.equal(await page.locator('#nahjContent button').count(), 480, 'Expected all 480 wisdom entries');
-  assert.match(await page.locator('#nahjStatus').innerText(), /هنوز در حال مقابله/);
-  assert.match(await page.locator('#nahjContent').innerText(), /خطبه/);
+  assert.match(await page.locator('#nahjStatus').innerText(), /فهرست داخلی آزمایشی آماده/);
+  assert.doesNotMatch(await page.locator('#nahjContent').innerText(), /خطبه اول|نامه اول/, 'Wisdom list must not contain sermons or letters');
   assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > window.innerWidth), false, 'Mobile layout should not overflow horizontally');
 
   await page.locator('#nahjNumber').selectOption('1');
