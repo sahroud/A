@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T09:20:51.314Z",
+  "generatedAt": "2026-12-02T09:22:01.561Z",
   "status": "extracted_pending_human_review",
   "source": "https://persianquran.com/hadis/nahj/hikmat/",
   "translator": "استاد شیخ حسین انصاریان",
@@ -7,11 +7,40 @@
   "pagesChecked": 24,
   "records": 480,
   "segments": 480,
+  "recordsMissingArabic": [
+    {
+      "number": 438,
+      "repeatNote": "- وَ قالَ عَلَيْهِ السَّلامُ: - النّاسُ اَعْداءُ ما جَهِلُوا. و آن حضرت فرمود: مردم دشمن آن چیزی‌ هستند که نمی‌ دانند. (تکرار شماره ۱۷۲"
+    },
+    {
+      "number": 462,
+      "repeatNote": "- وَ قالَ عَلَيْهِ السَّلامُ: - رُبَّ مَفْتُون بِحُسْنِ الْقَوْلِ فيهِ. و آن حضرت فرمود: چه بسا آدمی‌ با ستایشی‌ که از او شود فریب خورد. (تکرار شماره ۱۶)"
+    },
+    {
+      "number": 477,
+      "repeatNote": "- وَ قالَ عَلَيْهِ السَّلامُ: - اَشَدُّ الذُّنُوبِ مَا اسْتَخَفَّ بِهِ صاحِبُهُ. و آن حضرت فرمود: سخت ترین گناهان گناهی‌ است که گنهکار آن را ناچیز بشمارد.(تکرار شماره ۳۴۸)"
+    }
+  ],
   "unresolvedTranslations": [
     {
       "number": 260,
       "repeatNote": null,
       "sourceNote": "- وَ قَدْ مَضى هذَا الْكَلامُ فيما تَقَدَّمَ، اِلاّ اَنَّ فيهِ ههُنا زِيادَةً"
+    },
+    {
+      "number": 438,
+      "repeatNote": "- وَ قالَ عَلَيْهِ السَّلامُ: - النّاسُ اَعْداءُ ما جَهِلُوا. و آن حضرت فرمود: مردم دشمن آن چیزی‌ هستند که نمی‌ دانند. (تکرار شماره ۱۷۲",
+      "sourceNote": null
+    },
+    {
+      "number": 462,
+      "repeatNote": "- وَ قالَ عَلَيْهِ السَّلامُ: - رُبَّ مَفْتُون بِحُسْنِ الْقَوْلِ فيهِ. و آن حضرت فرمود: چه بسا آدمی‌ با ستایشی‌ که از او شود فریب خورد. (تکرار شماره ۱۶)",
+      "sourceNote": null
+    },
+    {
+      "number": 477,
+      "repeatNote": "- وَ قالَ عَلَيْهِ السَّلامُ: - اَشَدُّ الذُّنُوبِ مَا اسْتَخَفَّ بِهِ صاحِبُهُ. و آن حضرت فرمود: سخت ترین گناهان گناهی‌ است که گنهکار آن را ناچیز بشمارد.(تکرار شماره ۳۴۸)",
+      "sourceNote": null
     }
   ],
   "pageReports": [
@@ -93,7 +122,7 @@
       "httpStatus": 200,
       "translatorHeaderVerified": true,
       "records": 20,
-      "rows": 53
+      "rows": 52
     },
     {
       "page": 11,
@@ -189,7 +218,7 @@
       "httpStatus": 200,
       "translatorHeaderVerified": true,
       "records": 20,
-      "rows": 63
+      "rows": 62
     },
     {
       "page": 23,
@@ -197,7 +226,7 @@
       "httpStatus": 200,
       "translatorHeaderVerified": true,
       "records": 20,
-      "rows": 39
+      "rows": 38
     },
     {
       "page": 24,
@@ -205,7 +234,7 @@
       "httpStatus": 200,
       "translatorHeaderVerified": true,
       "records": 20,
-      "rows": 72
+      "rows": 67
     }
   ],
   "note": "Independent extraction for comparison only. Not connected to the app and not approved for release until source-by-source and human review is complete."
