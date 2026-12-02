@@ -24,8 +24,8 @@ function textOf(record, field) {
 function normalizeArabic(value) {
   return normalize(value)
     .replace(/وقد مضى هذا الكلام[\s\S]*$/u, "")
-    .replace(/وقالعليهالسلام/g, "")
-    .replace(/^قالعليهالسلام/u, "");
+    .replace(/وقالعلیهالسلام/g, "")
+    .replace(/^قالعلیهالسلام/u, "");
 }
 function normalizePersian(value) {
   return normalize(value).replace(/تکرارشماره[۰-۹0-9٠-٩]*/gu, "");
