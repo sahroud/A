@@ -56,25 +56,25 @@ function parsePage(job, html, url, httpStatus) {
       if (number !== null) events.push({ type: "record", number, title: heading });
     } else {
       const rowHtml = event[2];
-      const heading = rowHtml.match(/<h[1-6]\\b[^>]*>([\\s\\S]*?)<\\/h[1-6]>/i);
+      const heading = rowHtml.match(/<h[1-6]\b[^>]*>([\s\S]*?)<\/h[1-6]>/i);
       if (heading) {
         const title = clean(heading[1]);
         const number = hikmahNumber(title);
         if (number !== null) events.push({ type: "record", number, title });
         continue;
       }
-      const cells = [...rowHtml.matchAll(/<t[dh]\\b[^>]*>([\\s\\S]*?)<\\/t[dh]>/gi)].map(m => clean(m[1]));
+      const cells = [...rowHtml.matchAll(/<t[dh]\b[^>]*>([\s\S]*?)<\/t[dh]>/gi)].map(m => clean(m[1]));
       const rowText = clean(rowHtml);
-      const noteMatch = rowText.match(/\\(تکرار شماره[^)]*\\)?/);
+      const noteMatch = rowText.match(/\(تکرار شماره[^)]*\)?/);
       if (noteMatch) {
         if (cells.length >= 2 && cells[0] && cells[1]) {
-          const persian = cells[1].replace(/\\(تکرار شماره[^)]*\\)?/g, "").trim();
+          const persian = cells[1].replace(/\(تکرار شماره[^)]*\)?/g, "").trim();
           events.push({ type: "passage", arabic: cells[0], persian });
         } else {
           const marker = rowText.indexOf("و آن حضرت فرمود");
           if (marker > 0) {
             const arabic = rowText.slice(0, marker).trim();
-            const persian = rowText.slice(marker).replace(/\\(تکرار شماره[^)]*\\)?/g, "").trim();
+            const persian = rowText.slice(marker).replace(/\(تکرار شماره[^)]*\)?/g, "").trim();
             events.push({ type: "passage", arabic, persian });
           }
         }
