@@ -96,7 +96,7 @@ function parsePage(job, html, url, httpStatus) {
     if (!current) return;
     const arabic = current.arabicParts.join(" ").replace(/\s+/g, " ").trim();
     const persian = current.persianParts.join(" ").replace(/\s+/g, " ").trim();
-    if (!arabic) throw new Error(`Page ${job.page}, Hikmah ${current.number}: empty Arabic text.`);
+    if (!arabic && !current.repeatNote) throw new Error(`Page ${job.page}, Hikmah ${current.number}: empty Arabic text without an explicit duplicate note.`);
     records.push({
       type: "hekmat",
       number: current.number,
@@ -221,6 +221,7 @@ const report = {
   pagesChecked: results.length,
   records: records.length,
   segments: records.reduce((n, r) => n + r.segments.length, 0),
+  recordsMissingArabic: records.filter(r => !r.segments[0].arabic).map(r => ({ number: r.number, repeatNote: r.repeatNote || null })),
   unresolvedTranslations: records.filter(r => !r.segments[0].persian).map(r => ({ number: r.number, repeatNote: r.repeatNote || null, sourceNote: r.sourceNote || null })),
   pageReports: results.map(x => x.pageReport),
   note: "Independent extraction for comparison only. Not connected to the app and not approved for release until source-by-source and human review is complete."
