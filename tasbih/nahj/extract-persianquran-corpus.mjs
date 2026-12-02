@@ -202,17 +202,18 @@ for (const record of records) {
     && other.segments[0].persian
     && normalizeArabic(other.segments[0].arabic) === key);
 
+  let notedNumber = null;
+  if (record.repeatNote) {
+    const digits = record.repeatNote.replace(/[۰-۹]/g, d => String("۰۱۲۳۴۵۶۷۸۹".indexOf(d))).replace(/[٠-٩]/g, d => String("٠١٢٣٤٥٦٧٨٩".indexOf(d))).match(/\\d+/);
+    notedNumber = digits ? Number(digits[0]) : null;
+    record.extraction.repeatNoteTargetNumber = notedNumber;
+  }
   if (!match) {
     record.extraction.needsRepeatedTranslation = true;
     record.extraction.repeatedTranslationUnresolved = true;
     continue;
   }
-  if (record.repeatNote) {
-    const digits = record.repeatNote.replace(/[۰-۹]/g, d => String("۰۱۲۳۴۵۶۷۸۹".indexOf(d))).replace(/[٠-٩]/g, d => String("٠١٢٣٤٥٦٧٨٩".indexOf(d))).match(/\d+/);
-    const notedNumber = digits ? Number(digits[0]) : null;
-    record.extraction.repeatNoteTargetNumber = notedNumber;
-    record.extraction.repeatNoteTargetMismatch = notedNumber !== null && notedNumber !== match.number;
-  }
+  if (notedNumber !== null) record.extraction.repeatNoteTargetMismatch = notedNumber !== match.number;
   record.segments[0].persian = match.segments[0].persian;
   record.repeatOf = match.number;
   record.extraction.needsRepeatedTranslation = false;
