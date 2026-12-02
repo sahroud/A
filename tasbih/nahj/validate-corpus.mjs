@@ -69,6 +69,9 @@ for (const [type, section] of Object.entries(manifest.sections ?? {})) {
     if (record.translatorVerified !== true) {
       errors.push(`${label}: translatorVerified must be true based on the same source page.`);
     }
+    if (manifest.status === 'complete' && record.numberVerified !== true) {
+      errors.push(`${label}: numberVerified must be true based on an exact source-page title match.`);
+    }
     if (record.status !== 'complete') {
       const status = record.status ?? 'missing';
       errors.push(`${label}: record status must be complete (found ${status}).`);
