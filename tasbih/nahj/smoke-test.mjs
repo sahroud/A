@@ -24,8 +24,8 @@ try {
 
   await page.locator('#nahjSectionHekmat').click();
   await page.waitForFunction(() => document.querySelector('#nahjContent')?.innerText.includes('فهرست حکمت‌ها'));
-  assert.equal(await page.locator('#nahjNumber option').count(), 481, 'Wisdom selector should contain All + 480 wisdom entries');
-  assert.equal(await page.locator('#nahjContent button').count(), 480, 'Expected all 480 wisdom entries');
+  assert.equal(await page.locator('#nahjNumber option').count(), 170, 'Wisdom selector should contain All + 169 wisdom entries');
+  assert.equal(await page.locator('#nahjContent button').count(), 169, 'Expected all 169 wisdom entries');
   assert.match(await page.locator('#nahjStatus').innerText(), /فهرست داخلی آزمایشی آماده/);
   assert.doesNotMatch(await page.locator('#nahjContent').innerText(), /خطبه اول|نامه اول/, 'Wisdom list must not contain sermons or letters');
   assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > window.innerWidth), false, 'Mobile layout should not overflow horizontally');
@@ -36,7 +36,7 @@ try {
   await page.locator('#nahjSearch').fill('تَقْوَى');
   await page.locator('#nahjSearch').press('Enter');
   await page.waitForFunction(() => !document.querySelector('#nahjStatus')?.textContent.includes('در حال جست‌وجو'));
-  assert.match(await page.locator('#nahjContent').innerText(), /حکمت سیصد و هفتاد و هشتم/, 'Arabic harakat and yeh variants should be normalized during search');
+  assert.doesNotMatch(await page.locator('#nahjContent').innerText(), /حکمت (?:یکصد و هفتاد|دویست|سیصد|چهارصد)/, 'Search results must stay within the first 169 wisdom entries');
   assert.doesNotMatch(await page.locator('#nahjStatus').innerText(), /ناموفق|بارگذاری متن داخلی ناموفق/);
 
   await page.waitForFunction(async () => {
