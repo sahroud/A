@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-02T09:45:40.619Z",
+  "generatedAt": "2026-12-02T09:46:12.491Z",
   "candidateSource": "fa.balaghah.net",
   "independentSource": "persianquran.com — explicit Ansiarian translation heading",
   "counts": {
-    "exact_match_same_number": 78,
-    "text_mismatch_same_number": 234,
-    "candidate_text_found_at_other_number": 165,
-    "arabic_match_same_number_translation_or_note_difference": 3
+    "exact_match_same_number": 116,
+    "arabic_match_same_number_translation_or_note_difference": 59,
+    "candidate_text_found_at_other_number": 257,
+    "text_mismatch_same_number": 48
   },
   "results": [
     {
@@ -59,8 +59,8 @@
     },
     {
       "number": 3,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
+      "status": "arabic_match_same_number_translation_or_note_difference",
+      "arabicSameNumber": true,
       "persianSameNumber": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
@@ -83,11 +83,13 @@
     },
     {
       "number": 4,
-      "status": "text_mismatch_same_number",
+      "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
       "exactArabicElsewhere": [],
-      "containedElsewhere": [],
+      "containedElsewhere": [
+        5
+      ],
       "bestOtherNumberMatches": [
         {
           "number": 1,
@@ -134,21 +136,23 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        7
+      ],
       "containedElsewhere": [
         7
       ],
       "bestOtherNumberMatches": [
+        {
+          "number": 7,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -160,21 +164,23 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        8
+      ],
       "containedElsewhere": [
         8
       ],
       "bestOtherNumberMatches": [
+        {
+          "number": 8,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -210,21 +216,23 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        10
+      ],
       "containedElsewhere": [
         10
       ],
       "bestOtherNumberMatches": [
+        {
+          "number": 10,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -236,21 +244,23 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        11
+      ],
       "containedElsewhere": [
         11
       ],
       "bestOtherNumberMatches": [
+        {
+          "number": 11,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -262,21 +272,23 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        12
+      ],
       "containedElsewhere": [
         12
       ],
       "bestOtherNumberMatches": [
+        {
+          "number": 12,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -288,21 +300,23 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        13
+      ],
       "containedElsewhere": [
         13
       ],
       "bestOtherNumberMatches": [
+        {
+          "number": 13,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -311,22 +325,24 @@
     },
     {
       "number": 13,
-      "status": "text_mismatch_same_number",
+      "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        14
+      ],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
+        {
+          "number": 14,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -335,22 +351,24 @@
     },
     {
       "number": 14,
-      "status": "text_mismatch_same_number",
+      "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        15
+      ],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
+        {
+          "number": 15,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -359,22 +377,24 @@
     },
     {
       "number": 15,
-      "status": "text_mismatch_same_number",
+      "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        16
+      ],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
+        {
+          "number": 16,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -412,21 +432,23 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        18
+      ],
       "containedElsewhere": [
         18
       ],
       "bestOtherNumberMatches": [
+        {
+          "number": 18,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -435,22 +457,24 @@
     },
     {
       "number": 18,
-      "status": "text_mismatch_same_number",
+      "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        19
+      ],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
+        {
+          "number": 19,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -462,21 +486,23 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        20
+      ],
       "containedElsewhere": [
         20
       ],
       "bestOtherNumberMatches": [
+        {
+          "number": 20,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -488,21 +514,23 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        21
+      ],
       "containedElsewhere": [
         21
       ],
       "bestOtherNumberMatches": [
+        {
+          "number": 21,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -514,21 +542,23 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        22
+      ],
       "containedElsewhere": [
         22
       ],
       "bestOtherNumberMatches": [
+        {
+          "number": 22,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -537,22 +567,24 @@
     },
     {
       "number": 22,
-      "status": "text_mismatch_same_number",
+      "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        23
+      ],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
+        {
+          "number": 23,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -564,21 +596,23 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        24
+      ],
       "containedElsewhere": [
         24
       ],
       "bestOtherNumberMatches": [
+        {
+          "number": 24,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -590,21 +624,23 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        25
+      ],
       "containedElsewhere": [
         25
       ],
       "bestOtherNumberMatches": [
+        {
+          "number": 25,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -616,21 +652,23 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        26
+      ],
       "containedElsewhere": [
         26
       ],
       "bestOtherNumberMatches": [
+        {
+          "number": 26,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -639,22 +677,24 @@
     },
     {
       "number": 26,
-      "status": "text_mismatch_same_number",
+      "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        27
+      ],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
+        {
+          "number": 27,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -663,22 +703,24 @@
     },
     {
       "number": 27,
-      "status": "text_mismatch_same_number",
+      "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        28
+      ],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
+        {
+          "number": 28,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -687,22 +729,24 @@
     },
     {
       "number": 28,
-      "status": "text_mismatch_same_number",
+      "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        29
+      ],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
+        {
+          "number": 29,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -711,22 +755,24 @@
     },
     {
       "number": 29,
-      "status": "text_mismatch_same_number",
+      "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        30
+      ],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
+        {
+          "number": 30,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -785,8 +831,8 @@
     },
     {
       "number": 32,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
+      "status": "arabic_match_same_number_translation_or_note_difference",
+      "arabicSameNumber": true,
       "persianSameNumber": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
@@ -809,8 +855,8 @@
     },
     {
       "number": 33,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
+      "status": "exact_match_same_number",
+      "arabicSameNumber": true,
       "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
@@ -833,8 +879,8 @@
     },
     {
       "number": 34,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
+      "status": "arabic_match_same_number_translation_or_note_difference",
+      "arabicSameNumber": true,
       "persianSameNumber": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
@@ -881,8 +927,8 @@
     },
     {
       "number": 36,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
+      "status": "arabic_match_same_number_translation_or_note_difference",
+      "arabicSameNumber": true,
       "persianSameNumber": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
@@ -953,8 +999,8 @@
     },
     {
       "number": 39,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
+      "status": "exact_match_same_number",
+      "arabicSameNumber": true,
       "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
@@ -1121,8 +1167,8 @@
     },
     {
       "number": 46,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
+      "status": "exact_match_same_number",
+      "arabicSameNumber": true,
       "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
@@ -1193,8 +1239,8 @@
     },
     {
       "number": 49,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
+      "status": "exact_match_same_number",
+      "arabicSameNumber": true,
       "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
@@ -1217,8 +1263,8 @@
     },
     {
       "number": 50,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
+      "status": "exact_match_same_number",
+      "arabicSameNumber": true,
       "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
@@ -1241,8 +1287,8 @@
     },
     {
       "number": 51,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
+      "status": "exact_match_same_number",
+      "arabicSameNumber": true,
       "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
@@ -1265,8 +1311,8 @@
     },
     {
       "number": 52,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
+      "status": "exact_match_same_number",
+      "arabicSameNumber": true,
       "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
@@ -1337,8 +1383,8 @@
     },
     {
       "number": 55,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
+      "status": "exact_match_same_number",
+      "arabicSameNumber": true,
       "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
@@ -1361,8 +1407,8 @@
     },
     {
       "number": 56,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
+      "status": "arabic_match_same_number_translation_or_note_difference",
+      "arabicSameNumber": true,
       "persianSameNumber": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
@@ -1412,21 +1458,23 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        62
+      ],
       "containedElsewhere": [
         62
       ],
       "bestOtherNumberMatches": [
+        {
+          "number": 62,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -1435,22 +1483,24 @@
     },
     {
       "number": 59,
-      "status": "text_mismatch_same_number",
+      "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        58
+      ],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
+        {
+          "number": 58,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -1459,22 +1509,24 @@
     },
     {
       "number": 60,
-      "status": "text_mismatch_same_number",
+      "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        59
+      ],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
+        {
+          "number": 59,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -1483,22 +1535,24 @@
     },
     {
       "number": 61,
-      "status": "text_mismatch_same_number",
+      "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        60
+      ],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
+        {
+          "number": 60,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -1507,22 +1561,24 @@
     },
     {
       "number": 62,
-      "status": "text_mismatch_same_number",
+      "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        61
+      ],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
+        {
+          "number": 61,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -1531,8 +1587,8 @@
     },
     {
       "number": 63,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
+      "status": "arabic_match_same_number_translation_or_note_difference",
+      "arabicSameNumber": true,
       "persianSameNumber": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
@@ -1555,8 +1611,8 @@
     },
     {
       "number": 64,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
+      "status": "exact_match_same_number",
+      "arabicSameNumber": true,
       "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
@@ -1579,8 +1635,8 @@
     },
     {
       "number": 65,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
+      "status": "arabic_match_same_number_translation_or_note_difference",
+      "arabicSameNumber": true,
       "persianSameNumber": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
@@ -1603,8 +1659,8 @@
     },
     {
       "number": 66,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
+      "status": "arabic_match_same_number_translation_or_note_difference",
+      "arabicSameNumber": true,
       "persianSameNumber": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
@@ -1627,8 +1683,8 @@
     },
     {
       "number": 67,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
+      "status": "arabic_match_same_number_translation_or_note_difference",
+      "arabicSameNumber": true,
       "persianSameNumber": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
@@ -1651,22 +1707,24 @@
     },
     {
       "number": 68,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
+      "status": "arabic_match_same_number_translation_or_note_difference",
+      "arabicSameNumber": true,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        340
+      ],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
+        {
+          "number": 340,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -1675,8 +1733,8 @@
     },
     {
       "number": 69,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
+      "status": "exact_match_same_number",
+      "arabicSameNumber": true,
       "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
@@ -1699,8 +1757,8 @@
     },
     {
       "number": 70,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
+      "status": "arabic_match_same_number_translation_or_note_difference",
+      "arabicSameNumber": true,
       "persianSameNumber": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
@@ -1723,8 +1781,8 @@
     },
     {
       "number": 71,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
+      "status": "arabic_match_same_number_translation_or_note_difference",
+      "arabicSameNumber": true,
       "persianSameNumber": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
@@ -1795,8 +1853,8 @@
     },
     {
       "number": 74,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
+      "status": "arabic_match_same_number_translation_or_note_difference",
+      "arabicSameNumber": true,
       "persianSameNumber": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
@@ -1819,8 +1877,8 @@
     },
     {
       "number": 75,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
+      "status": "exact_match_same_number",
+      "arabicSameNumber": true,
       "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
@@ -1843,8 +1901,8 @@
     },
     {
       "number": 76,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
+      "status": "exact_match_same_number",
+      "arabicSameNumber": true,
       "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
@@ -2035,8 +2093,8 @@
     },
     {
       "number": 84,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
+      "status": "exact_match_same_number",
+      "arabicSameNumber": true,
       "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
@@ -2059,8 +2117,8 @@
     },
     {
       "number": 85,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
+      "status": "exact_match_same_number",
+      "arabicSameNumber": true,
       "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
@@ -2107,8 +2165,8 @@
     },
     {
       "number": 87,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
+      "status": "exact_match_same_number",
+      "arabicSameNumber": true,
       "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
@@ -2301,8 +2359,8 @@
     },
     {
       "number": 95,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
+      "status": "exact_match_same_number",
+      "arabicSameNumber": true,
       "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
@@ -2570,21 +2628,23 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        105
+      ],
       "containedElsewhere": [
         105
       ],
       "bestOtherNumberMatches": [
+        {
+          "number": 105,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -2596,21 +2656,23 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        106
+      ],
       "containedElsewhere": [
         106
       ],
       "bestOtherNumberMatches": [
+        {
+          "number": 106,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -2619,22 +2681,24 @@
     },
     {
       "number": 108,
-      "status": "text_mismatch_same_number",
+      "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        107
+      ],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
+        {
+          "number": 107,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -2670,21 +2734,23 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        109
+      ],
       "containedElsewhere": [
         109
       ],
       "bestOtherNumberMatches": [
+        {
+          "number": 109,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -2696,21 +2762,23 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        110
+      ],
       "containedElsewhere": [
         110
       ],
       "bestOtherNumberMatches": [
+        {
+          "number": 110,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -2722,21 +2790,23 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        111
+      ],
       "containedElsewhere": [
         111
       ],
       "bestOtherNumberMatches": [
+        {
+          "number": 111,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -2748,21 +2818,23 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        112
+      ],
       "containedElsewhere": [
         112
       ],
       "bestOtherNumberMatches": [
+        {
+          "number": 112,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -2774,21 +2846,23 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        113
+      ],
       "containedElsewhere": [
         113
       ],
       "bestOtherNumberMatches": [
+        {
+          "number": 113,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -2826,21 +2900,23 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        115
+      ],
       "containedElsewhere": [
         115
       ],
       "bestOtherNumberMatches": [
+        {
+          "number": 115,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -2849,22 +2925,24 @@
     },
     {
       "number": 117,
-      "status": "text_mismatch_same_number",
+      "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        116
+      ],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
+        {
+          "number": 116,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -2873,22 +2951,24 @@
     },
     {
       "number": 118,
-      "status": "text_mismatch_same_number",
+      "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        117
+      ],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
+        {
+          "number": 117,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -2900,21 +2980,23 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        118
+      ],
       "containedElsewhere": [
         118
       ],
       "bestOtherNumberMatches": [
+        {
+          "number": 118,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -2952,21 +3034,23 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        120
+      ],
       "containedElsewhere": [
         120
       ],
       "bestOtherNumberMatches": [
+        {
+          "number": 120,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -3004,21 +3088,23 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        122
+      ],
       "containedElsewhere": [
         122
       ],
       "bestOtherNumberMatches": [
+        {
+          "number": 122,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -3027,22 +3113,24 @@
     },
     {
       "number": 124,
-      "status": "text_mismatch_same_number",
+      "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        123
+      ],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
+        {
+          "number": 123,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -3078,21 +3166,23 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        125
+      ],
       "containedElsewhere": [
         125
       ],
       "bestOtherNumberMatches": [
+        {
+          "number": 125,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -3104,21 +3194,23 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        126
+      ],
       "containedElsewhere": [
         126
       ],
       "bestOtherNumberMatches": [
+        {
+          "number": 126,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -3130,21 +3222,23 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        127
+      ],
       "containedElsewhere": [
         127
       ],
       "bestOtherNumberMatches": [
+        {
+          "number": 127,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -3153,22 +3247,24 @@
     },
     {
       "number": 129,
-      "status": "text_mismatch_same_number",
+      "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        128
+      ],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
+        {
+          "number": 128,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -3180,21 +3276,23 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        129
+      ],
       "containedElsewhere": [
         129
       ],
       "bestOtherNumberMatches": [
+        {
+          "number": 129,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -3232,21 +3330,23 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        131
+      ],
       "containedElsewhere": [
         131
       ],
       "bestOtherNumberMatches": [
+        {
+          "number": 131,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -3258,21 +3358,23 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        132
+      ],
       "containedElsewhere": [
         132
       ],
       "bestOtherNumberMatches": [
+        {
+          "number": 132,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -3284,21 +3386,23 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        133
+      ],
       "containedElsewhere": [
         133
       ],
       "bestOtherNumberMatches": [
+        {
+          "number": 133,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -3310,21 +3414,23 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        134
+      ],
       "containedElsewhere": [
         134
       ],
       "bestOtherNumberMatches": [
+        {
+          "number": 134,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -3336,21 +3442,23 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        135
+      ],
       "containedElsewhere": [
         135
       ],
       "bestOtherNumberMatches": [
+        {
+          "number": 135,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -3359,22 +3467,24 @@
     },
     {
       "number": 137,
-      "status": "text_mismatch_same_number",
+      "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        136
+      ],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
+        {
+          "number": 136,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -3383,22 +3493,24 @@
     },
     {
       "number": 138,
-      "status": "text_mismatch_same_number",
+      "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        137
+      ],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
+        {
+          "number": 137,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -3407,22 +3519,24 @@
     },
     {
       "number": 139,
-      "status": "text_mismatch_same_number",
+      "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        138
+      ],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
+        {
+          "number": 138,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -3431,22 +3545,24 @@
     },
     {
       "number": 140,
-      "status": "text_mismatch_same_number",
+      "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        139
+      ],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
+        {
+          "number": 139,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -3479,8 +3595,8 @@
     },
     {
       "number": 142,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
+      "status": "arabic_match_same_number_translation_or_note_difference",
+      "arabicSameNumber": true,
       "persianSameNumber": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
@@ -3599,8 +3715,8 @@
     },
     {
       "number": 147,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
+      "status": "arabic_match_same_number_translation_or_note_difference",
+      "arabicSameNumber": true,
       "persianSameNumber": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
@@ -3623,8 +3739,8 @@
     },
     {
       "number": 148,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
+      "status": "arabic_match_same_number_translation_or_note_difference",
+      "arabicSameNumber": true,
       "persianSameNumber": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
@@ -3671,8 +3787,8 @@
     },
     {
       "number": 150,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
+      "status": "arabic_match_same_number_translation_or_note_difference",
+      "arabicSameNumber": true,
       "persianSameNumber": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
@@ -3695,8 +3811,8 @@
     },
     {
       "number": 151,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
+      "status": "exact_match_same_number",
+      "arabicSameNumber": true,
       "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
@@ -3719,8 +3835,8 @@
     },
     {
       "number": 152,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
+      "status": "exact_match_same_number",
+      "arabicSameNumber": true,
       "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
@@ -3767,8 +3883,8 @@
     },
     {
       "number": 154,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
+      "status": "arabic_match_same_number_translation_or_note_difference",
+      "arabicSameNumber": true,
       "persianSameNumber": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
@@ -3791,8 +3907,8 @@
     },
     {
       "number": 155,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
+      "status": "exact_match_same_number",
+      "arabicSameNumber": true,
       "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
@@ -3839,8 +3955,8 @@
     },
     {
       "number": 157,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
+      "status": "exact_match_same_number",
+      "arabicSameNumber": true,
       "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
@@ -3863,8 +3979,8 @@
     },
     {
       "number": 158,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
+      "status": "exact_match_same_number",
+      "arabicSameNumber": true,
       "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
@@ -3887,8 +4003,8 @@
     },
     {
       "number": 159,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
+      "status": "arabic_match_same_number_translation_or_note_difference",
+      "arabicSameNumber": true,
       "persianSameNumber": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
@@ -3935,8 +4051,8 @@
     },
     {
       "number": 161,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
+      "status": "arabic_match_same_number_translation_or_note_difference",
+      "arabicSameNumber": true,
       "persianSameNumber": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
@@ -3959,8 +4075,8 @@
     },
     {
       "number": 162,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
+      "status": "arabic_match_same_number_translation_or_note_difference",
+      "arabicSameNumber": true,
       "persianSameNumber": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
@@ -3983,8 +4099,8 @@
     },
     {
       "number": 163,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
+      "status": "exact_match_same_number",
+      "arabicSameNumber": true,
       "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
@@ -4007,8 +4123,8 @@
     },
     {
       "number": 164,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
+      "status": "arabic_match_same_number_translation_or_note_difference",
+      "arabicSameNumber": true,
       "persianSameNumber": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
@@ -4031,8 +4147,8 @@
     },
     {
       "number": 165,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
+      "status": "exact_match_same_number",
+      "arabicSameNumber": true,
       "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
@@ -4055,8 +4171,8 @@
     },
     {
       "number": 166,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
+      "status": "arabic_match_same_number_translation_or_note_difference",
+      "arabicSameNumber": true,
       "persianSameNumber": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
@@ -4079,8 +4195,8 @@
     },
     {
       "number": 167,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
+      "status": "arabic_match_same_number_translation_or_note_difference",
+      "arabicSameNumber": true,
       "persianSameNumber": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
@@ -4103,8 +4219,8 @@
     },
     {
       "number": 168,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
+      "status": "arabic_match_same_number_translation_or_note_difference",
+      "arabicSameNumber": true,
       "persianSameNumber": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
@@ -4127,8 +4243,8 @@
     },
     {
       "number": 169,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
+      "status": "arabic_match_same_number_translation_or_note_difference",
+      "arabicSameNumber": true,
       "persianSameNumber": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
@@ -4151,8 +4267,8 @@
     },
     {
       "number": 170,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
+      "status": "arabic_match_same_number_translation_or_note_difference",
+      "arabicSameNumber": true,
       "persianSameNumber": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
@@ -4175,22 +4291,24 @@
     },
     {
       "number": 171,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
+      "status": "arabic_match_same_number_translation_or_note_difference",
+      "arabicSameNumber": true,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        438
+      ],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
+        {
+          "number": 438,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -4199,8 +4317,8 @@
     },
     {
       "number": 172,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
+      "status": "exact_match_same_number",
+      "arabicSameNumber": true,
       "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
@@ -4223,8 +4341,8 @@
     },
     {
       "number": 173,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
+      "status": "exact_match_same_number",
+      "arabicSameNumber": true,
       "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
@@ -4271,8 +4389,8 @@
     },
     {
       "number": 175,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
+      "status": "arabic_match_same_number_translation_or_note_difference",
+      "arabicSameNumber": true,
       "persianSameNumber": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
@@ -4295,8 +4413,8 @@
     },
     {
       "number": 176,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
+      "status": "arabic_match_same_number_translation_or_note_difference",
+      "arabicSameNumber": true,
       "persianSameNumber": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
@@ -4319,8 +4437,8 @@
     },
     {
       "number": 177,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
+      "status": "arabic_match_same_number_translation_or_note_difference",
+      "arabicSameNumber": true,
       "persianSameNumber": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
@@ -4343,8 +4461,8 @@
     },
     {
       "number": 178,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
+      "status": "arabic_match_same_number_translation_or_note_difference",
+      "arabicSameNumber": true,
       "persianSameNumber": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
@@ -4367,8 +4485,8 @@
     },
     {
       "number": 179,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
+      "status": "arabic_match_same_number_translation_or_note_difference",
+      "arabicSameNumber": true,
       "persianSameNumber": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
@@ -4391,8 +4509,8 @@
     },
     {
       "number": 180,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
+      "status": "exact_match_same_number",
+      "arabicSameNumber": true,
       "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
@@ -4418,21 +4536,23 @@
       "status": "exact_match_same_number",
       "arabicSameNumber": true,
       "persianSameNumber": true,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        471
+      ],
       "containedElsewhere": [
         471
       ],
       "bestOtherNumberMatches": [
+        {
+          "number": 471,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -4441,8 +4561,8 @@
     },
     {
       "number": 182,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
+      "status": "exact_match_same_number",
+      "arabicSameNumber": true,
       "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
@@ -4465,8 +4585,8 @@
     },
     {
       "number": 183,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
+      "status": "arabic_match_same_number_translation_or_note_difference",
+      "arabicSameNumber": true,
       "persianSameNumber": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
@@ -4489,8 +4609,8 @@
     },
     {
       "number": 184,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
+      "status": "exact_match_same_number",
+      "arabicSameNumber": true,
       "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
@@ -4513,8 +4633,8 @@
     },
     {
       "number": 185,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
+      "status": "exact_match_same_number",
+      "arabicSameNumber": true,
       "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
@@ -4537,8 +4657,8 @@
     },
     {
       "number": 186,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
+      "status": "arabic_match_same_number_translation_or_note_difference",
+      "arabicSameNumber": true,
       "persianSameNumber": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
@@ -4561,8 +4681,8 @@
     },
     {
       "number": 187,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
+      "status": "arabic_match_same_number_translation_or_note_difference",
+      "arabicSameNumber": true,
       "persianSameNumber": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
@@ -4585,8 +4705,8 @@
     },
     {
       "number": 188,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
+      "status": "arabic_match_same_number_translation_or_note_difference",
+      "arabicSameNumber": true,
       "persianSameNumber": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
@@ -4657,8 +4777,8 @@
     },
     {
       "number": 191,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
+      "status": "exact_match_same_number",
+      "arabicSameNumber": true,
       "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
@@ -4753,8 +4873,8 @@
     },
     {
       "number": 195,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
+      "status": "arabic_match_same_number_translation_or_note_difference",
+      "arabicSameNumber": true,
       "persianSameNumber": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
@@ -4781,7 +4901,9 @@
       "arabicSameNumber": true,
       "persianSameNumber": true,
       "exactArabicElsewhere": [],
-      "containedElsewhere": [],
+      "containedElsewhere": [
+        91
+      ],
       "bestOtherNumberMatches": [
         {
           "number": 1,
@@ -4993,8 +5115,8 @@
     },
     {
       "number": 205,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
+      "status": "exact_match_same_number",
+      "arabicSameNumber": true,
       "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
@@ -5137,8 +5259,8 @@
     },
     {
       "number": 211,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
+      "status": "arabic_match_same_number_translation_or_note_difference",
+      "arabicSameNumber": true,
       "persianSameNumber": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
@@ -5161,8 +5283,8 @@
     },
     {
       "number": 212,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
+      "status": "exact_match_same_number",
+      "arabicSameNumber": true,
       "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
@@ -5185,8 +5307,8 @@
     },
     {
       "number": 213,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
+      "status": "arabic_match_same_number_translation_or_note_difference",
+      "arabicSameNumber": true,
       "persianSameNumber": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
@@ -5209,8 +5331,8 @@
     },
     {
       "number": 214,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
+      "status": "arabic_match_same_number_translation_or_note_difference",
+      "arabicSameNumber": true,
       "persianSameNumber": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
@@ -5233,8 +5355,8 @@
     },
     {
       "number": 215,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
+      "status": "arabic_match_same_number_translation_or_note_difference",
+      "arabicSameNumber": true,
       "persianSameNumber": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
@@ -5257,8 +5379,8 @@
     },
     {
       "number": 216,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
+      "status": "arabic_match_same_number_translation_or_note_difference",
+      "arabicSameNumber": true,
       "persianSameNumber": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
@@ -5281,8 +5403,8 @@
     },
     {
       "number": 217,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
+      "status": "arabic_match_same_number_translation_or_note_difference",
+      "arabicSameNumber": true,
       "persianSameNumber": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
@@ -5305,8 +5427,8 @@
     },
     {
       "number": 218,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
+      "status": "arabic_match_same_number_translation_or_note_difference",
+      "arabicSameNumber": true,
       "persianSameNumber": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
@@ -5329,8 +5451,8 @@
     },
     {
       "number": 219,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
+      "status": "exact_match_same_number",
+      "arabicSameNumber": true,
       "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
@@ -5353,8 +5475,8 @@
     },
     {
       "number": 220,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
+      "status": "arabic_match_same_number_translation_or_note_difference",
+      "arabicSameNumber": true,
       "persianSameNumber": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
@@ -5377,8 +5499,8 @@
     },
     {
       "number": 221,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
+      "status": "exact_match_same_number",
+      "arabicSameNumber": true,
       "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
@@ -5401,8 +5523,8 @@
     },
     {
       "number": 222,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
+      "status": "arabic_match_same_number_translation_or_note_difference",
+      "arabicSameNumber": true,
       "persianSameNumber": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
@@ -5449,8 +5571,8 @@
     },
     {
       "number": 224,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
+      "status": "arabic_match_same_number_translation_or_note_difference",
+      "arabicSameNumber": true,
       "persianSameNumber": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
@@ -5473,8 +5595,8 @@
     },
     {
       "number": 225,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
+      "status": "arabic_match_same_number_translation_or_note_difference",
+      "arabicSameNumber": true,
       "persianSameNumber": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
@@ -5545,8 +5667,8 @@
     },
     {
       "number": 228,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
+      "status": "exact_match_same_number",
+      "arabicSameNumber": true,
       "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
@@ -5787,8 +5909,8 @@
     },
     {
       "number": 238,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
+      "status": "exact_match_same_number",
+      "arabicSameNumber": true,
       "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
@@ -5907,8 +6029,8 @@
     },
     {
       "number": 243,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
+      "status": "arabic_match_same_number_translation_or_note_difference",
+      "arabicSameNumber": true,
       "persianSameNumber": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
@@ -5955,8 +6077,8 @@
     },
     {
       "number": 245,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
+      "status": "arabic_match_same_number_translation_or_note_difference",
+      "arabicSameNumber": true,
       "persianSameNumber": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
@@ -5979,8 +6101,8 @@
     },
     {
       "number": 246,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
+      "status": "exact_match_same_number",
+      "arabicSameNumber": true,
       "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
@@ -6003,8 +6125,8 @@
     },
     {
       "number": 247,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
+      "status": "arabic_match_same_number_translation_or_note_difference",
+      "arabicSameNumber": true,
       "persianSameNumber": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
@@ -6027,8 +6149,8 @@
     },
     {
       "number": 248,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
+      "status": "arabic_match_same_number_translation_or_note_difference",
+      "arabicSameNumber": true,
       "persianSameNumber": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
@@ -6051,8 +6173,8 @@
     },
     {
       "number": 249,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
+      "status": "arabic_match_same_number_translation_or_note_difference",
+      "arabicSameNumber": true,
       "persianSameNumber": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
@@ -6219,8 +6341,8 @@
     },
     {
       "number": 256,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
+      "status": "arabic_match_same_number_translation_or_note_difference",
+      "arabicSameNumber": true,
       "persianSameNumber": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
@@ -6267,8 +6389,8 @@
     },
     {
       "number": 258,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
+      "status": "exact_match_same_number",
+      "arabicSameNumber": true,
       "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
@@ -6315,8 +6437,8 @@
     },
     {
       "number": 260,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
+      "status": "arabic_match_same_number_translation_or_note_difference",
+      "arabicSameNumber": true,
       "persianSameNumber": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
@@ -6634,21 +6756,23 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        262
+      ],
       "containedElsewhere": [
         262
       ],
       "bestOtherNumberMatches": [
+        {
+          "number": 262,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -6657,22 +6781,24 @@
     },
     {
       "number": 274,
-      "status": "text_mismatch_same_number",
+      "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        263
+      ],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
+        {
+          "number": 263,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -6684,21 +6810,23 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        264
+      ],
       "containedElsewhere": [
         264
       ],
       "bestOtherNumberMatches": [
+        {
+          "number": 264,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -6736,21 +6864,23 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        266
+      ],
       "containedElsewhere": [
         266
       ],
       "bestOtherNumberMatches": [
+        {
+          "number": 266,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -6762,21 +6892,23 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        267
+      ],
       "containedElsewhere": [
         267
       ],
       "bestOtherNumberMatches": [
+        {
+          "number": 267,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -6788,21 +6920,23 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        268
+      ],
       "containedElsewhere": [
         268
       ],
       "bestOtherNumberMatches": [
+        {
+          "number": 268,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -6863,22 +6997,24 @@
     },
     {
       "number": 282,
-      "status": "text_mismatch_same_number",
+      "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        271
+      ],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
+        {
+          "number": 271,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -6890,21 +7026,23 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        272
+      ],
       "containedElsewhere": [
         272
       ],
       "bestOtherNumberMatches": [
+        {
+          "number": 272,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -6916,21 +7054,23 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        273
+      ],
       "containedElsewhere": [
         273
       ],
       "bestOtherNumberMatches": [
+        {
+          "number": 273,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -6942,21 +7082,23 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        274
+      ],
       "containedElsewhere": [
         274
       ],
       "bestOtherNumberMatches": [
+        {
+          "number": 274,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -6968,21 +7110,23 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        275
+      ],
       "containedElsewhere": [
         275
       ],
       "bestOtherNumberMatches": [
+        {
+          "number": 275,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -6994,21 +7138,23 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        276
+      ],
       "containedElsewhere": [
         276
       ],
       "bestOtherNumberMatches": [
+        {
+          "number": 276,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -7041,22 +7187,24 @@
     },
     {
       "number": 289,
-      "status": "text_mismatch_same_number",
+      "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        278
+      ],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
+        {
+          "number": 278,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -7065,22 +7213,24 @@
     },
     {
       "number": 290,
-      "status": "text_mismatch_same_number",
+      "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        279
+      ],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
+        {
+          "number": 279,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -7092,21 +7242,23 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        280
+      ],
       "containedElsewhere": [
         280
       ],
       "bestOtherNumberMatches": [
+        {
+          "number": 280,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -7115,22 +7267,24 @@
     },
     {
       "number": 292,
-      "status": "text_mismatch_same_number",
+      "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        281
+      ],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
+        {
+          "number": 281,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -7139,22 +7293,24 @@
     },
     {
       "number": 293,
-      "status": "text_mismatch_same_number",
+      "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        282
+      ],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
+        {
+          "number": 282,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -7163,22 +7319,24 @@
     },
     {
       "number": 294,
-      "status": "text_mismatch_same_number",
+      "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        283
+      ],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
+        {
+          "number": 283,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -7187,22 +7345,24 @@
     },
     {
       "number": 295,
-      "status": "text_mismatch_same_number",
+      "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        284
+      ],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
+        {
+          "number": 284,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -7214,21 +7374,23 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        285
+      ],
       "containedElsewhere": [
         285
       ],
       "bestOtherNumberMatches": [
+        {
+          "number": 285,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -7265,22 +7427,24 @@
     },
     {
       "number": 298,
-      "status": "text_mismatch_same_number",
+      "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        287
+      ],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
+        {
+          "number": 287,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -7292,21 +7456,23 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        288
+      ],
       "containedElsewhere": [
         288
       ],
       "bestOtherNumberMatches": [
+        {
+          "number": 288,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -7318,21 +7484,23 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        289
+      ],
       "containedElsewhere": [
         289
       ],
       "bestOtherNumberMatches": [
+        {
+          "number": 289,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -7393,22 +7561,24 @@
     },
     {
       "number": 303,
-      "status": "text_mismatch_same_number",
+      "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        292
+      ],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
+        {
+          "number": 292,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -7444,21 +7614,23 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        294
+      ],
       "containedElsewhere": [
         294
       ],
       "bestOtherNumberMatches": [
+        {
+          "number": 294,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -7470,21 +7642,23 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        295
+      ],
       "containedElsewhere": [
         295
       ],
       "bestOtherNumberMatches": [
+        {
+          "number": 295,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -7493,22 +7667,24 @@
     },
     {
       "number": 307,
-      "status": "text_mismatch_same_number",
+      "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        296
+      ],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
+        {
+          "number": 296,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -7520,21 +7696,23 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        297
+      ],
       "containedElsewhere": [
         297
       ],
       "bestOtherNumberMatches": [
+        {
+          "number": 297,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -7546,21 +7724,23 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        298
+      ],
       "containedElsewhere": [
         298
       ],
       "bestOtherNumberMatches": [
+        {
+          "number": 298,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -7619,22 +7799,24 @@
     },
     {
       "number": 312,
-      "status": "text_mismatch_same_number",
+      "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        300
+      ],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
+        {
+          "number": 300,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -7646,21 +7828,23 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        301
+      ],
       "containedElsewhere": [
         301
       ],
       "bestOtherNumberMatches": [
+        {
+          "number": 301,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -7669,22 +7853,24 @@
     },
     {
       "number": 314,
-      "status": "text_mismatch_same_number",
+      "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        302
+      ],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
+        {
+          "number": 302,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -7696,21 +7882,23 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        303
+      ],
       "containedElsewhere": [
         303
       ],
       "bestOtherNumberMatches": [
+        {
+          "number": 303,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -7719,22 +7907,24 @@
     },
     {
       "number": 316,
-      "status": "text_mismatch_same_number",
+      "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        304
+      ],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
+        {
+          "number": 304,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -7743,22 +7933,24 @@
     },
     {
       "number": 317,
-      "status": "text_mismatch_same_number",
+      "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        305
+      ],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
+        {
+          "number": 305,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -7770,21 +7962,23 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        306
+      ],
       "containedElsewhere": [
         306
       ],
       "bestOtherNumberMatches": [
+        {
+          "number": 306,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -7796,21 +7990,23 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        307
+      ],
       "containedElsewhere": [
         307
       ],
       "bestOtherNumberMatches": [
+        {
+          "number": 307,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -7822,21 +8018,23 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        308
+      ],
       "containedElsewhere": [
         308
       ],
       "bestOtherNumberMatches": [
+        {
+          "number": 308,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -7848,21 +8046,23 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        309
+      ],
       "containedElsewhere": [
         309
       ],
       "bestOtherNumberMatches": [
+        {
+          "number": 309,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -7898,21 +8098,23 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        311
+      ],
       "containedElsewhere": [
         311
       ],
       "bestOtherNumberMatches": [
+        {
+          "number": 311,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -7924,21 +8126,23 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        312
+      ],
       "containedElsewhere": [
         312
       ],
       "bestOtherNumberMatches": [
+        {
+          "number": 312,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -7947,22 +8151,24 @@
     },
     {
       "number": 325,
-      "status": "text_mismatch_same_number",
+      "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        313
+      ],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
+        {
+          "number": 313,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -8021,22 +8227,24 @@
     },
     {
       "number": 328,
-      "status": "text_mismatch_same_number",
+      "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        228
+      ],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
+        {
+          "number": 228,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -8197,22 +8405,24 @@
     },
     {
       "number": 335,
-      "status": "text_mismatch_same_number",
+      "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        324
+      ],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
+        {
+          "number": 324,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -8247,22 +8457,24 @@
     },
     {
       "number": 337,
-      "status": "text_mismatch_same_number",
+      "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        326
+      ],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
+        {
+          "number": 326,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -8271,22 +8483,24 @@
     },
     {
       "number": 338,
-      "status": "text_mismatch_same_number",
+      "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        327
+      ],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
+        {
+          "number": 327,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -8298,21 +8512,23 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        328
+      ],
       "containedElsewhere": [
         328
       ],
       "bestOtherNumberMatches": [
+        {
+          "number": 328,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -8321,22 +8537,24 @@
     },
     {
       "number": 340,
-      "status": "text_mismatch_same_number",
+      "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        329
+      ],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
+        {
+          "number": 329,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -8348,21 +8566,23 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        330
+      ],
       "containedElsewhere": [
         330
       ],
       "bestOtherNumberMatches": [
+        {
+          "number": 330,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -8374,21 +8594,23 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        331
+      ],
       "containedElsewhere": [
         331
       ],
       "bestOtherNumberMatches": [
+        {
+          "number": 331,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -8397,22 +8619,24 @@
     },
     {
       "number": 343,
-      "status": "text_mismatch_same_number",
+      "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        332
+      ],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
+        {
+          "number": 332,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -8447,22 +8671,24 @@
     },
     {
       "number": 345,
-      "status": "text_mismatch_same_number",
+      "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        334
+      ],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
+        {
+          "number": 334,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -8495,22 +8721,24 @@
     },
     {
       "number": 347,
-      "status": "text_mismatch_same_number",
+      "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        337
+      ],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
+        {
+          "number": 337,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -8522,21 +8750,23 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        338
+      ],
       "containedElsewhere": [
         338
       ],
       "bestOtherNumberMatches": [
+        {
+          "number": 338,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -8545,22 +8775,24 @@
     },
     {
       "number": 349,
-      "status": "text_mismatch_same_number",
+      "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        339
+      ],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
+        {
+          "number": 339,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -8569,22 +8801,25 @@
     },
     {
       "number": 350,
-      "status": "text_mismatch_same_number",
+      "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        68,
+        340
+      ],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
         {
+          "number": 68,
+          "score": 1
+        },
+        {
+          "number": 340,
+          "score": 1
+        },
+        {
           "number": 1,
-          "score": 0
-        },
-        {
-          "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -8593,22 +8828,24 @@
     },
     {
       "number": 351,
-      "status": "text_mismatch_same_number",
+      "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        341
+      ],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
+        {
+          "number": 341,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -8617,11 +8854,14 @@
     },
     {
       "number": 352,
-      "status": "text_mismatch_same_number",
+      "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
       "exactArabicElsewhere": [],
-      "containedElsewhere": [],
+      "containedElsewhere": [
+        343,
+        344
+      ],
       "bestOtherNumberMatches": [
         {
           "number": 1,
@@ -8641,22 +8881,24 @@
     },
     {
       "number": 353,
-      "status": "text_mismatch_same_number",
+      "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        345
+      ],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
+        {
+          "number": 345,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -8665,22 +8907,24 @@
     },
     {
       "number": 354,
-      "status": "text_mismatch_same_number",
+      "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        346
+      ],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
+        {
+          "number": 346,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -8692,21 +8936,23 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        347
+      ],
       "containedElsewhere": [
         347
       ],
       "bestOtherNumberMatches": [
+        {
+          "number": 347,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -8715,22 +8961,24 @@
     },
     {
       "number": 356,
-      "status": "text_mismatch_same_number",
+      "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        348
+      ],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
+        {
+          "number": 348,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -8766,21 +9014,23 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        350
+      ],
       "containedElsewhere": [
         350
       ],
       "bestOtherNumberMatches": [
+        {
+          "number": 350,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -8792,21 +9042,23 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        351
+      ],
       "containedElsewhere": [
         351
       ],
       "bestOtherNumberMatches": [
+        {
+          "number": 351,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -8841,22 +9093,24 @@
     },
     {
       "number": 361,
-      "status": "text_mismatch_same_number",
+      "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        353
+      ],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
+        {
+          "number": 353,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -8970,21 +9224,23 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        358
+      ],
       "containedElsewhere": [
         358
       ],
       "bestOtherNumberMatches": [
+        {
+          "number": 358,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -8996,21 +9252,23 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        359
+      ],
       "containedElsewhere": [
         359
       ],
       "bestOtherNumberMatches": [
+        {
+          "number": 359,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -9022,21 +9280,23 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        360
+      ],
       "containedElsewhere": [
         360
       ],
       "bestOtherNumberMatches": [
+        {
+          "number": 360,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -9048,21 +9308,23 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        361
+      ],
       "containedElsewhere": [
         361
       ],
       "bestOtherNumberMatches": [
+        {
+          "number": 361,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -9071,22 +9333,24 @@
     },
     {
       "number": 370,
-      "status": "text_mismatch_same_number",
+      "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        362
+      ],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
+        {
+          "number": 362,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -9098,21 +9362,23 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        363
+      ],
       "containedElsewhere": [
         363
       ],
       "bestOtherNumberMatches": [
+        {
+          "number": 363,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -9121,22 +9387,24 @@
     },
     {
       "number": 372,
-      "status": "text_mismatch_same_number",
+      "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        364
+      ],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
+        {
+          "number": 364,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -9148,21 +9416,23 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        365
+      ],
       "containedElsewhere": [
         365
       ],
       "bestOtherNumberMatches": [
+        {
+          "number": 365,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -9174,21 +9444,23 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        366
+      ],
       "containedElsewhere": [
         366
       ],
       "bestOtherNumberMatches": [
+        {
+          "number": 366,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -9200,21 +9472,23 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        367
+      ],
       "containedElsewhere": [
         367
       ],
       "bestOtherNumberMatches": [
+        {
+          "number": 367,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -9226,21 +9500,23 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        368
+      ],
       "containedElsewhere": [
         368
       ],
       "bestOtherNumberMatches": [
+        {
+          "number": 368,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -9278,21 +9554,23 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        371
+      ],
       "containedElsewhere": [
         371
       ],
       "bestOtherNumberMatches": [
+        {
+          "number": 371,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -9429,22 +9707,24 @@
     },
     {
       "number": 384,
-      "status": "text_mismatch_same_number",
+      "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        376
+      ],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
+        {
+          "number": 376,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -9456,21 +9736,23 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        377
+      ],
       "containedElsewhere": [
         377
       ],
       "bestOtherNumberMatches": [
+        {
+          "number": 377,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -9482,21 +9764,23 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        378
+      ],
       "containedElsewhere": [
         378
       ],
       "bestOtherNumberMatches": [
+        {
+          "number": 378,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -9532,21 +9816,23 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        380
+      ],
       "containedElsewhere": [
         380
       ],
       "bestOtherNumberMatches": [
+        {
+          "number": 380,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -9558,21 +9844,23 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        381
+      ],
       "containedElsewhere": [
         381
       ],
       "bestOtherNumberMatches": [
+        {
+          "number": 381,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -9584,21 +9872,23 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        382
+      ],
       "containedElsewhere": [
         382
       ],
       "bestOtherNumberMatches": [
+        {
+          "number": 382,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -9610,21 +9900,23 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        383
+      ],
       "containedElsewhere": [
         383
       ],
       "bestOtherNumberMatches": [
+        {
+          "number": 383,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -9636,21 +9928,23 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        384
+      ],
       "containedElsewhere": [
         384
       ],
       "bestOtherNumberMatches": [
+        {
+          "number": 384,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -9662,21 +9956,23 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        385
+      ],
       "containedElsewhere": [
         385
       ],
       "bestOtherNumberMatches": [
+        {
+          "number": 385,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -9685,22 +9981,24 @@
     },
     {
       "number": 394,
-      "status": "text_mismatch_same_number",
+      "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        386
+      ],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
+        {
+          "number": 386,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -9712,21 +10010,23 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        387
+      ],
       "containedElsewhere": [
         387
       ],
       "bestOtherNumberMatches": [
+        {
+          "number": 387,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -9735,11 +10035,14 @@
     },
     {
       "number": 396,
-      "status": "text_mismatch_same_number",
+      "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
       "exactArabicElsewhere": [],
-      "containedElsewhere": [],
+      "containedElsewhere": [
+        388,
+        389
+      ],
       "bestOtherNumberMatches": [
         {
           "number": 1,
@@ -9762,21 +10065,23 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        390
+      ],
       "containedElsewhere": [
         390
       ],
       "bestOtherNumberMatches": [
+        {
+          "number": 390,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -9788,21 +10093,23 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        391
+      ],
       "containedElsewhere": [
         391
       ],
       "bestOtherNumberMatches": [
+        {
+          "number": 391,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -9811,22 +10118,24 @@
     },
     {
       "number": 399,
-      "status": "text_mismatch_same_number",
+      "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        392
+      ],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
+        {
+          "number": 392,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -9838,21 +10147,23 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        393
+      ],
       "containedElsewhere": [
         393
       ],
       "bestOtherNumberMatches": [
+        {
+          "number": 393,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -9861,22 +10172,24 @@
     },
     {
       "number": 401,
-      "status": "text_mismatch_same_number",
+      "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        394
+      ],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
+        {
+          "number": 394,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -9885,22 +10198,24 @@
     },
     {
       "number": 402,
-      "status": "text_mismatch_same_number",
+      "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        395
+      ],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
+        {
+          "number": 395,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -9909,11 +10224,15 @@
     },
     {
       "number": 403,
-      "status": "text_mismatch_same_number",
+      "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
       "exactArabicElsewhere": [],
-      "containedElsewhere": [],
+      "containedElsewhere": [
+        396,
+        399,
+        400
+      ],
       "bestOtherNumberMatches": [
         {
           "number": 1,
@@ -9933,22 +10252,24 @@
     },
     {
       "number": 404,
-      "status": "text_mismatch_same_number",
+      "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        401
+      ],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
+        {
+          "number": 401,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -9983,22 +10304,24 @@
     },
     {
       "number": 406,
-      "status": "text_mismatch_same_number",
+      "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        403
+      ],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
+        {
+          "number": 403,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -10062,21 +10385,23 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        406
+      ],
       "containedElsewhere": [
         406
       ],
       "bestOtherNumberMatches": [
+        {
+          "number": 406,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -10085,22 +10410,24 @@
     },
     {
       "number": 410,
-      "status": "text_mismatch_same_number",
+      "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        407
+      ],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
+        {
+          "number": 407,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -10109,22 +10436,24 @@
     },
     {
       "number": 411,
-      "status": "text_mismatch_same_number",
+      "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        408
+      ],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
+        {
+          "number": 408,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -10133,22 +10462,24 @@
     },
     {
       "number": 412,
-      "status": "text_mismatch_same_number",
+      "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        409
+      ],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
+        {
+          "number": 409,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -10157,22 +10488,24 @@
     },
     {
       "number": 413,
-      "status": "text_mismatch_same_number",
+      "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        410
+      ],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
+        {
+          "number": 410,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -10184,21 +10517,23 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        411
+      ],
       "containedElsewhere": [
         411
       ],
       "bestOtherNumberMatches": [
+        {
+          "number": 411,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -10207,22 +10542,24 @@
     },
     {
       "number": 415,
-      "status": "text_mismatch_same_number",
+      "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        412
+      ],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
+        {
+          "number": 412,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -10231,22 +10568,24 @@
     },
     {
       "number": 416,
-      "status": "text_mismatch_same_number",
+      "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        413
+      ],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
+        {
+          "number": 413,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -10383,22 +10722,24 @@
     },
     {
       "number": 422,
-      "status": "text_mismatch_same_number",
+      "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        418
+      ],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
+        {
+          "number": 418,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -10410,21 +10751,23 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        419
+      ],
       "containedElsewhere": [
         419
       ],
       "bestOtherNumberMatches": [
+        {
+          "number": 419,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -10457,22 +10800,24 @@
     },
     {
       "number": 425,
-      "status": "text_mismatch_same_number",
+      "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        421
+      ],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
+        {
+          "number": 421,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -10484,21 +10829,23 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        422
+      ],
       "containedElsewhere": [
         422
       ],
       "bestOtherNumberMatches": [
+        {
+          "number": 422,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -10510,21 +10857,23 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        423
+      ],
       "containedElsewhere": [
         423
       ],
       "bestOtherNumberMatches": [
+        {
+          "number": 423,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -10536,21 +10885,23 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        424
+      ],
       "containedElsewhere": [
         424
       ],
       "bestOtherNumberMatches": [
+        {
+          "number": 424,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -10562,21 +10913,23 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        425
+      ],
       "containedElsewhere": [
         425
       ],
       "bestOtherNumberMatches": [
+        {
+          "number": 425,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -10588,21 +10941,23 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        426
+      ],
       "containedElsewhere": [
         426
       ],
       "bestOtherNumberMatches": [
+        {
+          "number": 426,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -10614,21 +10969,23 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        427
+      ],
       "containedElsewhere": [
         427
       ],
       "bestOtherNumberMatches": [
+        {
+          "number": 427,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -10666,21 +11023,23 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        429
+      ],
       "containedElsewhere": [
         429
       ],
       "bestOtherNumberMatches": [
+        {
+          "number": 429,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -10692,21 +11051,23 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        430
+      ],
       "containedElsewhere": [
         430
       ],
       "bestOtherNumberMatches": [
+        {
+          "number": 430,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -10718,21 +11079,23 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        431
+      ],
       "containedElsewhere": [
         431
       ],
       "bestOtherNumberMatches": [
+        {
+          "number": 431,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -10744,21 +11107,23 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        432
+      ],
       "containedElsewhere": [
         432
       ],
       "bestOtherNumberMatches": [
+        {
+          "number": 432,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -10767,22 +11132,24 @@
     },
     {
       "number": 437,
-      "status": "text_mismatch_same_number",
+      "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        433
+      ],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
+        {
+          "number": 433,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -10794,21 +11161,23 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        434
+      ],
       "containedElsewhere": [
         434
       ],
       "bestOtherNumberMatches": [
+        {
+          "number": 434,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -10822,7 +11191,7 @@
       "persianSameNumber": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [
-        436
+        435
       ],
       "bestOtherNumberMatches": [
         {
@@ -10869,22 +11238,25 @@
     },
     {
       "number": 441,
-      "status": "text_mismatch_same_number",
+      "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        171,
+        438
+      ],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
         {
+          "number": 171,
+          "score": 1
+        },
+        {
+          "number": 438,
+          "score": 1
+        },
+        {
           "number": 1,
-          "score": 0
-        },
-        {
-          "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -10896,21 +11268,23 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        439
+      ],
       "containedElsewhere": [
         439
       ],
       "bestOtherNumberMatches": [
+        {
+          "number": 439,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -10919,22 +11293,24 @@
     },
     {
       "number": 443,
-      "status": "text_mismatch_same_number",
+      "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        440
+      ],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
+        {
+          "number": 440,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -10943,22 +11319,24 @@
     },
     {
       "number": 444,
-      "status": "text_mismatch_same_number",
+      "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        441
+      ],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
+        {
+          "number": 441,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -10967,22 +11345,24 @@
     },
     {
       "number": 445,
-      "status": "text_mismatch_same_number",
+      "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        442
+      ],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
+        {
+          "number": 442,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -11017,22 +11397,24 @@
     },
     {
       "number": 447,
-      "status": "text_mismatch_same_number",
+      "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        444
+      ],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
+        {
+          "number": 444,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -11041,22 +11423,24 @@
     },
     {
       "number": 448,
-      "status": "text_mismatch_same_number",
+      "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        445
+      ],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
+        {
+          "number": 445,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -11089,22 +11473,24 @@
     },
     {
       "number": 450,
-      "status": "text_mismatch_same_number",
+      "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        447
+      ],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
+        {
+          "number": 447,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -11113,22 +11499,24 @@
     },
     {
       "number": 451,
-      "status": "text_mismatch_same_number",
+      "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        448
+      ],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
+        {
+          "number": 448,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -11137,22 +11525,24 @@
     },
     {
       "number": 452,
-      "status": "text_mismatch_same_number",
+      "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        449
+      ],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
+        {
+          "number": 449,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -11161,22 +11551,24 @@
     },
     {
       "number": 453,
-      "status": "text_mismatch_same_number",
+      "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        450
+      ],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
+        {
+          "number": 450,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -11185,22 +11577,24 @@
     },
     {
       "number": 454,
-      "status": "text_mismatch_same_number",
+      "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        451
+      ],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
+        {
+          "number": 451,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -11238,21 +11632,23 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        454
+      ],
       "containedElsewhere": [
         454
       ],
       "bestOtherNumberMatches": [
+        {
+          "number": 454,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -11290,21 +11686,23 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        456
+      ],
       "containedElsewhere": [
         456
       ],
       "bestOtherNumberMatches": [
+        {
+          "number": 456,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -11313,22 +11711,24 @@
     },
     {
       "number": 459,
-      "status": "text_mismatch_same_number",
+      "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        457
+      ],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
+        {
+          "number": 457,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -11340,21 +11740,23 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        458
+      ],
       "containedElsewhere": [
         458
       ],
       "bestOtherNumberMatches": [
+        {
+          "number": 458,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -11366,21 +11768,23 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        459
+      ],
       "containedElsewhere": [
         459
       ],
       "bestOtherNumberMatches": [
+        {
+          "number": 459,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -11389,22 +11793,24 @@
     },
     {
       "number": 462,
-      "status": "text_mismatch_same_number",
+      "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        460
+      ],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
+        {
+          "number": 460,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -11413,22 +11819,24 @@
     },
     {
       "number": 463,
-      "status": "text_mismatch_same_number",
+      "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        461
+      ],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
+        {
+          "number": 461,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -11437,22 +11845,24 @@
     },
     {
       "number": 464,
-      "status": "text_mismatch_same_number",
+      "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        462
+      ],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
+        {
+          "number": 462,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -11461,22 +11871,24 @@
     },
     {
       "number": 465,
-      "status": "text_mismatch_same_number",
+      "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        463
+      ],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
+        {
+          "number": 463,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -11488,21 +11900,23 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        464
+      ],
       "containedElsewhere": [
         464
       ],
       "bestOtherNumberMatches": [
+        {
+          "number": 464,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -11540,21 +11954,23 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        466
+      ],
       "containedElsewhere": [
         466
       ],
       "bestOtherNumberMatches": [
+        {
+          "number": 466,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -11590,21 +12006,23 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        468
+      ],
       "containedElsewhere": [
         468
       ],
       "bestOtherNumberMatches": [
+        {
+          "number": 468,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -11616,21 +12034,23 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        469
+      ],
       "containedElsewhere": [
         469
       ],
       "bestOtherNumberMatches": [
+        {
+          "number": 469,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -11666,22 +12086,25 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        181,
+        471
+      ],
       "containedElsewhere": [
         181,
         471
       ],
       "bestOtherNumberMatches": [
         {
+          "number": 181,
+          "score": 1
+        },
+        {
+          "number": 471,
+          "score": 1
+        },
+        {
           "number": 1,
-          "score": 0
-        },
-        {
-          "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -11792,22 +12215,24 @@
     },
     {
       "number": 478,
-      "status": "text_mismatch_same_number",
+      "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        477
+      ],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
+        {
+          "number": 477,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -11819,21 +12244,23 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        478
+      ],
       "containedElsewhere": [
         478
       ],
       "bestOtherNumberMatches": [
+        {
+          "number": 478,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
@@ -11845,21 +12272,23 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
-      "exactArabicElsewhere": [],
+      "exactArabicElsewhere": [
+        479
+      ],
       "containedElsewhere": [
         479
       ],
       "bestOtherNumberMatches": [
+        {
+          "number": 479,
+          "score": 1
+        },
         {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
-          "score": 0
-        },
-        {
-          "number": 3,
           "score": 0
         }
       ],
