@@ -14,7 +14,8 @@ try {
   await page.goto('http://127.0.0.1:4173/tasbih/', { waitUntil: 'domcontentloaded' });
   await page.evaluate(() => { window.page('nahj'); });
   await page.locator('#nahjType').selectOption('khutba');
-  await page.waitForFunction(() => document.querySelector('#nahjContent')?.innerText.includes('خطبه'));
+  await page.evaluate(() => window.loadNahj());
+  await page.waitForFunction(() => document.querySelector('#nahjType')?.value === 'khutba' && document.querySelector('#nahjContent .readerTop b')?.textContent.includes('خطبه اول'));
   assert.match(await page.locator('#nahjStatus').innerText(), /هنوز در حال مقابله/);
   assert.match(await page.locator('#nahjContent').innerText(), /خطبه/);
   assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > window.innerWidth), false, 'Mobile layout should not overflow horizontally');
