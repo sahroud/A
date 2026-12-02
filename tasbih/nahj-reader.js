@@ -9,7 +9,7 @@ async function loadNahjCorpus(){
   fetch('./nahj/candidate/hekmat.json').then(r=>{if(!r.ok)throw Error('hekmat.json: '+r.status);return r.json()}),
   fetch('./nahj/candidate/khutba.json').then(r=>{if(!r.ok)throw Error('khutba.json: '+r.status);return r.json()}),
   fetch('./nahj/candidate/nameh.json').then(r=>{if(!r.ok)throw Error('nameh.json: '+r.status);return r.json()})
- ]).then(([hekmat,khutba,nameh])=>(window.__nahjCorpus={hekmat:hekmat.filter(rec=>Number(rec.number)>=1&&Number(rec.number)<=169),khutba,nameh})).catch(e=>{window.__nahjCorpusPromise=null;throw e});
+ ]).then(([hekmat,khutba,nameh])=>(window.__nahjCorpus={hekmat:hekmat.filter(rec=>Number(rec.number)>=1&&Number(rec.number)<=169),khutba:khutba.filter(rec=>Number(rec.number)===1),nameh:nameh.filter(rec=>Number(rec.number)===1)})).catch(e=>{window.__nahjCorpusPromise=null;throw e});
  return window.__nahjCorpusPromise;
 }
 
