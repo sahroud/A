@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T09:46:12.491Z",
+  "generatedAt": "2026-12-02T09:46:41.753Z",
   "candidateSource": "fa.balaghah.net",
   "independentSource": "persianquran.com — explicit Ansiarian translation heading",
   "counts": {
@@ -14,6 +14,7 @@
       "status": "exact_match_same_number",
       "arabicSameNumber": true,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -38,6 +39,7 @@
       "status": "exact_match_same_number",
       "arabicSameNumber": true,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -62,6 +64,7 @@
       "status": "arabic_match_same_number_translation_or_note_difference",
       "arabicSameNumber": true,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -86,6 +89,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [
         5
@@ -112,6 +116,7 @@
       "status": "text_mismatch_same_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -136,6 +141,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         7
       ],
@@ -164,6 +170,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         8
       ],
@@ -192,6 +199,7 @@
       "status": "text_mismatch_same_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -216,6 +224,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         10
       ],
@@ -244,6 +253,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         11
       ],
@@ -272,6 +282,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         12
       ],
@@ -300,6 +311,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         13
       ],
@@ -328,6 +340,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         14
       ],
@@ -354,6 +367,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         15
       ],
@@ -380,6 +394,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         16
       ],
@@ -406,6 +421,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [
         17
@@ -432,6 +448,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         18
       ],
@@ -460,6 +477,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         19
       ],
@@ -486,6 +504,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         20
       ],
@@ -514,6 +533,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         21
       ],
@@ -542,6 +562,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         22
       ],
@@ -570,6 +591,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         23
       ],
@@ -596,6 +618,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         24
       ],
@@ -624,6 +647,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         25
       ],
@@ -652,6 +676,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         26
       ],
@@ -680,6 +705,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         27
       ],
@@ -706,6 +732,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         28
       ],
@@ -732,6 +759,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         29
       ],
@@ -758,6 +786,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         30
       ],
@@ -784,6 +813,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [
         31
@@ -810,6 +840,7 @@
       "status": "text_mismatch_same_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -834,6 +865,7 @@
       "status": "arabic_match_same_number_translation_or_note_difference",
       "arabicSameNumber": true,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -858,6 +890,7 @@
       "status": "exact_match_same_number",
       "arabicSameNumber": true,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -882,6 +915,7 @@
       "status": "arabic_match_same_number_translation_or_note_difference",
       "arabicSameNumber": true,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -906,6 +940,7 @@
       "status": "exact_match_same_number",
       "arabicSameNumber": true,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -930,6 +965,7 @@
       "status": "arabic_match_same_number_translation_or_note_difference",
       "arabicSameNumber": true,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -954,6 +990,7 @@
       "status": "exact_match_same_number",
       "arabicSameNumber": true,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -978,6 +1015,7 @@
       "status": "exact_match_same_number",
       "arabicSameNumber": true,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -1002,6 +1040,7 @@
       "status": "exact_match_same_number",
       "arabicSameNumber": true,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -1026,6 +1065,7 @@
       "status": "exact_match_same_number",
       "arabicSameNumber": true,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -1050,6 +1090,7 @@
       "status": "exact_match_same_number",
       "arabicSameNumber": true,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -1074,6 +1115,7 @@
       "status": "text_mismatch_same_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -1098,6 +1140,7 @@
       "status": "exact_match_same_number",
       "arabicSameNumber": true,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -1122,6 +1165,7 @@
       "status": "exact_match_same_number",
       "arabicSameNumber": true,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -1146,6 +1190,7 @@
       "status": "exact_match_same_number",
       "arabicSameNumber": true,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -1170,6 +1215,7 @@
       "status": "exact_match_same_number",
       "arabicSameNumber": true,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -1194,6 +1240,7 @@
       "status": "exact_match_same_number",
       "arabicSameNumber": true,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -1218,6 +1265,7 @@
       "status": "exact_match_same_number",
       "arabicSameNumber": true,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -1242,6 +1290,7 @@
       "status": "exact_match_same_number",
       "arabicSameNumber": true,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -1266,6 +1315,7 @@
       "status": "exact_match_same_number",
       "arabicSameNumber": true,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -1290,6 +1340,7 @@
       "status": "exact_match_same_number",
       "arabicSameNumber": true,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -1314,6 +1365,7 @@
       "status": "exact_match_same_number",
       "arabicSameNumber": true,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -1338,6 +1390,7 @@
       "status": "exact_match_same_number",
       "arabicSameNumber": true,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -1362,6 +1415,7 @@
       "status": "exact_match_same_number",
       "arabicSameNumber": true,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -1386,6 +1440,7 @@
       "status": "exact_match_same_number",
       "arabicSameNumber": true,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -1410,6 +1465,7 @@
       "status": "arabic_match_same_number_translation_or_note_difference",
       "arabicSameNumber": true,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -1434,6 +1490,7 @@
       "status": "text_mismatch_same_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -1458,6 +1515,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         62
       ],
@@ -1486,6 +1544,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         58
       ],
@@ -1512,6 +1571,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         59
       ],
@@ -1538,6 +1598,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         60
       ],
@@ -1564,6 +1625,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         61
       ],
@@ -1590,6 +1652,7 @@
       "status": "arabic_match_same_number_translation_or_note_difference",
       "arabicSameNumber": true,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -1614,6 +1677,7 @@
       "status": "exact_match_same_number",
       "arabicSameNumber": true,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -1638,6 +1702,7 @@
       "status": "arabic_match_same_number_translation_or_note_difference",
       "arabicSameNumber": true,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -1662,6 +1727,7 @@
       "status": "arabic_match_same_number_translation_or_note_difference",
       "arabicSameNumber": true,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -1686,6 +1752,7 @@
       "status": "arabic_match_same_number_translation_or_note_difference",
       "arabicSameNumber": true,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -1710,6 +1777,7 @@
       "status": "arabic_match_same_number_translation_or_note_difference",
       "arabicSameNumber": true,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         340
       ],
@@ -1736,6 +1804,7 @@
       "status": "exact_match_same_number",
       "arabicSameNumber": true,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -1760,6 +1829,7 @@
       "status": "arabic_match_same_number_translation_or_note_difference",
       "arabicSameNumber": true,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -1784,6 +1854,7 @@
       "status": "arabic_match_same_number_translation_or_note_difference",
       "arabicSameNumber": true,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -1808,6 +1879,7 @@
       "status": "exact_match_same_number",
       "arabicSameNumber": true,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -1832,6 +1904,7 @@
       "status": "exact_match_same_number",
       "arabicSameNumber": true,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -1856,6 +1929,7 @@
       "status": "arabic_match_same_number_translation_or_note_difference",
       "arabicSameNumber": true,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -1880,6 +1954,7 @@
       "status": "exact_match_same_number",
       "arabicSameNumber": true,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -1904,6 +1979,7 @@
       "status": "exact_match_same_number",
       "arabicSameNumber": true,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -1928,6 +2004,7 @@
       "status": "exact_match_same_number",
       "arabicSameNumber": true,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -1952,6 +2029,7 @@
       "status": "exact_match_same_number",
       "arabicSameNumber": true,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -1976,6 +2054,7 @@
       "status": "exact_match_same_number",
       "arabicSameNumber": true,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -2000,6 +2079,7 @@
       "status": "text_mismatch_same_number",
       "arabicSameNumber": false,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -2024,6 +2104,7 @@
       "status": "text_mismatch_same_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -2048,6 +2129,7 @@
       "status": "exact_match_same_number",
       "arabicSameNumber": true,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -2072,6 +2154,7 @@
       "status": "text_mismatch_same_number",
       "arabicSameNumber": false,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -2096,6 +2179,7 @@
       "status": "exact_match_same_number",
       "arabicSameNumber": true,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -2120,6 +2204,7 @@
       "status": "exact_match_same_number",
       "arabicSameNumber": true,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -2144,6 +2229,7 @@
       "status": "exact_match_same_number",
       "arabicSameNumber": true,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -2168,6 +2254,7 @@
       "status": "exact_match_same_number",
       "arabicSameNumber": true,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -2192,6 +2279,7 @@
       "status": "exact_match_same_number",
       "arabicSameNumber": true,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -2216,6 +2304,7 @@
       "status": "exact_match_same_number",
       "arabicSameNumber": true,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -2240,6 +2329,7 @@
       "status": "exact_match_same_number",
       "arabicSameNumber": true,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -2264,6 +2354,7 @@
       "status": "exact_match_same_number",
       "arabicSameNumber": true,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [
         196
@@ -2290,6 +2381,7 @@
       "status": "exact_match_same_number",
       "arabicSameNumber": true,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -2314,6 +2406,7 @@
       "status": "text_mismatch_same_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -2338,6 +2431,7 @@
       "status": "exact_match_same_number",
       "arabicSameNumber": true,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -2362,6 +2456,7 @@
       "status": "exact_match_same_number",
       "arabicSameNumber": true,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -2386,6 +2481,7 @@
       "status": "exact_match_same_number",
       "arabicSameNumber": true,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -2410,6 +2506,7 @@
       "status": "text_mismatch_same_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -2434,6 +2531,7 @@
       "status": "exact_match_same_number",
       "arabicSameNumber": true,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -2458,6 +2556,7 @@
       "status": "exact_match_same_number",
       "arabicSameNumber": true,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -2482,6 +2581,7 @@
       "status": "exact_match_same_number",
       "arabicSameNumber": true,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -2506,6 +2606,7 @@
       "status": "exact_match_same_number",
       "arabicSameNumber": true,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -2530,6 +2631,7 @@
       "status": "exact_match_same_number",
       "arabicSameNumber": true,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -2554,6 +2656,7 @@
       "status": "text_mismatch_same_number",
       "arabicSameNumber": false,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -2578,6 +2681,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [
         103
@@ -2604,6 +2708,7 @@
       "status": "text_mismatch_same_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -2628,6 +2733,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         105
       ],
@@ -2656,6 +2762,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         106
       ],
@@ -2684,6 +2791,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         107
       ],
@@ -2710,6 +2818,7 @@
       "status": "text_mismatch_same_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -2734,6 +2843,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         109
       ],
@@ -2762,6 +2872,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         110
       ],
@@ -2790,6 +2901,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         111
       ],
@@ -2818,6 +2930,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         112
       ],
@@ -2846,6 +2959,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         113
       ],
@@ -2874,6 +2988,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [
         114
@@ -2900,6 +3015,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         115
       ],
@@ -2928,6 +3044,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         116
       ],
@@ -2954,6 +3071,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         117
       ],
@@ -2980,6 +3098,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         118
       ],
@@ -3008,6 +3127,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [
         119
@@ -3034,6 +3154,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         120
       ],
@@ -3062,6 +3183,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [
         121
@@ -3088,6 +3210,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         122
       ],
@@ -3116,6 +3239,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         123
       ],
@@ -3142,6 +3266,7 @@
       "status": "text_mismatch_same_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -3166,6 +3291,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         125
       ],
@@ -3194,6 +3320,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         126
       ],
@@ -3222,6 +3349,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         127
       ],
@@ -3250,6 +3378,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         128
       ],
@@ -3276,6 +3405,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         129
       ],
@@ -3304,6 +3434,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [
         130
@@ -3330,6 +3461,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         131
       ],
@@ -3358,6 +3490,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         132
       ],
@@ -3386,6 +3519,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         133
       ],
@@ -3414,6 +3548,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         134
       ],
@@ -3442,6 +3577,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         135
       ],
@@ -3470,6 +3606,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         136
       ],
@@ -3496,6 +3633,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         137
       ],
@@ -3522,6 +3660,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         138
       ],
@@ -3548,6 +3687,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         139
       ],
@@ -3574,6 +3714,7 @@
       "status": "text_mismatch_same_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -3598,6 +3739,7 @@
       "status": "arabic_match_same_number_translation_or_note_difference",
       "arabicSameNumber": true,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -3622,6 +3764,7 @@
       "status": "exact_match_same_number",
       "arabicSameNumber": true,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -3646,6 +3789,7 @@
       "status": "exact_match_same_number",
       "arabicSameNumber": true,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -3670,6 +3814,7 @@
       "status": "exact_match_same_number",
       "arabicSameNumber": true,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -3694,6 +3839,7 @@
       "status": "exact_match_same_number",
       "arabicSameNumber": true,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -3718,6 +3864,7 @@
       "status": "arabic_match_same_number_translation_or_note_difference",
       "arabicSameNumber": true,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -3742,6 +3889,7 @@
       "status": "arabic_match_same_number_translation_or_note_difference",
       "arabicSameNumber": true,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -3766,6 +3914,7 @@
       "status": "text_mismatch_same_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -3790,6 +3939,7 @@
       "status": "arabic_match_same_number_translation_or_note_difference",
       "arabicSameNumber": true,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -3814,6 +3964,7 @@
       "status": "exact_match_same_number",
       "arabicSameNumber": true,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -3838,6 +3989,7 @@
       "status": "exact_match_same_number",
       "arabicSameNumber": true,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -3862,6 +4014,7 @@
       "status": "exact_match_same_number",
       "arabicSameNumber": true,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -3886,6 +4039,7 @@
       "status": "arabic_match_same_number_translation_or_note_difference",
       "arabicSameNumber": true,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -3910,6 +4064,7 @@
       "status": "exact_match_same_number",
       "arabicSameNumber": true,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -3934,6 +4089,7 @@
       "status": "exact_match_same_number",
       "arabicSameNumber": true,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -3958,6 +4114,7 @@
       "status": "exact_match_same_number",
       "arabicSameNumber": true,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -3982,6 +4139,7 @@
       "status": "exact_match_same_number",
       "arabicSameNumber": true,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -4006,6 +4164,7 @@
       "status": "arabic_match_same_number_translation_or_note_difference",
       "arabicSameNumber": true,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -4030,6 +4189,7 @@
       "status": "exact_match_same_number",
       "arabicSameNumber": true,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -4054,6 +4214,7 @@
       "status": "arabic_match_same_number_translation_or_note_difference",
       "arabicSameNumber": true,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -4078,6 +4239,7 @@
       "status": "arabic_match_same_number_translation_or_note_difference",
       "arabicSameNumber": true,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -4102,6 +4264,7 @@
       "status": "exact_match_same_number",
       "arabicSameNumber": true,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -4126,6 +4289,7 @@
       "status": "arabic_match_same_number_translation_or_note_difference",
       "arabicSameNumber": true,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -4150,6 +4314,7 @@
       "status": "exact_match_same_number",
       "arabicSameNumber": true,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -4174,6 +4339,7 @@
       "status": "arabic_match_same_number_translation_or_note_difference",
       "arabicSameNumber": true,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -4198,6 +4364,7 @@
       "status": "arabic_match_same_number_translation_or_note_difference",
       "arabicSameNumber": true,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -4222,6 +4389,7 @@
       "status": "arabic_match_same_number_translation_or_note_difference",
       "arabicSameNumber": true,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -4246,6 +4414,7 @@
       "status": "arabic_match_same_number_translation_or_note_difference",
       "arabicSameNumber": true,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -4270,6 +4439,7 @@
       "status": "arabic_match_same_number_translation_or_note_difference",
       "arabicSameNumber": true,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -4294,6 +4464,7 @@
       "status": "arabic_match_same_number_translation_or_note_difference",
       "arabicSameNumber": true,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         438
       ],
@@ -4320,6 +4491,7 @@
       "status": "exact_match_same_number",
       "arabicSameNumber": true,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -4344,6 +4516,7 @@
       "status": "exact_match_same_number",
       "arabicSameNumber": true,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -4368,6 +4541,7 @@
       "status": "exact_match_same_number",
       "arabicSameNumber": true,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -4392,6 +4566,7 @@
       "status": "arabic_match_same_number_translation_or_note_difference",
       "arabicSameNumber": true,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -4416,6 +4591,7 @@
       "status": "arabic_match_same_number_translation_or_note_difference",
       "arabicSameNumber": true,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -4440,6 +4616,7 @@
       "status": "arabic_match_same_number_translation_or_note_difference",
       "arabicSameNumber": true,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -4464,6 +4641,7 @@
       "status": "arabic_match_same_number_translation_or_note_difference",
       "arabicSameNumber": true,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -4488,6 +4666,7 @@
       "status": "arabic_match_same_number_translation_or_note_difference",
       "arabicSameNumber": true,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -4512,6 +4691,7 @@
       "status": "exact_match_same_number",
       "arabicSameNumber": true,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -4536,6 +4716,7 @@
       "status": "exact_match_same_number",
       "arabicSameNumber": true,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         471
       ],
@@ -4564,6 +4745,7 @@
       "status": "exact_match_same_number",
       "arabicSameNumber": true,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -4588,6 +4770,7 @@
       "status": "arabic_match_same_number_translation_or_note_difference",
       "arabicSameNumber": true,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -4612,6 +4795,7 @@
       "status": "exact_match_same_number",
       "arabicSameNumber": true,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -4636,6 +4820,7 @@
       "status": "exact_match_same_number",
       "arabicSameNumber": true,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -4660,6 +4845,7 @@
       "status": "arabic_match_same_number_translation_or_note_difference",
       "arabicSameNumber": true,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -4684,6 +4870,7 @@
       "status": "arabic_match_same_number_translation_or_note_difference",
       "arabicSameNumber": true,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -4708,6 +4895,7 @@
       "status": "arabic_match_same_number_translation_or_note_difference",
       "arabicSameNumber": true,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -4732,6 +4920,7 @@
       "status": "exact_match_same_number",
       "arabicSameNumber": true,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -4756,6 +4945,7 @@
       "status": "exact_match_same_number",
       "arabicSameNumber": true,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -4780,6 +4970,7 @@
       "status": "exact_match_same_number",
       "arabicSameNumber": true,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -4804,6 +4995,7 @@
       "status": "exact_match_same_number",
       "arabicSameNumber": true,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -4828,6 +5020,7 @@
       "status": "exact_match_same_number",
       "arabicSameNumber": true,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -4852,6 +5045,7 @@
       "status": "exact_match_same_number",
       "arabicSameNumber": true,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -4876,6 +5070,7 @@
       "status": "arabic_match_same_number_translation_or_note_difference",
       "arabicSameNumber": true,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -4900,6 +5095,7 @@
       "status": "exact_match_same_number",
       "arabicSameNumber": true,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [
         91
@@ -4926,6 +5122,7 @@
       "status": "text_mismatch_same_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -4950,6 +5147,7 @@
       "status": "exact_match_same_number",
       "arabicSameNumber": true,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -4974,6 +5172,7 @@
       "status": "text_mismatch_same_number",
       "arabicSameNumber": false,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -4998,6 +5197,7 @@
       "status": "exact_match_same_number",
       "arabicSameNumber": true,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -5022,6 +5222,7 @@
       "status": "exact_match_same_number",
       "arabicSameNumber": true,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -5046,6 +5247,7 @@
       "status": "exact_match_same_number",
       "arabicSameNumber": true,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -5070,6 +5272,7 @@
       "status": "exact_match_same_number",
       "arabicSameNumber": true,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -5094,6 +5297,7 @@
       "status": "exact_match_same_number",
       "arabicSameNumber": true,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -5118,6 +5322,7 @@
       "status": "exact_match_same_number",
       "arabicSameNumber": true,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -5142,6 +5347,7 @@
       "status": "exact_match_same_number",
       "arabicSameNumber": true,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -5166,6 +5372,7 @@
       "status": "exact_match_same_number",
       "arabicSameNumber": true,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -5190,6 +5397,7 @@
       "status": "exact_match_same_number",
       "arabicSameNumber": true,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -5214,6 +5422,7 @@
       "status": "exact_match_same_number",
       "arabicSameNumber": true,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -5238,6 +5447,7 @@
       "status": "exact_match_same_number",
       "arabicSameNumber": true,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -5262,6 +5472,7 @@
       "status": "arabic_match_same_number_translation_or_note_difference",
       "arabicSameNumber": true,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -5286,6 +5497,7 @@
       "status": "exact_match_same_number",
       "arabicSameNumber": true,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -5310,6 +5522,7 @@
       "status": "arabic_match_same_number_translation_or_note_difference",
       "arabicSameNumber": true,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -5334,6 +5547,7 @@
       "status": "arabic_match_same_number_translation_or_note_difference",
       "arabicSameNumber": true,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -5358,6 +5572,7 @@
       "status": "arabic_match_same_number_translation_or_note_difference",
       "arabicSameNumber": true,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -5382,6 +5597,7 @@
       "status": "arabic_match_same_number_translation_or_note_difference",
       "arabicSameNumber": true,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -5406,6 +5622,7 @@
       "status": "arabic_match_same_number_translation_or_note_difference",
       "arabicSameNumber": true,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -5430,6 +5647,7 @@
       "status": "arabic_match_same_number_translation_or_note_difference",
       "arabicSameNumber": true,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -5454,6 +5672,7 @@
       "status": "exact_match_same_number",
       "arabicSameNumber": true,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -5478,6 +5697,7 @@
       "status": "arabic_match_same_number_translation_or_note_difference",
       "arabicSameNumber": true,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -5502,6 +5722,7 @@
       "status": "exact_match_same_number",
       "arabicSameNumber": true,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -5526,6 +5747,7 @@
       "status": "arabic_match_same_number_translation_or_note_difference",
       "arabicSameNumber": true,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -5550,6 +5772,7 @@
       "status": "exact_match_same_number",
       "arabicSameNumber": true,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -5574,6 +5797,7 @@
       "status": "arabic_match_same_number_translation_or_note_difference",
       "arabicSameNumber": true,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -5598,6 +5822,7 @@
       "status": "arabic_match_same_number_translation_or_note_difference",
       "arabicSameNumber": true,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -5622,6 +5847,7 @@
       "status": "arabic_match_same_number_translation_or_note_difference",
       "arabicSameNumber": true,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -5646,6 +5872,7 @@
       "status": "exact_match_same_number",
       "arabicSameNumber": true,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -5670,6 +5897,7 @@
       "status": "exact_match_same_number",
       "arabicSameNumber": true,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -5694,6 +5922,7 @@
       "status": "text_mismatch_same_number",
       "arabicSameNumber": false,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -5718,6 +5947,7 @@
       "status": "exact_match_same_number",
       "arabicSameNumber": true,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -5742,6 +5972,7 @@
       "status": "exact_match_same_number",
       "arabicSameNumber": true,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -5766,6 +5997,7 @@
       "status": "exact_match_same_number",
       "arabicSameNumber": true,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -5790,6 +6022,7 @@
       "status": "exact_match_same_number",
       "arabicSameNumber": true,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -5814,6 +6047,7 @@
       "status": "exact_match_same_number",
       "arabicSameNumber": true,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -5838,6 +6072,7 @@
       "status": "text_mismatch_same_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -5862,6 +6097,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [
         325
@@ -5888,6 +6124,7 @@
       "status": "exact_match_same_number",
       "arabicSameNumber": true,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -5912,6 +6149,7 @@
       "status": "exact_match_same_number",
       "arabicSameNumber": true,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -5936,6 +6174,7 @@
       "status": "exact_match_same_number",
       "arabicSameNumber": true,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -5960,6 +6199,7 @@
       "status": "exact_match_same_number",
       "arabicSameNumber": true,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -5984,6 +6224,7 @@
       "status": "arabic_match_same_number_translation_or_note_difference",
       "arabicSameNumber": true,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -6008,6 +6249,7 @@
       "status": "exact_match_same_number",
       "arabicSameNumber": true,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -6032,6 +6274,7 @@
       "status": "arabic_match_same_number_translation_or_note_difference",
       "arabicSameNumber": true,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -6056,6 +6299,7 @@
       "status": "exact_match_same_number",
       "arabicSameNumber": true,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -6080,6 +6324,7 @@
       "status": "arabic_match_same_number_translation_or_note_difference",
       "arabicSameNumber": true,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -6104,6 +6349,7 @@
       "status": "exact_match_same_number",
       "arabicSameNumber": true,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -6128,6 +6374,7 @@
       "status": "arabic_match_same_number_translation_or_note_difference",
       "arabicSameNumber": true,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -6152,6 +6399,7 @@
       "status": "arabic_match_same_number_translation_or_note_difference",
       "arabicSameNumber": true,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -6176,6 +6424,7 @@
       "status": "arabic_match_same_number_translation_or_note_difference",
       "arabicSameNumber": true,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -6200,6 +6449,7 @@
       "status": "exact_match_same_number",
       "arabicSameNumber": true,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -6224,6 +6474,7 @@
       "status": "arabic_match_same_number_translation_or_note_difference",
       "arabicSameNumber": true,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -6248,6 +6499,7 @@
       "status": "exact_match_same_number",
       "arabicSameNumber": true,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -6272,6 +6524,7 @@
       "status": "exact_match_same_number",
       "arabicSameNumber": true,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -6296,6 +6549,7 @@
       "status": "exact_match_same_number",
       "arabicSameNumber": true,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -6320,6 +6574,7 @@
       "status": "exact_match_same_number",
       "arabicSameNumber": true,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -6344,6 +6599,7 @@
       "status": "arabic_match_same_number_translation_or_note_difference",
       "arabicSameNumber": true,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -6368,6 +6624,7 @@
       "status": "exact_match_same_number",
       "arabicSameNumber": true,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -6392,6 +6649,7 @@
       "status": "exact_match_same_number",
       "arabicSameNumber": true,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -6416,6 +6674,7 @@
       "status": "exact_match_same_number",
       "arabicSameNumber": true,
       "persianSameNumber": true,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -6440,6 +6699,7 @@
       "status": "arabic_match_same_number_translation_or_note_difference",
       "arabicSameNumber": true,
       "persianSameNumber": false,
+      "independentTranslationMissing": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -6464,6 +6724,7 @@
       "status": "text_mismatch_same_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -6488,6 +6749,7 @@
       "status": "text_mismatch_same_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -6512,6 +6774,7 @@
       "status": "text_mismatch_same_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -6536,6 +6799,7 @@
       "status": "text_mismatch_same_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -6560,6 +6824,7 @@
       "status": "text_mismatch_same_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -6584,6 +6849,7 @@
       "status": "text_mismatch_same_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -6608,6 +6874,7 @@
       "status": "text_mismatch_same_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -6632,6 +6899,7 @@
       "status": "text_mismatch_same_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -6656,6 +6924,7 @@
       "status": "text_mismatch_same_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -6680,6 +6949,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [
         261
@@ -6706,6 +6976,7 @@
       "status": "text_mismatch_same_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -6730,6 +7001,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [
         261
@@ -6756,6 +7028,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         262
       ],
@@ -6784,6 +7057,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         263
       ],
@@ -6810,6 +7084,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         264
       ],
@@ -6838,6 +7113,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [
         265
@@ -6864,6 +7140,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         266
       ],
@@ -6892,6 +7169,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         267
       ],
@@ -6920,6 +7198,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         268
       ],
@@ -6948,6 +7227,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [
         269
@@ -6974,6 +7254,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [
         270
@@ -7000,6 +7281,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         271
       ],
@@ -7026,6 +7308,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         272
       ],
@@ -7054,6 +7337,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         273
       ],
@@ -7082,6 +7366,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         274
       ],
@@ -7110,6 +7395,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         275
       ],
@@ -7138,6 +7424,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         276
       ],
@@ -7166,6 +7453,7 @@
       "status": "text_mismatch_same_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -7190,6 +7478,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         278
       ],
@@ -7216,6 +7505,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         279
       ],
@@ -7242,6 +7532,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         280
       ],
@@ -7270,6 +7561,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         281
       ],
@@ -7296,6 +7588,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         282
       ],
@@ -7322,6 +7615,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         283
       ],
@@ -7348,6 +7642,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         284
       ],
@@ -7374,6 +7669,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         285
       ],
@@ -7402,6 +7698,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         286
       ],
@@ -7430,6 +7727,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         287
       ],
@@ -7456,6 +7754,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         288
       ],
@@ -7484,6 +7783,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         289
       ],
@@ -7512,6 +7812,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [
         290
@@ -7538,6 +7839,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [
         291
@@ -7564,6 +7866,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         292
       ],
@@ -7590,6 +7893,7 @@
       "status": "text_mismatch_same_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -7614,6 +7918,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         294
       ],
@@ -7642,6 +7947,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         295
       ],
@@ -7670,6 +7976,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         296
       ],
@@ -7696,6 +8003,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         297
       ],
@@ -7724,6 +8032,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         298
       ],
@@ -7752,6 +8061,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [
         299
@@ -7778,6 +8088,7 @@
       "status": "text_mismatch_same_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -7802,6 +8113,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         300
       ],
@@ -7828,6 +8140,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         301
       ],
@@ -7856,6 +8169,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         302
       ],
@@ -7882,6 +8196,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         303
       ],
@@ -7910,6 +8225,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         304
       ],
@@ -7936,6 +8252,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         305
       ],
@@ -7962,6 +8279,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         306
       ],
@@ -7990,6 +8308,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         307
       ],
@@ -8018,6 +8337,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         308
       ],
@@ -8046,6 +8366,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         309
       ],
@@ -8074,6 +8395,7 @@
       "status": "text_mismatch_same_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -8098,6 +8420,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         311
       ],
@@ -8126,6 +8449,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         312
       ],
@@ -8154,6 +8478,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         313
       ],
@@ -8180,6 +8505,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [
         314
@@ -8206,6 +8532,7 @@
       "status": "text_mismatch_same_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -8230,6 +8557,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         228
       ],
@@ -8256,6 +8584,7 @@
       "status": "text_mismatch_same_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -8280,6 +8609,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [
         318
@@ -8306,6 +8636,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [
         319
@@ -8332,6 +8663,7 @@
       "status": "text_mismatch_same_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -8356,6 +8688,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [
         322
@@ -8382,6 +8715,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [
         323
@@ -8408,6 +8742,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         324
       ],
@@ -8434,6 +8769,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [
         325
@@ -8460,6 +8796,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         326
       ],
@@ -8486,6 +8823,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         327
       ],
@@ -8512,6 +8850,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         328
       ],
@@ -8540,6 +8879,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         329
       ],
@@ -8566,6 +8906,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         330
       ],
@@ -8594,6 +8935,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         331
       ],
@@ -8622,6 +8964,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         332
       ],
@@ -8648,6 +8991,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [
         333
@@ -8674,6 +9018,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         334
       ],
@@ -8700,6 +9045,7 @@
       "status": "text_mismatch_same_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -8724,6 +9070,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         337
       ],
@@ -8750,6 +9097,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         338
       ],
@@ -8778,6 +9126,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         339
       ],
@@ -8804,6 +9153,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         68,
         340
@@ -8831,6 +9181,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         341
       ],
@@ -8857,6 +9208,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [
         343,
@@ -8884,6 +9236,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         345
       ],
@@ -8910,6 +9263,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         346
       ],
@@ -8936,6 +9290,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         347
       ],
@@ -8964,6 +9319,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         348
       ],
@@ -8990,6 +9346,7 @@
       "status": "text_mismatch_same_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -9014,6 +9371,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         350
       ],
@@ -9042,6 +9400,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         351
       ],
@@ -9070,6 +9429,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [
         352
@@ -9096,6 +9456,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         353
       ],
@@ -9122,6 +9483,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [
         354
@@ -9148,6 +9510,7 @@
       "status": "text_mismatch_same_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -9172,6 +9535,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [
         356
@@ -9198,6 +9562,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [
         357
@@ -9224,6 +9589,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         358
       ],
@@ -9252,6 +9618,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         359
       ],
@@ -9280,6 +9647,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         360
       ],
@@ -9308,6 +9676,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         361
       ],
@@ -9336,6 +9705,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         362
       ],
@@ -9362,6 +9732,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         363
       ],
@@ -9390,6 +9761,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         364
       ],
@@ -9416,6 +9788,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         365
       ],
@@ -9444,6 +9817,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         366
       ],
@@ -9472,6 +9846,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         367
       ],
@@ -9500,6 +9875,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         368
       ],
@@ -9528,6 +9904,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [
         370
@@ -9554,6 +9931,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         371
       ],
@@ -9582,6 +9960,7 @@
       "status": "text_mismatch_same_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -9606,6 +9985,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [
         372
@@ -9632,6 +10012,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [
         373
@@ -9658,6 +10039,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [
         374
@@ -9684,6 +10066,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [
         375
@@ -9710,6 +10093,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         376
       ],
@@ -9736,6 +10120,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         377
       ],
@@ -9764,6 +10149,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         378
       ],
@@ -9792,6 +10178,7 @@
       "status": "text_mismatch_same_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -9816,6 +10203,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         380
       ],
@@ -9844,6 +10232,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         381
       ],
@@ -9872,6 +10261,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         382
       ],
@@ -9900,6 +10290,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         383
       ],
@@ -9928,6 +10319,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         384
       ],
@@ -9956,6 +10348,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         385
       ],
@@ -9984,6 +10377,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         386
       ],
@@ -10010,6 +10404,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         387
       ],
@@ -10038,6 +10433,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [
         388,
@@ -10065,6 +10461,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         390
       ],
@@ -10093,6 +10490,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         391
       ],
@@ -10121,6 +10519,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         392
       ],
@@ -10147,6 +10546,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         393
       ],
@@ -10175,6 +10575,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         394
       ],
@@ -10201,6 +10602,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         395
       ],
@@ -10227,6 +10629,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [
         396,
@@ -10255,6 +10658,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         401
       ],
@@ -10281,6 +10685,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [
         402
@@ -10307,6 +10712,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         403
       ],
@@ -10333,6 +10739,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [
         404
@@ -10359,6 +10766,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [
         405
@@ -10385,6 +10793,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         406
       ],
@@ -10413,6 +10822,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         407
       ],
@@ -10439,6 +10849,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         408
       ],
@@ -10465,6 +10876,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         409
       ],
@@ -10491,6 +10903,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         410
       ],
@@ -10517,6 +10930,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         411
       ],
@@ -10545,6 +10959,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         412
       ],
@@ -10571,6 +10986,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         413
       ],
@@ -10597,6 +11013,7 @@
       "status": "text_mismatch_same_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -10621,6 +11038,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [
         415
@@ -10647,6 +11065,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [
         416
@@ -10673,6 +11092,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [
         416
@@ -10699,6 +11119,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [
         417
@@ -10725,6 +11146,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         418
       ],
@@ -10751,6 +11173,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         419
       ],
@@ -10779,6 +11202,7 @@
       "status": "text_mismatch_same_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -10803,6 +11227,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         421
       ],
@@ -10829,6 +11254,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         422
       ],
@@ -10857,6 +11283,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         423
       ],
@@ -10885,6 +11312,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         424
       ],
@@ -10913,6 +11341,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         425
       ],
@@ -10941,6 +11370,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         426
       ],
@@ -10969,6 +11399,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         427
       ],
@@ -10997,6 +11428,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [
         428
@@ -11023,6 +11455,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         429
       ],
@@ -11051,6 +11484,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         430
       ],
@@ -11079,6 +11513,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         431
       ],
@@ -11107,6 +11542,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         432
       ],
@@ -11135,6 +11571,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         433
       ],
@@ -11161,6 +11598,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         434
       ],
@@ -11189,6 +11627,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [
         435
@@ -11215,6 +11654,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [
         437
@@ -11241,6 +11681,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         171,
         438
@@ -11268,6 +11709,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         439
       ],
@@ -11296,6 +11738,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         440
       ],
@@ -11322,6 +11765,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         441
       ],
@@ -11348,6 +11792,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         442
       ],
@@ -11374,6 +11819,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [
         443
@@ -11400,6 +11846,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         444
       ],
@@ -11426,6 +11873,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         445
       ],
@@ -11452,6 +11900,7 @@
       "status": "text_mismatch_same_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -11476,6 +11925,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         447
       ],
@@ -11502,6 +11952,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         448
       ],
@@ -11528,6 +11979,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         449
       ],
@@ -11554,6 +12006,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         450
       ],
@@ -11580,6 +12033,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         451
       ],
@@ -11606,6 +12060,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [
         453
@@ -11632,6 +12087,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         454
       ],
@@ -11660,6 +12116,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [
         455
@@ -11686,6 +12143,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         456
       ],
@@ -11714,6 +12172,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         457
       ],
@@ -11740,6 +12199,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         458
       ],
@@ -11768,6 +12228,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         459
       ],
@@ -11796,6 +12257,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         460
       ],
@@ -11822,6 +12284,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         461
       ],
@@ -11848,6 +12311,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         462
       ],
@@ -11874,6 +12338,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         463
       ],
@@ -11900,6 +12365,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         464
       ],
@@ -11928,6 +12394,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [
         465
@@ -11954,6 +12421,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         466
       ],
@@ -11982,6 +12450,7 @@
       "status": "text_mismatch_same_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -12006,6 +12475,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         468
       ],
@@ -12034,6 +12504,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         469
       ],
@@ -12062,6 +12533,7 @@
       "status": "text_mismatch_same_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -12086,6 +12558,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         181,
         471
@@ -12116,6 +12589,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [
         472
@@ -12142,6 +12616,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [
         474
@@ -12168,6 +12643,7 @@
       "status": "text_mismatch_same_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -12192,6 +12668,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [
         476
@@ -12218,6 +12695,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         477
       ],
@@ -12244,6 +12722,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         478
       ],
@@ -12272,6 +12751,7 @@
       "status": "candidate_text_found_at_other_number",
       "arabicSameNumber": false,
       "persianSameNumber": false,
+      "independentTranslationMissing": false,
       "exactArabicElsewhere": [
         479
       ],
