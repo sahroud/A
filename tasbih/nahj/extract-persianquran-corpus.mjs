@@ -69,14 +69,18 @@ function parsePage(job, html, url, httpStatus) {
       const noteMatch = repeatIndex >= 0 && rowText.slice(repeatIndex).includes("شماره") ? rowText.slice(repeatIndex) : null;
       if (noteMatch) {
         if (cells.length >= 2 && cells[0] && cells[1]) {
-          const arabic = cells[0].replace(/\(تکرار شماره[^)]*\)?/g, "").trim();
-          const persian = cells[1].replace(/\(تکرار شماره[^)]*\)?/g, "").trim();
+          const stripRepeat = value => {
+            const index = value.indexOf("تکرار");
+            return (index >= 0 ? value.slice(0, index) : value).trim();
+          };
+          const arabic = stripRepeat(cells[0]);
+          const persian = stripRepeat(cells[1]);
           events.push({ type: "passage", arabic, persian });
         } else {
           const marker = rowText.indexOf("و آن حضرت فرمود");
           if (marker > 0) {
             const arabic = rowText.slice(0, marker).trim();
-            const persian = rowText.slice(marker).replace(/\(تکرار شماره[^)]*\)?/g, "").trim();
+            const persian = rowText.slice(marker, repeatIndex).trim();
             events.push({ type: "passage", arabic, persian });
           }
         }
