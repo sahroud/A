@@ -37,12 +37,18 @@ for (let page = 1; page <= pageCount; page++) {
   const url = new URL(base);
   if (page > 1) url.pathname = new URL(base).pathname.replace(/\/$/, "") + `/page/${page}/`;
   url.search = filter;
-  const response = await fetch(url, {
-    headers: { "user-agent": "SAHROUD-Nahj-Audit/1.0 (source attribution verification)" },
-    signal: AbortSignal.timeout(30000)
-  });
-  if (!response.ok) throw new Error(`Archive page ${page}: HTTP ${response.status}`);
-  const html = await response.text();
+  let html;
+  try {
+    const response = await fetch(url, {
+      headers: { "user-agent": "SAHROUD-Nahj-Audit/1.0 (source attribution verification)" },
+      signal: AbortSignal.timeout(12000)
+    });
+    if (!response.ok) throw new Error(`HTTP ${response.status}`);
+    html = await response.text();
+  } catch (error) {
+    pageReport.push({ page, matchingLinks: 0, uniqueTotal: candidates.size, error: String(error.message || error) });
+    continue;
+  }
   const found = [];
   for (const match of html.matchAll(/<a\b[^>]*href\s*=\s*(["'])(.*?)\1[^>]*>([\s\S]*?)<\/a>/gi)) {
     const href = toAbsolute(match[2]);
