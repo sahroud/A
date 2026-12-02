@@ -29,7 +29,9 @@ if (!Array.isArray(manifest.source?.excludedStatuses)) errors.push('Excluded tra
 for (const [type, section] of Object.entries(manifest.sections ?? {})) {
   const file = path.join(root, section.recordsFile ?? '');
   if (!fs.existsSync(file)) {
-    warnings.push(`${type}: data file not present yet (${section.recordsFile}).`);
+    const message = `${type}: data file not present (${section.recordsFile}).`;
+    if (manifest.status === 'complete') errors.push(message);
+    else warnings.push(message);
     continue;
   }
 
@@ -102,11 +104,17 @@ for (const [type, section] of Object.entries(manifest.sections ?? {})) {
   }
 
   if (records.length !== section.expectedCount) {
-    warnings.push(`${type}: expected ${section.expectedCount}, found ${records.length}; verify edition numbering.`);
+    const message = `${type}: expected ${section.expectedCount}, found ${records.length}; verify edition numbering.`;
+    if (manifest.status === 'complete') errors.push(message);
+    else warnings.push(message);
   }
-  if (records.length === section.expectedCount && section.expectedCount > 1) {
+  if (Number.isInteger(section.expectedCount)) {
     for (let number = 1; number <= section.expectedCount; number++) {
-      if (!seenRecords.has(number)) errors.push(`${type}: missing record number ${number}.`);
+      if (!seenRecords.has(number)) {
+        const message = `${type}: missing record number ${number}.`;
+        if (manifest.status === 'complete') errors.push(message);
+        else if (records.length === section.expectedCount) errors.push(message);
+      }
     }
   }
 }
