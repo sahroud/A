@@ -1,0 +1,96 @@
+name: Re-audit and rebuild Nahj candidate corpus
+
+on:
+  push:
+    branches:
+      - feat/nahj-internal-reader
+    paths:
+      - "tasbih/nahj/discover-hikmah-links.mjs"
+      - "tasbih/nahj/verify-hikmah-translators.mjs"
+      - "tasbih/nahj/extract-local-corpus.mjs"
+      - "tasbih/nahj/numbering.mjs"
+      - ".github/workflows/rebuild-nahj-corpus.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: nahj-source-rebuild-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout development branch
+        uses: actions/checkout@v4
+        with:
+          ref: feat/nahj-internal-reader
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Discover translator-filtered hikmah pages
+        run: node tasbih/nahj/discover-hikmah-links.mjs
+      - name: Verify translator and exact page numbering
+        run: node tasbih/nahj/verify-hikmah-translators.mjs
+      - name: Summarize audit and decide whether extraction is safe
+        id: audit_summary
+        run: |
+          node --input-type=module <<'NODE'
+          import fs from 'node:fs';
+          const p='tasbih/nahj/audit/hikmah-translator-verification.json';
+          const report=JSON.parse(fs.readFileSync(p,'utf8'));
+          const counts=report.statusCounts||{};
+          const ready=report.inScopeRecords===480
+            && counts.translator_verified===480
+            && (counts.translator_mismatch||0)===0
+            && (counts.translator_unverified||0)===0
+            && (counts.number_mismatch||0)===0
+            && report.results.filter(x=>Number(x.titleNumber)>=1&&Number(x.titleNumber)<=480).every(x=>x.numberVerified===true);
+          const mismatches=report.results.filter(x=>x.status==='number_mismatch');
+          const summary=[
+            '# Nahj source audit',
+            '',
+            `- Pages checked: ${report.pagesChecked}`,
+            `- In-scope archive records: ${report.inScopeRecords}`,
+            `- Translator verified: ${counts.translator_verified||0}`,
+            `- Translator mismatch: ${counts.translator_mismatch||0}`,
+            `- Translator unverified: ${counts.translator_unverified||0}`,
+            `- Page-number mismatch: ${counts.number_mismatch||0}`,
+            `- Safe to extract all 480 hikmahs: ${ready}`,
+            '',
+            '## Number mismatches',
+            ...mismatches.slice(0,80).map(x=>`- Archive #${x.titleNumber}; page title #${x.destinationNumber??'unknown'}; ${x.url}`)
+          ].join('\n')+'\n';
+          fs.writeFileSync('tasbih/nahj/audit/latest-audit-summary.md',summary);
+          fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY,summary);
+          fs.appendFileSync(process.env.GITHUB_OUTPUT,`ready=${ready}\n`);
+          NODE
+      - name: Extract complete corpus only when all page titles and translators match
+        if: steps.audit_summary.outputs.ready == 'true'
+        run: |
+          node tasbih/nahj/extract-local-corpus.mjs
+          cp tasbih/nahj/generated/hekmat.json tasbih/nahj/candidate/hekmat.json
+          cp tasbih/nahj/generated/khutba.json tasbih/nahj/candidate/khutba.json
+          cp tasbih/nahj/generated/nameh.json tasbih/nahj/candidate/nameh.json
+          cp tasbih/nahj/generated/extraction-report.json tasbih/nahj/candidate/extraction-report.json
+      - name: Keep candidate corpus unchanged when any mismatch remains
+        if: steps.audit_summary.outputs.ready != 'true'
+        run: echo "Source audit found unresolved translator or numbering mismatches. Candidate JSON files and manifest were not changed."
+      - name: Commit audit artifacts and safe extraction, if any
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add tasbih/nahj/audit
+          if [ "${{ steps.audit_summary.outputs.ready }}" = "true" ]; then
+            git add tasbih/nahj/candidate
+          fi
+          if ! git diff --cached --quiet; then
+            git commit -m "Update Nahj source numbering audit"
+            git push origin feat/nahj-internal-reader
+          else
+            echo "No audit artifact changes to commit."
+          fi
