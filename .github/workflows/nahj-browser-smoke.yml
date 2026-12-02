@@ -1,0 +1,30 @@
+name: Nahj reader browser smoke test
+
+on:
+  push:
+    branches:
+      - feat/nahj-internal-reader
+    paths:
+      - "tasbih/index.html"
+      - "tasbih/nahj-reader.js"
+      - "tasbih/sw.js"
+      - "tasbih/nahj/candidate/**"
+      - "tasbih/nahj/smoke-test.mjs"
+      - ".github/workflows/nahj-browser-smoke.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  browser-smoke:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: npm install --no-save playwright
+      - run: npx playwright install --with-deps chromium
+      - name: Test Nahj reader in Chromium
+        run: node tasbih/nahj/smoke-test.mjs
