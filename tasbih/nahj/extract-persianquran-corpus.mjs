@@ -64,7 +64,9 @@ function parsePage(job, html, url, httpStatus) {
         continue;
       }
       const cells = [...rowHtml.matchAll(/<t[dh]\b[^>]*>([\s\S]*?)<\/t[dh]>/gi)].map(m => clean(m[1]));
-      if (cells.length === 1) {
+      if (cells[0]?.includes("تکرار شماره") && !cells[1]) {
+        events.push({ type: "repeat_note", text: cells[0] });
+      } else       if (cells.length === 1) {
         const number = hikmahNumber(cells[0]);
         if (number !== null) events.push({ type: "record", number, title: cells[0] });
         else events.push({ type: "arabic_only", text: cells[0] });
@@ -124,9 +126,10 @@ function parsePage(job, html, url, httpStatus) {
         current.persianParts.push(e.persian);
         current.rowCount++;
       }
+    } else if (e.type === "repeat_note" && current) {
+      current.repeatNote = e.text;
     } else if (e.type === "arabic_only" && current) {
-      if (/تکرار شماره/.test(e.text)) { current.repeatNote = e.text; if (/وقد مضى هذا الكلام|وَ قَدْ مَضى هذَا الْكَلامُ/.test(e.text)) current.sourceNote = e.text; }
-      else if (/وقد مضى هذا الكلام|وَ قَدْ مَضى هذَا الْكَلامُ/.test(e.text)) current.sourceNote = e.text;
+      if (/وقد مضى هذا الكلام|وَ قَدْ مَضى هذَا الْكَلامُ/.test(e.text)) current.sourceNote = e.text;
       else {
         current.arabicParts.push(e.text);
         current.rowCount++;
@@ -177,11 +180,7 @@ for (const record of records) {
   let match = records.find(other => other.number !== record.number
     && other.segments[0].persian
     && normalizeArabic(other.segments[0].arabic) === key);
-  if (!match && record.repeatNote) {
-    const digits = record.repeatNote.replace(/[۰-۹]/g, d => String("۰۱۲۳۴۵۶۷۸۹".indexOf(d))).replace(/[٠-٩]/g, d => String("٠١٢٣٤٥٦٧٨٩".indexOf(d))).match(/\d+/);
-    const repeatedNumber = digits ? Number(digits[0]) : NaN;
-    match = records.find(other => other.number === repeatedNumber && other.segments[0].persian);
-  }
+
   if (!match) {
     record.extraction.needsRepeatedTranslation = true;
     record.extraction.repeatedTranslationUnresolved = true;
