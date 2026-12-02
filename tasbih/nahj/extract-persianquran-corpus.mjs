@@ -182,7 +182,11 @@ for (const record of records) {
     const repeatedNumber = digits ? Number(digits[0]) : NaN;
     match = records.find(other => other.number === repeatedNumber && other.segments[0].persian);
   }
-  if (!match) throw new Error(`Hikmah ${record.number} has Arabic-only text and no verified repeated translation target.`);
+  if (!match) {
+    record.extraction.needsRepeatedTranslation = true;
+    record.extraction.repeatedTranslationUnresolved = true;
+    continue;
+  }
   record.segments[0].persian = match.segments[0].persian;
   record.repeatOf = match.number;
   record.extraction.needsRepeatedTranslation = false;
@@ -208,6 +212,7 @@ const report = {
   pagesChecked: results.length,
   records: records.length,
   segments: records.reduce((n, r) => n + r.segments.length, 0),
+  unresolvedTranslations: records.filter(r => !r.segments[0].persian).map(r => ({ number: r.number, repeatNote: r.repeatNote || null, sourceNote: r.sourceNote || null })),
   pageReports: results.map(x => x.pageReport),
   note: "Independent extraction for comparison only. Not connected to the app and not approved for release until source-by-source and human review is complete."
 };
