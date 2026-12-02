@@ -7,6 +7,7 @@ on:
     paths:
       - "tasbih/nahj/discover-hikmah-links.mjs"
       - "tasbih/nahj/verify-hikmah-translators.mjs"
+      - "tasbih/nahj/inspect-source-structure.mjs"
       - ".github/workflows/discover-nahj-links.yml"
   workflow_dispatch:
     inputs:
@@ -37,6 +38,8 @@ jobs:
           NAHJ_VERIFY_CONCURRENCY: "8"
           NAHJ_VERIFY_TIMEOUT_MS: "12000"
         run: node tasbih/nahj/verify-hikmah-translators.mjs
+      - name: Inspect source HTML structure
+        run: node tasbih/nahj/inspect-source-structure.mjs
       - name: Upload candidate and verification reports
         uses: actions/upload-artifact@v4
         with:
@@ -44,5 +47,6 @@ jobs:
           path: |
             tasbih/nahj/audit/hikmah-links-candidates.json
             tasbih/nahj/audit/hikmah-translator-verification.json
+            tasbih/nahj/audit/source-structure-samples.json
           if-no-files-found: error
           retention-days: 30
