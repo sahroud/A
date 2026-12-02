@@ -48,7 +48,16 @@ jobs:
           git add tasbih/nahj/independent-candidate tasbih/nahj/audit/independent-corpus-diff.json tasbih/nahj/audit/independent-corpus-diff.md
           if ! git diff --cached --quiet; then
             git commit -m "data(nahj): add independent Ansiarian corpus comparison"
-            git push origin feat/nahj-internal-reader
+            for attempt in 1 2 3; do
+              git pull --rebase origin feat/nahj-internal-reader
+              if git push origin feat/nahj-internal-reader; then
+                exit 0
+              fi
+              echo "Push attempt $attempt conflicted; retrying after fetching latest branch."
+              sleep $((attempt * 2))
+            done
+            echo "Could not publish comparison artifacts after three attempts."
+            exit 1
           else
             echo "Independent corpus and comparison are unchanged."
           fi
