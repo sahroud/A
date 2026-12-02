@@ -1,18 +1,10 @@
-name: Build Nahj offline corpus candidate
+name: Manual Nahj offline corpus candidate build
 
 on:
-  push:
-    branches:
-      - feat/nahj-internal-reader
-    paths:
-      - "tasbih/nahj/extract-local-corpus.mjs"
-      - ".github/workflows/build-nahj-corpus.yml"
-      - "tasbih/nahj/discover-hikmah-links.mjs"
-      - "tasbih/nahj/verify-hikmah-translators.mjs"
   workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: read
 
 jobs:
   extract:
@@ -21,6 +13,8 @@ jobs:
     steps:
       - name: Checkout feature branch
         uses: actions/checkout@v4
+        with:
+          ref: feat/nahj-internal-reader
       - name: Set up Node.js
         uses: actions/setup-node@v4
         with:
@@ -29,37 +23,23 @@ jobs:
         env:
           NAHJ_ARCHIVE_PAGES: "41"
         run: node tasbih/nahj/discover-hikmah-links.mjs
-      - name: Verify translator on every Hikmah page
+      - name: Verify translator and exact page title number
         env:
           NAHJ_VERIFY_CONCURRENCY: "8"
           NAHJ_VERIFY_TIMEOUT_MS: "15000"
         run: node tasbih/nahj/verify-hikmah-translators.mjs
-      - name: Extract only explicitly verified source pages
+      - name: Extract only fully verified source pages to an isolated review area
         env:
           NAHJ_EXTRACT_CONCURRENCY: "6"
           NAHJ_EXTRACT_TIMEOUT_MS: "25000"
         run: node tasbih/nahj/extract-local-corpus.mjs
-      - name: Persist candidate JSON on feature branch
-        run: |
-          mkdir -p tasbih/nahj/candidate
-          cp tasbih/nahj/generated/hekmat.json tasbih/nahj/candidate/hekmat.json
-          cp tasbih/nahj/generated/khutba.json tasbih/nahj/candidate/khutba.json
-          cp tasbih/nahj/generated/nameh.json tasbih/nahj/candidate/nameh.json
-          cp tasbih/nahj/generated/extraction-report.json tasbih/nahj/candidate/extraction-report.json
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add tasbih/nahj/candidate/
-          if git diff --cached --quiet; then
-            echo "Candidate corpus is unchanged."
-          else
-            git commit -m "data(nahj): add extracted corpus candidate pending review"
-            git push
-          fi
-      - name: Upload extraction result and diagnostics
+      - name: Upload extraction result and diagnostics for review
         if: always()
         uses: actions/upload-artifact@v4
         with:
           name: nahj-local-corpus-candidate
-          path: tasbih/nahj/generated/
+          path: |
+            tasbih/nahj/generated/
+            tasbih/nahj/audit/
           if-no-files-found: warn
           retention-days: 30
