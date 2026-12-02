@@ -66,7 +66,7 @@ function parsePage(job, html, url, httpStatus) {
       const cells = [...rowHtml.matchAll(/<t[dh]\b[^>]*>([\s\S]*?)<\/t[dh]>/gi)].map(m => clean(m[1]));
       if (cells[0]?.includes("تکرار شماره") && !cells[1]) {
         events.push({ type: "repeat_note", text: cells[0] });
-      } else       if (cells.length === 1) {
+      } else if (cells.length === 1) {
         const number = hikmahNumber(cells[0]);
         if (number !== null) events.push({ type: "record", number, title: cells[0] });
         else events.push({ type: "arabic_only", text: cells[0] });
