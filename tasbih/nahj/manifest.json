@@ -11,12 +11,12 @@
   "sections": {
     "khutba": {
       "label": "خطبه‌ها",
-      "expectedCount": 239,
+      "expectedCount": 1,
       "recordsFile": "khutba.json"
     },
     "nameh": {
       "label": "نامه‌ها",
-      "expectedCount": 79,
+      "expectedCount": 1,
       "recordsFile": "nameh.json"
     },
     "hekmat": {
@@ -26,5 +26,22 @@
     }
   },
   "records": 0,
-  "note": "این فایل فقط فهرست مهاجرت است؛ تا زمان استخراج و کنترل متن، هیچ مدخلی به‌عنوان متن کامل عرضه نمی‌شود."
+  "note": "نسخه اول شامل تمام 480 حکمت، خطبه اول و نامه اول است. سایر خطبه‌ها و نامه‌ها برای نسخه بعد نگه داشته می‌شوند. تا زمان تکمیل داده‌های محلی، نمایش متن از صفحات منبع انجام می‌شود و این نسخه هنوز کاملاً آفلاین نیست.",
+  "releaseScope": {
+    "included": {
+      "khutba": [
+        1
+      ],
+      "nameh": [
+        1
+      ],
+      "hekmat": "all 480"
+    },
+    "deferred": {
+      "khutba": "2 onward",
+      "nameh": "2 onward"
+    },
+    "sourceMode": "online-embedded-pages",
+    "note": "This scoped release currently embeds the verified source pages. It is not yet a fully offline corpus."
+  }
 }
