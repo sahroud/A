@@ -21,6 +21,15 @@ function normalize(value) {
 function textOf(record, field) {
   return (record.segments || []).map(s => s[field] || "").join(" ");
 }
+function normalizeArabic(value) {
+  return normalize(value)
+    .replace(/وقد مضى هذا الكلام[\s\S]*$/u, "")
+    .replace(/وقالعليهالسلام/g, "")
+    .replace(/^قالعليهالسلام/u, "");
+}
+function normalizePersian(value) {
+  return normalize(value).replace(/تکرارشماره[۰-۹0-9٠-٩]*/gu, "");
+}
 function words(value) {
   return String(value || "")
     .normalize("NFKC")
@@ -55,20 +64,20 @@ const report = [];
 for (const source of candidate) {
   const number = Number(source.number);
   const target = independentByNumber.get(number);
-  const sourceArabic = normalize(textOf(source, "arabic"));
-  const sourcePersian = normalize(textOf(source, "persian"));
-  const targetArabic = normalize(textOf(target, "arabic"));
-  const targetPersian = normalize(textOf(target, "persian"));
+  const sourceArabic = normalizeArabic(textOf(source, "arabic"));
+  const sourcePersian = normalizePersian(textOf(source, "persian"));
+  const targetArabic = normalizeArabic(textOf(target, "arabic"));
+  const targetPersian = normalizePersian(textOf(target, "persian"));
   const arabicSameNumber = sourceArabic === targetArabic || containsMeaningful(sourceArabic, targetArabic);
   const persianSameNumber = sourcePersian === targetPersian || containsMeaningful(sourcePersian, targetPersian);
-  const exactArabicElsewhere = independent.filter(r => Number(r.number) !== number && normalize(textOf(r, "arabic")) === sourceArabic).map(r => Number(r.number));
+  const exactArabicElsewhere = independent.filter(r => Number(r.number) !== number && normalizeArabic(textOf(r, "arabic")) === sourceArabic).map(r => Number(r.number));
   const containedElsewhere = independent.filter(r => Number(r.number) !== number).filter(r => {
-    const other = normalize(textOf(r, "arabic"));
+    const other = normalizeArabic(textOf(r, "arabic"));
     return Math.min(other.length, sourceArabic.length) > 40 && (other.includes(sourceArabic) || sourceArabic.includes(other));
   }).map(r => Number(r.number));
   const ranked = independent
     .filter(r => Number(r.number) !== number)
-    .map(r => ({ number: Number(r.number), score: similarity(textOf(source, "arabic"), textOf(r, "arabic")) }))
+    .map(r => ({ number: Number(r.number), score: similarity(normalizeArabic(textOf(source, "arabic")), normalizeArabic(textOf(r, "arabic"))) }))
     .sort((a, b) => b.score - a.score)
     .slice(0, 3);
   let status = "text_mismatch_same_number";
