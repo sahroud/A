@@ -13,7 +13,8 @@ try {
 
   await page.goto('http://127.0.0.1:4173/tasbih/', { waitUntil: 'domcontentloaded' });
   await page.evaluate(() => { window.page('nahj'); });
-  await page.waitForFunction(() => document.querySelector('#nahjStatus')?.textContent.includes('متن داخلی آزمایشی') || document.querySelector('#nahjStatus')?.textContent.includes('فهرست داخلی'));
+  await page.locator('#nahjType').selectOption('khutba');
+  await page.waitForFunction(() => document.querySelector('#nahjContent')?.innerText.includes('خطبه'));
   assert.match(await page.locator('#nahjStatus').innerText(), /هنوز در حال مقابله/);
   assert.match(await page.locator('#nahjContent').innerText(), /خطبه/);
   assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > window.innerWidth), false, 'Mobile layout should not overflow horizontally');
