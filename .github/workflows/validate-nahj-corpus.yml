@@ -37,6 +37,12 @@ jobs:
         run: node tasbih/nahj/validate-corpus.mjs
       - name: Check internal reader JavaScript syntax
         run: node --check tasbih/nahj-reader.js
+      - name: Check source audit and extraction scripts
+        run: |
+          node --check tasbih/nahj/numbering.mjs
+          node --check tasbih/nahj/verify-hikmah-translators.mjs
+          node --check tasbih/nahj/extract-local-corpus.mjs
+          node tasbih/nahj/numbering-test.mjs
       - name: Verify reader and offline cache wiring
         run: |
           node --input-type=module <<'NODE'
