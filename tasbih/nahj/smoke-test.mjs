@@ -15,7 +15,16 @@ try {
   await page.waitForFunction(() => document.querySelector('#nahjStatus')?.textContent.includes('متن داخلی آزمایشی') || document.querySelector('#nahjStatus')?.textContent.includes('فهرست داخلی'));
   assert.match(await page.locator('#nahjStatus').innerText(), /هنوز در حال مقابله/);
   assert.match(await page.locator('#nahjContent').innerText(), /خطبه/);
-  assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > window.innerWidth), false, 'Mobile layout should not overflow horizontally');
+  const mobileOverflow = await page.evaluate(() => ({
+    viewport: window.innerWidth,
+    documentWidth: document.documentElement.scrollWidth,
+    elements: [...document.querySelectorAll('body *')].map(el => {
+      const r = el.getBoundingClientRect();
+      return { tag: el.tagName, id: el.id, className: String(el.className || '').slice(0, 100), right: Math.round(r.right), left: Math.round(r.left), width: Math.round(r.width), text: (el.innerText || '').slice(0, 50) };
+    }).filter(x => x.right > window.innerWidth + 1 || x.left < -1).slice(0, 20)
+  }));
+  console.log('MOBILE_OVERFLOW', JSON.stringify(mobileOverflow));
+  assert.equal(mobileOverflow.documentWidth > mobileOverflow.viewport, false, 'Mobile layout should not overflow horizontally');
   await page.locator('#nahjType').selectOption('nameh');
   await page.waitForFunction(() => document.querySelector('#nahjContent')?.innerText.includes('از بنده خدا علی'));
   assert.equal(await page.locator('#nahjNumber').inputValue(), '1');
