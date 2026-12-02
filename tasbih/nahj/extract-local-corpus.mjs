@@ -173,6 +173,7 @@ async function extractRecord(source) {
     title: destinationTitle || source.title,
     translator,
     translatorVerified: true,
+    numberVerified: source.type === "hekmat",
     status: "complete",
     source: source.url,
     segments: parsed.segments,
@@ -280,7 +281,8 @@ const report = {
   translatorAudit: {
     pagesChecked: audit.pagesChecked,
     inScopeRecords: audit.inScopeRecords,
-    statusCounts: audit.statusCounts
+    statusCounts: audit.statusCounts,
+    numberVerifiedRecords: eligible.filter(item => item.numberVerified === true).length
   },
   extractedRecords: { hekmat: hekmat.length, khutba: khutba.length, nameh: nameh.length, total: results.length },
   extractedSegments: {
