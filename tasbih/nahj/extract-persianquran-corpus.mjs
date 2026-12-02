@@ -204,7 +204,7 @@ for (const record of records) {
 
   let notedNumber = null;
   if (record.repeatNote) {
-    const digits = record.repeatNote.replace(/[۰-۹]/g, d => String("۰۱۲۳۴۵۶۷۸۹".indexOf(d))).replace(/[٠-٩]/g, d => String("٠١٢٣٤٥٦٧٨٩".indexOf(d))).match(/\\d+/);
+    const digits = record.repeatNote.replace(/[۰-۹]/g, d => String("۰۱۲۳۴۵۶۷۸۹".indexOf(d))).replace(/[٠-٩]/g, d => String("٠١٢٣٤٥٦٧٨٩".indexOf(d))).match(/\d+/);
     notedNumber = digits ? Number(digits[0]) : null;
     record.extraction.repeatNoteTargetNumber = notedNumber;
   }
