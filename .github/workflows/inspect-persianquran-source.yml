@@ -1,0 +1,33 @@
+name: Inspect independent Ansiarian source structure
+
+on:
+  push:
+    branches:
+      - feat/nahj-internal-reader
+    paths:
+      - "tasbih/nahj/inspect-persianquran-source.mjs"
+      - ".github/workflows/inspect-persianquran-source.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: feat/nahj-internal-reader
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Inspect a representative 20-wisdom page
+        run: node tasbih/nahj/inspect-persianquran-source.mjs
+      - name: Upload source structure
+        uses: actions/upload-artifact@v4
+        with:
+          name: persianquran-ansiaryan-source-structure
+          path: persianquran-source-structure.json
+          if-no-files-found: error
+          retention-days: 30
