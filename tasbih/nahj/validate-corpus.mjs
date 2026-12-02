@@ -51,6 +51,34 @@ for (const [type, section] of Object.entries(manifest.sections ?? {})) {
 
   total += records.length;
   const seenRecords = new Set();
+
+  // Release-scope guardrails for the first sermon and first letter.
+  // Structural checks only; these do not claim line-by-line human approval.
+  const expectedFirstRecord = {
+    khutba: { number: 1, source: 'https://fa.balaghah.net/balagha/1-2/', segments: 48 },
+    nameh: { number: 1, source: 'https://fa.balaghah.net/balagha/1/', segments: 3 }
+  }[type];
+  if (expectedFirstRecord) {
+    const first = records.find(record => record.number === expectedFirstRecord.number);
+    if (!first) {
+      errors.push(`${type}: required first-release record ${expectedFirstRecord.number} is missing.`);
+    } else {
+      if (first.source !== expectedFirstRecord.source) {
+        errors.push(`${type}: first-release record source URL does not match the audited source page.`);
+      }
+      if (!Array.isArray(first.segments) || first.segments.length !== expectedFirstRecord.segments) {
+        errors.push(`${type}: first-release record must contain exactly ${expectedFirstRecord.segments} unique segments.`);
+      } else {
+        const segmentNumbers = first.segments.map(segment => segment.number).sort((a, b) => a - b);
+        if (segmentNumbers.some((number, index) => number !== index + 1)) {
+          errors.push(`${type}: first-release segment numbers must be continuous from 1 to ${expectedFirstRecord.segments}.`);
+        }
+      }
+      if (first.translatorVerified !== true || first.translator !== manifest.source.translation) {
+        errors.push(`${type}: first-release record must retain explicit translator attribution.`);
+      }
+    }
+  }
   for (const [index, record] of records.entries()) {
     const label = `${type}[${index}]`;
     if (record.type !== type) errors.push(`${label}: type must be "${type}".`);
