@@ -6,6 +6,7 @@ on:
       - feat/nahj-internal-reader
     paths:
       - "tasbih/nahj/discover-hikmah-links.mjs"
+      - "tasbih/nahj/verify-hikmah-translators.mjs"
       - ".github/workflows/discover-nahj-links.yml"
   workflow_dispatch:
     inputs:
@@ -31,10 +32,17 @@ jobs:
         env:
           NAHJ_ARCHIVE_PAGES: ${{ inputs.pages }}
         run: node tasbih/nahj/discover-hikmah-links.mjs
-      - name: Upload candidate report
+      - name: Verify destination translator headings
+        env:
+          NAHJ_VERIFY_CONCURRENCY: "8"
+          NAHJ_VERIFY_TIMEOUT_MS: "12000"
+        run: node tasbih/nahj/verify-hikmah-translators.mjs
+      - name: Upload candidate and verification reports
         uses: actions/upload-artifact@v4
         with:
-          name: nahj-hikmah-link-candidates
-          path: tasbih/nahj/audit/hikmah-links-candidates.json
+          name: nahj-hikmah-translator-audit
+          path: |
+            tasbih/nahj/audit/hikmah-links-candidates.json
+            tasbih/nahj/audit/hikmah-translator-verification.json
           if-no-files-found: error
           retention-days: 30
