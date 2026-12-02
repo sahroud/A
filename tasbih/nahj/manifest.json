@@ -6,10 +6,11 @@
     "url": "https://fa.balaghah.net/",
     "translation": "استاد شیخ حسین انصاریان",
     "attribution": "استفاده از محتوا با ذکر منبع بلامانع است",
-    "translationPolicy": "Include a record only when the same source record/page explicitly verifies translator as استاد شیخ حسین انصاریان. Exclude all other, ambiguous, or unverified translations; never substitute another translator.",
+    "translationPolicy": "Include a record only when the same source record/page explicitly verifies translator as استاد شیخ حسین انصاریان AND its displayed hikmah number matches the requested number. Exclude ambiguous, mismatched, or unverified records; never substitute another translator.",
     "excludedStatuses": [
       "translator_unverified",
-      "translator_mismatch"
+      "translator_mismatch",
+      "number_mismatch"
     ]
   },
   "status": "corpus_pending",
@@ -31,7 +32,7 @@
     }
   },
   "records": 0,
-  "note": "فایل‌های نامزد محلی شامل ۴۸۰ حکمت، خطبه اول و نامه اول استخراج شده و مطالعه‌گر داخلی به آن‌ها متصل است. آزمون خودکار مرورگر Chromium و خواندن آفلاین از Cache Storage موفق بوده است. بازبینی انسانی کامل متن‌ها و آزمون واقعی روی Android هنوز باقی است؛ بنابراین corpus_pending حفظ می‌شود و نسخه عمومی منتشر نشده است.",
+  "note": "فایل‌های نامزد محلی شامل ۴۸۰ حکمت، خطبه اول و نامه اول استخراج شده و مطالعه‌گر داخلی به آن‌ها متصل است. آزمون مرورگر Chromium و جست‌وجوی نرمال‌شده و خواندن آفلاین در مرحله‌های قبلی موفق بوده‌اند. مقابله مستقل با مجموعه دارای برچسب ترجمه انصاریان، مغایرت‌های شماره‌گذاری/دسته‌بندی در چند رکورد را نشان داده و نقص کنترل شماره صفحه در ممیزی قبلی نیز اصلاح شده است. بازتولید candidate با کنترل جدید، بازبینی انسانی کامل و آزمون واقعی Android هنوز لازم است؛ بنابراین corpus_pending حفظ می‌شود و نسخه عمومی منتشر نشده است.",
   "releaseScope": {
     "included": {
       "khutba": [
