@@ -13,19 +13,23 @@ try {
 
   await page.goto('http://127.0.0.1:4173/tasbih/', { waitUntil: 'domcontentloaded' });
   await page.evaluate(() => { window.page('nahj'); });
-  await page.evaluate(async () => { await window.loadNahjCorpus(); window.openNahjRecord('khutba', 1); });
+  await page.locator('#nahjSectionKhutba').click();
   await page.waitForFunction(() => document.querySelector('#nahjContent .readerTop b')?.textContent.includes('خطبه اول'));
+  assert.equal(await page.locator('#nahjNumber option').count(), 1, 'Khutba selector must contain only khutba entries');
+  assert.match(await page.locator('#nahjSectionKhutba').innerText(), /۱/);
+
+  await page.locator('#nahjSectionNameh').click();
+  await page.waitForFunction(() => document.querySelector('#nahjContent')?.innerText.includes('از بنده خدا علی'));
+  assert.equal(await page.locator('#nahjNumber option').count(), 1, 'Letter selector must contain only letter entries');
+
+  await page.locator('#nahjSectionHekmat').click();
+  await page.waitForFunction(() => document.querySelector('#nahjContent')?.innerText.includes('فهرست حکمت‌ها'));
+  assert.equal(await page.locator('#nahjNumber option').count(), 481, 'Wisdom selector should contain All + 480 wisdom entries');
+  assert.equal(await page.locator('#nahjContent button').count(), 480, 'Expected all 480 wisdom entries');
   assert.match(await page.locator('#nahjStatus').innerText(), /هنوز در حال مقابله/);
   assert.match(await page.locator('#nahjContent').innerText(), /خطبه/);
   assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > window.innerWidth), false, 'Mobile layout should not overflow horizontally');
 
-  await page.locator('#nahjType').selectOption('nameh');
-  await page.waitForFunction(() => document.querySelector('#nahjContent')?.innerText.includes('از بنده خدا علی'));
-  assert.equal(await page.locator('#nahjNumber').inputValue(), '1');
-
-  await page.locator('#nahjType').selectOption('hekmat');
-  await page.waitForFunction(() => document.querySelector('#nahjContent')?.innerText.includes('فهرست حکمت‌ها'));
-  assert.equal(await page.locator('#nahjContent button').count(), 480, 'Expected all 480 wisdom entries');
   await page.locator('#nahjNumber').selectOption('1');
   await page.waitForFunction(() => document.querySelector('#nahjContent .readerTop')?.innerText.includes('حکمت'));
 
@@ -37,7 +41,7 @@ try {
 
   await page.waitForFunction(async () => {
     if (!navigator.serviceWorker.controller) return false;
-    const cache = await caches.open('sahroud-tasbih-shell-v64');
+    const cache = await caches.open('sahroud-tasbih-shell-v65');
     const keys = await cache.keys();
     const paths = keys.map(request => new URL(request.url).pathname);
     return ['hekmat.json', 'khutba.json', 'nameh.json', 'nahj-reader.js'].every(file => paths.some(path => path.endsWith('/' + file)));
