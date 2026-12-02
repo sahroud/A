@@ -27,9 +27,20 @@ for (const [tableIndex, table] of tables.entries()) {
     if (cells.length) rows.push({ tableIndex, rowIndex, cells });
   }
 }
+const events = [];
+const eventRe = /<h[1-6]\\b[^>]*>([\\s\\S]*?)<\\/h[1-6]>|<tr\\b[^>]*>([\\s\\S]*?)<\\/tr>/gi;
+let event;
+while ((event = eventRe.exec(html))) {
+  if (event[1] !== undefined) events.push({ type: "heading", text: clean(event[1]) });
+  else {
+    const cells = [...event[2].matchAll(/<t[dh]\\b[^>]*>([\\s\\S]*?)<\\/t[dh]>/gi)].map(m => clean(m[1]));
+    if (cells.length) events.push({ type: "row", cells });
+  }
+}
 const report = {
   url, httpStatus: response.status, htmlBytes: Buffer.byteLength(html),
   headings, tableCount: tables.length, rowCount: rows.length,
+  eventSample: events.slice(0, 35),
   sampleRows: rows.slice(0, 40),
   containsTranslatorHeading: html.includes("ترجمه استاد حسین انصاریان")
 };
