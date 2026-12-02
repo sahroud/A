@@ -32,8 +32,8 @@ function toAbsolute(href) {
   } catch { return null; }
 }
 
-// The archive occasionally emits a malformed href or a link to a different
-// hikmah. Compare the Persian title number with the numeric URL slug.
+// Persian number words are additive across separate words ("دویست و سی و یکم").
+// Do not split the letter "و" inside words such as "دوازدهم".
 const numberWords = new Map([
   ["یکم",1],["اول",1],["یک",1],["دوم",2],["دو",2],["سوم",3],["سه",3],
   ["چهارم",4],["چهار",4],["پنجم",5],["پنج",5],["ششم",6],["شش",6],
@@ -41,20 +41,19 @@ const numberWords = new Map([
   ["دهم",10],["ده",10],["یازدهم",11],["یازده",11],["دوازدهم",12],["دوازده",12],
   ["سیزدهم",13],["سیزده",13],["چهاردهم",14],["چهارده",14],["پانزدهم",15],["پانزده",15],
   ["شانزدهم",16],["شانزده",16],["هفدهم",17],["هفده",17],["هجدهم",18],["هجده",18],
-  ["نوزدهم",19],["نوزده",19],["بیستم",20],["بیست",20],["سی",30],["سی‌ام",30],
+  ["نوزدهم",19],["نوزده",19],["بیستم",20],["بیست",20],["سی‌ام",30],["سی",30],
   ["چهلم",40],["چهل",40],["پنجاهم",50],["پنجاه",50],["شصتم",60],["شصت",60],
   ["هفتادم",70],["هفتاد",70],["هشتادم",80],["هشتاد",80],["نودم",90],["نود",90],
-  ["صدم",100],["صد",100],["دویستم",200],["دویست",200],["سیصدم",300],["سیصد",300],
-  ["چهارصدم",400],["چهارصد",400]
+  ["صدم",100],["یکصد",100],["صد",100],["دویستم",200],["دویست",200],
+  ["سیصدم",300],["سیصد",300],["چهارصدم",400],["چهارصد",400]
 ]);
 function hikmahNumber(title) {
-  const part = title.split("حکمت", 2)[1] || "";
-  const normalized = part.replace(/و(?=[\u0600-\u06FF])/g, "و ")
+  const part = (title.split("حکمت", 2)[1] || "")
     .replace(/[\u200c]/g, " ").trim();
   let total = 0;
   let found = false;
-  for (const token of normalized.split(/\s+/)) {
-    if (token === "و" || token === "ام") continue;
+  for (const token of part.split(/\s+/)) {
+    if (token === "و") continue;
     if (!numberWords.has(token)) break;
     total += numberWords.get(token);
     found = true;
@@ -87,15 +86,11 @@ for (let page = 1; page <= pageCount; page++) {
     const href = toAbsolute(match[2]);
     if (!href) continue;
     const title = cleanText(match[3]);
-    if (!title) continue;
-    if (!/حکمت|حکمة|حكمت/i.test(title)) continue;
+    if (!title || !/حکمت|حکمة|حكمت/i.test(title)) continue;
     const titleNumber = hikmahNumber(title);
     const urlNumber = Number(new URL(href).pathname.match(/^\/balagha\/(\d+)/)?.[1] || 0) || null;
     const item = {
-      title,
-      url: href,
-      titleNumber,
-      urlNumber,
+      title, url: href, titleNumber, urlNumber,
       numberMismatch: titleNumber !== null && urlNumber !== null && titleNumber !== urlNumber,
       archivePage: page,
       translator: "استاد شیخ حسین انصاریان",
