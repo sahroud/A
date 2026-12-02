@@ -37,8 +37,7 @@ while ((event = eventRe.exec(html))) {
     if (cells.length) events.push({ type: "row", cells });
   }
 }
-const special = html.match(/حکمت\\s*۲۶۰/);
-const specialIndex = special ? special.index : -1;
+const specialIndex = Math.max(html.indexOf("حکمت ۲۶۰"), html.indexOf("حکمت 260"));
 const report = {
   url, httpStatus: response.status, htmlBytes: Buffer.byteLength(html),
   headings, tableCount: tables.length, rowCount: rows.length,
