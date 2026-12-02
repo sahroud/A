@@ -20,7 +20,7 @@ try {
   assert.doesNotMatch(await page.locator('#nahjStatus').innerText(), /ناموفق|بارگذاری متن داخلی ناموفق/);
   await page.waitForFunction(async () => {
     if (!navigator.serviceWorker.controller) return false;
-    const cache = await caches.open('sahroud-tasbih-shell-v63');
+    const cache = await caches.open('sahroud-tasbih-shell-v64');
     const keys = await cache.keys();
     const paths = keys.map(request => new URL(request.url).pathname);
     return ['hekmat.json', 'khutba.json', 'nameh.json', 'nahj-reader.js'].every(file => paths.some(path => path.endsWith('/' + file)));
