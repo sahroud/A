@@ -7,10 +7,16 @@ on:
       - feat/nahj-internal-reader
     paths:
       - "tasbih/nahj/**"
+      - "tasbih/nahj-reader.js"
+      - "tasbih/index.html"
+      - "tasbih/sw.js"
       - ".github/workflows/validate-nahj-corpus.yml"
   pull_request:
     paths:
       - "tasbih/nahj/**"
+      - "tasbih/nahj-reader.js"
+      - "tasbih/index.html"
+      - "tasbih/sw.js"
       - ".github/workflows/validate-nahj-corpus.yml"
   workflow_dispatch:
 
@@ -29,3 +35,17 @@ jobs:
           node-version: 20
       - name: Validate Nahj corpus
         run: node tasbih/nahj/validate-corpus.mjs
+      - name: Check internal reader JavaScript syntax
+        run: node --check tasbih/nahj-reader.js
+      - name: Verify reader and offline cache wiring
+        run: |
+          node --input-type=module <<'NODE'
+          import fs from 'node:fs';
+          const html=fs.readFileSync('tasbih/index.html','utf8');
+          const sw=fs.readFileSync('tasbih/sw.js','utf8');
+          const reader=fs.readFileSync('tasbih/nahj-reader.js','utf8');
+          for (const token of ['./nahj-reader.js']) if(!html.includes(token)) throw new Error('Missing '+token+' in index.html');
+          for (const token of ['./nahj-reader.js','./nahj/candidate/hekmat.json','./nahj/candidate/khutba.json','./nahj/candidate/nameh.json']) if(!sw.includes(token)) throw new Error('Missing '+token+' from service-worker precache');
+          for (const token of ['loadNahjCorpus','searchNahjSource','nahjRenderRecord']) if(!reader.includes(token)) throw new Error('Missing '+token+' from reader');
+          console.log('Internal reader and offline precache wiring: OK');
+          NODE
