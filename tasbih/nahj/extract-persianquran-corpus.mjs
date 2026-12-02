@@ -65,12 +65,12 @@ function parsePage(job, html, url, httpStatus) {
       }
       const cells = [...rowHtml.matchAll(/<t[dh]\b[^>]*>([\s\S]*?)<\/t[dh]>/gi)].map(m => clean(m[1]));
       const rowText = clean(rowHtml);
-      const repeatIndex = rowText.indexOf("تکرار");
-      const noteMatch = repeatIndex >= 0 && rowText.slice(repeatIndex).includes("شماره") ? rowText.slice(repeatIndex) : null;
+      const repeatIndex = rowText.search(/ت[کك]رار.{0,3}شماره/);
+      const noteMatch = repeatIndex >= 0 ? rowText.slice(repeatIndex) : null;
       if (noteMatch) {
         if (cells.length >= 2 && cells[0] && cells[1]) {
           const stripRepeat = value => {
-            const index = value.indexOf("تکرار");
+            const index = value.search(/ت[کك]رار.{0,3}شماره/);
             return (index >= 0 ? value.slice(0, index) : value).trim();
           };
           const arabic = stripRepeat(cells[0]);
