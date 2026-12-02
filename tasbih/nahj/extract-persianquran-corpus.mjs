@@ -174,14 +174,20 @@ const normalizeArabic = value => String(value || "")
 for (const record of records) {
   if (record.segments[0].persian) continue;
   const key = normalizeArabic(record.segments[0].arabic);
-  const match = records.find(other => other.number !== record.number
+  let match = records.find(other => other.number !== record.number
     && other.segments[0].persian
     && normalizeArabic(other.segments[0].arabic) === key);
-  if (!match) throw new Error(`Hikmah ${record.number} has Arabic-only text and no exact Ansiarian translation elsewhere in the source corpus.`);
+  if (!match && record.repeatNote) {
+    const digits = record.repeatNote.replace(/[۰-۹]/g, d => String("۰۱۲۳۴۵۶۷۸۹".indexOf(d))).replace(/[٠-٩]/g, d => String("٠١٢٣٤٥٦٧٨٩".indexOf(d))).match(/\d+/);
+    const repeatedNumber = digits ? Number(digits[0]) : NaN;
+    match = records.find(other => other.number === repeatedNumber && other.segments[0].persian);
+  }
+  if (!match) throw new Error(`Hikmah ${record.number} has Arabic-only text and no verified repeated translation target.`);
   record.segments[0].persian = match.segments[0].persian;
   record.repeatOf = match.number;
   record.extraction.needsRepeatedTranslation = false;
   record.extraction.reusedTranslationFrom = match.number;
+  record.extraction.repeatedTranslationBasis = record.repeatNote ? "explicit source repeat note" : "exact normalized Arabic match";
 }
 const seen = new Set();
 for (const record of records) {
