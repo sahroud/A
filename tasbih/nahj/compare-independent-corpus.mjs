@@ -24,15 +24,15 @@ function textOf(record, field) {
 function words(value) {
   return String(value || "")
     .normalize("NFKC")
-    .replace(/[\\u064B-\\u065F\\u0670\\u06D6-\\u06ED]/g, "")
+    .replace(/[\u064B-\u065F\u0670\u06D6-\u06ED]/g, "")
     .replace(/ـ/g, "")
     .replace(/[أإآٱ]/g, "ا")
     .replace(/[يى]/g, "ی")
     .replace(/ك/g, "ک")
     .replace(/[ۀة]/g, "ه")
-    .replace(/[\\u200c\\u200e\\u200f]/g, " ")
+    .replace(/[\u200c\u200e\u200f]/g, " ")
     .toLocaleLowerCase("fa")
-    .match(/[\\p{L}\\p{N}]{2,}/gu) || [];
+    .match(/[\p{L}\p{N}]{2,}/gu) || [];
 }
 function containsMeaningful(a, b) {
   return Math.min(a.length, b.length) > 40 && (a.includes(b) || b.includes(a));
