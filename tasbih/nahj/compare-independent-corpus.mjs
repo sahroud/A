@@ -21,9 +21,25 @@ function normalize(value) {
 function textOf(record, field) {
   return (record.segments || []).map(s => s[field] || "").join(" ");
 }
+function words(value) {
+  return String(value || "")
+    .normalize("NFKC")
+    .replace(/[\\u064B-\\u065F\\u0670\\u06D6-\\u06ED]/g, "")
+    .replace(/ـ/g, "")
+    .replace(/[أإآٱ]/g, "ا")
+    .replace(/[يى]/g, "ی")
+    .replace(/ك/g, "ک")
+    .replace(/[ۀة]/g, "ه")
+    .replace(/[\\u200c\\u200e\\u200f]/g, " ")
+    .toLocaleLowerCase("fa")
+    .match(/[\\p{L}\\p{N}]{2,}/gu) || [];
+}
+function containsMeaningful(a, b) {
+  return Math.min(a.length, b.length) > 40 && (a.includes(b) || b.includes(a));
+}
 function similarity(a, b) {
-  const aa = new Set(String(a).match(/[\p{L}\p{N}]{2,}/gu) || []);
-  const bb = new Set(String(b).match(/[\p{L}\p{N}]{2,}/gu) || []);
+  const aa = new Set(words(a));
+  const bb = new Set(words(b));
   if (!aa.size || !bb.size) return 0;
   let common = 0;
   for (const word of aa) if (bb.has(word)) common++;
@@ -43,8 +59,8 @@ for (const source of candidate) {
   const sourcePersian = normalize(textOf(source, "persian"));
   const targetArabic = normalize(textOf(target, "arabic"));
   const targetPersian = normalize(textOf(target, "persian"));
-  const arabicSameNumber = sourceArabic === targetArabic;
-  const persianSameNumber = sourcePersian === targetPersian;
+  const arabicSameNumber = sourceArabic === targetArabic || containsMeaningful(sourceArabic, targetArabic);
+  const persianSameNumber = sourcePersian === targetPersian || containsMeaningful(sourcePersian, targetPersian);
   const exactArabicElsewhere = independent.filter(r => Number(r.number) !== number && normalize(textOf(r, "arabic")) === sourceArabic).map(r => Number(r.number));
   const containedElsewhere = independent.filter(r => Number(r.number) !== number).filter(r => {
     const other = normalize(textOf(r, "arabic"));
