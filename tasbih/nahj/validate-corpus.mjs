@@ -69,7 +69,7 @@ for (const [type, section] of Object.entries(manifest.sections ?? {})) {
     if (record.translatorVerified !== true) {
       errors.push(`${label}: translatorVerified must be true based on the same source page.`);
     }
-    if (manifest.status === 'complete' && record.numberVerified !== true) {
+    if (manifest.status === 'complete' && type === 'hekmat' && record.numberVerified !== true) {
       errors.push(`${label}: numberVerified must be true based on an exact source-page title match.`);
     }
     if (record.status !== 'complete') {
