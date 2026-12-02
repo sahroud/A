@@ -1,0 +1,32 @@
+import { chromium } from 'playwright';
+import { spawn } from 'node:child_process';
+import assert from 'node:assert/strict';
+
+const server = spawn('python3', ['-m', 'http.server', '4173', '--directory', '.'], { stdio: 'ignore' });
+const browser = await chromium.launch({ headless: true });
+try {
+  const context = await browser.newContext();
+  const page = await context.newPage();
+  const pageErrors = [];
+  page.on('pageerror', error => pageErrors.push(error.message));
+  await page.goto('http://127.0.0.1:4173/tasbih/', { waitUntil: 'domcontentloaded' });
+  await page.evaluate(() => page('nahj'));
+  await page.waitForFunction(() => document.querySelector('#nahjStatus')?.textContent.includes('متن از فایل‌های داخلی') || document.querySelector('#nahjStatus')?.textContent.includes('فهرست داخلی'));
+  assert.match(await page.locator('#nahjContent').innerText(), /خطبه/);
+  await page.locator('#nahjType').selectOption('nameh');
+  await page.waitForFunction(() => document.querySelector('#nahjContent')?.innerText().includes('از بنده خدا علی'));
+  assert.equal(await page.locator('#nahjNumber').inputValue(), '1');
+  await page.locator('#nahjType').selectOption('hekmat');
+  await page.waitForFunction(() => document.querySelector('#nahjContent')?.innerText().includes('فهرست حکمت‌ها'));
+  await page.locator('#nahjNumber').selectOption('1');
+  await page.waitForFunction(() => document.querySelector('#nahjContent')?.innerText().includes('حکمت'));
+  await page.locator('#nahjSearch').fill('تقوا');
+  await page.locator('button[onclick="searchNahjSource()"]').click();
+  await page.waitForFunction(() => !document.querySelector('#nahjStatus')?.textContent.includes('در حال جست‌وجو'));
+  assert.doesNotMatch(await page.locator('#nahjStatus').innerText(), /ناموفق|بارگذاری متن داخلی ناموفق/);
+  assert.deepEqual(pageErrors, [], 'Browser runtime errors detected');
+  console.log('Nahj reader browser smoke test: PASS');
+} finally {
+  await browser.close();
+  server.kill();
+}
