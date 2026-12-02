@@ -1,0 +1,48 @@
+name: Build Nahj offline corpus candidate
+
+on:
+  push:
+    branches:
+      - feat/nahj-internal-reader
+    paths:
+      - "tasbih/nahj/extract-local-corpus.mjs"
+      - ".github/workflows/build-nahj-corpus.yml"
+      - "tasbih/nahj/discover-hikmah-links.mjs"
+      - "tasbih/nahj/verify-hikmah-translators.mjs"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Checkout feature branch
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Discover candidate pages
+        env:
+          NAHJ_ARCHIVE_PAGES: "41"
+        run: node tasbih/nahj/discover-hikmah-links.mjs
+      - name: Verify translator on every Hikmah page
+        env:
+          NAHJ_VERIFY_CONCURRENCY: "8"
+          NAHJ_VERIFY_TIMEOUT_MS: "15000"
+        run: node tasbih/nahj/verify-hikmah-translators.mjs
+      - name: Extract only explicitly verified source pages
+        env:
+          NAHJ_EXTRACT_CONCURRENCY: "6"
+          NAHJ_EXTRACT_TIMEOUT_MS: "25000"
+        run: node tasbih/nahj/extract-local-corpus.mjs
+      - name: Upload extracted corpus candidate for review
+        uses: actions/upload-artifact@v4
+        with:
+          name: nahj-local-corpus-candidate
+          path: tasbih/nahj/generated/
+          if-no-files-found: error
+          retention-days: 30
