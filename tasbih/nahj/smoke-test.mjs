@@ -32,6 +32,7 @@ try {
     nameh: window.__nahjCorpus.nameh.length,
     maxHekmat: Math.max(...window.__nahjCorpus.hekmat.map(record => Number(record.number)))
   })), { hekmat: 169, khutba: 1, nameh: 1, maxHekmat: 169 }, 'Loaded corpus must enforce the exact first-release scope');
+  assert.equal(await page.evaluate(() => [...window.__nahjCorpus.hekmat, ...window.__nahjCorpus.khutba, ...window.__nahjCorpus.nameh].every(record => record.translator === 'استاد شیخ حسین انصاریان' && record.translatorVerified === true && /^https:\\/\\//.test(record.source))), true, 'Every loaded record must retain explicit translator verification and a precise HTTPS source');
   assert.match(await page.locator('#nahjStatus').innerText(), /فهرست داخلی آزمایشی آماده/);
   assert.doesNotMatch(await page.locator('#nahjContent').innerText(), /خطبه اول|نامه اول/, 'Wisdom list must not contain sermons or letters');
   assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > window.innerWidth), false, 'Mobile layout should not overflow horizontally');
