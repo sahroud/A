@@ -12,7 +12,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   extract:
@@ -39,6 +39,22 @@ jobs:
           NAHJ_EXTRACT_CONCURRENCY: "6"
           NAHJ_EXTRACT_TIMEOUT_MS: "25000"
         run: node tasbih/nahj/extract-local-corpus.mjs
+      - name: Persist candidate JSON on feature branch
+        run: |
+          mkdir -p tasbih/nahj/candidate
+          cp tasbih/nahj/generated/hekmat.json tasbih/nahj/candidate/hekmat.json
+          cp tasbih/nahj/generated/khutba.json tasbih/nahj/candidate/khutba.json
+          cp tasbih/nahj/generated/nameh.json tasbih/nahj/candidate/nameh.json
+          cp tasbih/nahj/generated/extraction-report.json tasbih/nahj/candidate/extraction-report.json
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add tasbih/nahj/candidate/
+          if git diff --cached --quiet; then
+            echo "Candidate corpus is unchanged."
+          else
+            git commit -m "data(nahj): add extracted corpus candidate pending review"
+            git push
+          fi
       - name: Upload extraction result and diagnostics
         if: always()
         uses: actions/upload-artifact@v4
