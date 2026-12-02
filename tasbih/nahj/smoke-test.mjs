@@ -12,6 +12,7 @@ try {
   await page.goto('http://127.0.0.1:4173/tasbih/', { waitUntil: 'domcontentloaded' });
   await page.evaluate(() => page('nahj'));
   await page.waitForFunction(() => document.querySelector('#nahjStatus')?.textContent.includes('متن داخلی آزمایشی') || document.querySelector('#nahjStatus')?.textContent.includes('فهرست داخلی'));
+  assert.match(await page.locator('#nahjStatus').innerText(), /هنوز در حال مقابله/);
   assert.match(await page.locator('#nahjContent').innerText(), /خطبه/);
   await page.locator('#nahjType').selectOption('nameh');
   await page.waitForFunction(() => document.querySelector('#nahjContent')?.innerText.includes('از بنده خدا علی'));
@@ -22,7 +23,7 @@ try {
   await page.locator('#nahjNumber').selectOption('1');
   await page.waitForFunction(() => document.querySelector('#nahjContent')?.innerText.includes('حکمت'));
   await page.locator('#nahjSearch').fill('تَقْوَى');
-  await page.locator('button[onclick="searchNahjSource()"]').click();
+  await page.locator('#nahjSearch').press('Enter');
   await page.waitForFunction(() => !document.querySelector('#nahjStatus')?.textContent.includes('در حال جست‌وجو'));
   assert.match(await page.locator('#nahjContent').innerText(), /حکمت سیصد و هفتاد و هشتم/, 'Arabic harakat and yeh variants should be normalized during search');
   assert.doesNotMatch(await page.locator('#nahjStatus').innerText(), /ناموفق|بارگذاری متن داخلی ناموفق/);
