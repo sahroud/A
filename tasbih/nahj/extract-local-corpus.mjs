@@ -219,9 +219,13 @@ async function worker() {
     try {
       results[index] = await extractRecord(source);
     } catch (error) {
+      const debugWidgets = source.type === "hekmat" && [464, 476].includes(source.number)
+        ? await fetchPage(source.url).then(({ html }) => readWidgets(html)).catch(() => [])
+        : undefined;
       failures.push({
         type: source.type, number: source.number, url: source.url,
-        error: String(error?.message || error)
+        error: String(error?.message || error),
+        ...(debugWidgets ? { widgets: debugWidgets } : {})
       });
     }
     if ((index + 1) % 25 === 0 || index + 1 === tasks.length) {
