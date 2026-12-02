@@ -37,11 +37,14 @@ while ((event = eventRe.exec(html))) {
     if (cells.length) events.push({ type: "row", cells });
   }
 }
+const special = html.match(/حکمت\\s*۲۶۰/);
+const specialIndex = special ? special.index : -1;
 const report = {
   url, httpStatus: response.status, htmlBytes: Buffer.byteLength(html),
   headings, tableCount: tables.length, rowCount: rows.length,
   eventSample: events,
   sampleRows: rows,
+  specialRawSnippet: specialIndex >= 0 ? html.slice(Math.max(0, specialIndex - 500), specialIndex + 5000) : null,
   containsTranslatorHeading: html.includes("ترجمه استاد حسین انصاریان")
 };
 await writeFile("persianquran-source-structure.json", JSON.stringify(report, null, 2));
