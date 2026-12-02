@@ -55,7 +55,15 @@ function parsePage(job, html, url, httpStatus) {
       const number = hikmahNumber(heading);
       if (number !== null) events.push({ type: "record", number, title: heading });
     } else {
-      const cells = [...event[2].matchAll(/<t[dh]\b[^>]*>([\s\S]*?)<\/t[dh]>/gi)].map(m => clean(m[1]));
+      const rowHtml = event[2];
+      const heading = rowHtml.match(/<h[1-6]\\b[^>]*>([\\s\\S]*?)<\\/h[1-6]>/i);
+      if (heading) {
+        const title = clean(heading[1]);
+        const number = hikmahNumber(title);
+        if (number !== null) events.push({ type: "record", number, title });
+        continue;
+      }
+      const cells = [...rowHtml.matchAll(/<t[dh]\\b[^>]*>([\\s\\S]*?)<\\/t[dh]>/gi)].map(m => clean(m[1]));
       if (cells.length === 1) {
         const number = hikmahNumber(cells[0]);
         if (number !== null) events.push({ type: "record", number, title: cells[0] });
@@ -63,6 +71,8 @@ function parsePage(job, html, url, httpStatus) {
       } else if (cells.length >= 2) {
         if (cells[0].includes("متن عربی") && cells[1].includes("ترجمه استاد")) {
           events.push({ type: "translator", value: cells[1] });
+        } else if (cells[0] && !cells[1]) {
+          events.push({ type: "arabic_only", text: cells[0] });
         } else {
           events.push({ type: "passage", arabic: cells[0], persian: cells[1] });
         }
