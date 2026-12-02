@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "language": "fa",
+  "source": {
+    "name": "پایگاه تخصصی نهج‌البلاغه",
+    "url": "https://fa.balaghah.net/",
+    "translation": "استاد شیخ حسین انصاریان",
+    "attribution": "استفاده از محتوا با ذکر منبع بلامانع است"
+  },
+  "status": "corpus_pending",
+  "sections": {
+    "khutba": {
+      "label": "خطبه‌ها",
+      "expectedCount": 239,
+      "recordsFile": "khutba.json"
+    },
+    "nameh": {
+      "label": "نامه‌ها",
+      "expectedCount": 79,
+      "recordsFile": "nameh.json"
+    },
+    "hekmat": {
+      "label": "حکمت‌ها",
+      "expectedCount": 480,
+      "recordsFile": "hekmat.json"
+    }
+  },
+  "records": 0,
+  "note": "این فایل فقط فهرست مهاجرت است؛ تا زمان استخراج و کنترل متن، هیچ مدخلی به‌عنوان متن کامل عرضه نمی‌شود."
+}
