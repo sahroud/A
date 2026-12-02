@@ -1,0 +1,48 @@
+/* SAHROUD Nahj internal reader. Data is bundled with the app; no source-site iframe is used. */
+window.__nahjCorpus=null;
+window.__nahjCorpusPromise=null;
+async function loadNahjCorpus(){
+ if(window.__nahjCorpus)return window.__nahjCorpus;
+ if(!window.__nahjCorpusPromise)window.__nahjCorpusPromise=Promise.all([
+  fetch('./nahj/candidate/hekmat.json').then(r=>{if(!r.ok)throw Error('hekmat.json: '+r.status);return r.json()}),
+  fetch('./nahj/candidate/khutba.json').then(r=>{if(!r.ok)throw Error('khutba.json: '+r.status);return r.json()}),
+  fetch('./nahj/candidate/nameh.json').then(r=>{if(!r.ok)throw Error('nameh.json: '+r.status);return r.json()})
+ ]).then(([hekmat,khutba,nameh])=>(window.__nahjCorpus={hekmat,khutba,nameh})).catch(e=>{window.__nahjCorpusPromise=null;throw e});
+ return window.__nahjCorpusPromise;
+}
+function nahjRenderRecord(rec){
+ $('nahjContent').innerHTML='<div class="readerTop"><b>'+esc(rec.title)+'</b><span>'+fa(rec.segments.length)+' فراز</span></div>'+rec.segments.map(seg=>'<article class="verse"><div class="status">'+(seg.titlePersian?esc(seg.titlePersian)+' · ':'')+'فراز '+fa(seg.number)+'</div>'+(seg.titleArabic?'<div class="status" style="text-align:center">'+esc(seg.titleArabic)+'</div>':'')+'<div class="arabic">'+esc(seg.arabic)+'</div><div class="translation">'+esc(seg.persian)+'</div></article>').join('');
+ $('nahjStatus').textContent='متن از فایل‌های داخلی نرم‌افزار بارگذاری شد؛ برای مطالعهٔ این بخش اتصال به سایت بیرونی لازم نیست.';
+}
+function openNahjRecord(type,number){
+ const rec=(window.__nahjCorpus?.[type]||[]).find(x=>Number(x.number)===Number(number));if(!rec)return;
+ $('nahjType').value=type;updateNahjRange();$('nahjNumber').value=String(number);updateNahjSelection();saveNahjStudy(false);nahjRenderRecord(rec);
+}
+async function loadNahj(save=true){
+ const request=++nahjRequestId,t=$('nahjType').value,raw=$('nahjNumber').value,isAll=raw==='all',n=isAll?'all':(Number(raw)||1),box=$('nahjContent');
+ updateNahjSelection();if(save)saveNahjStudy(false);
+ $('nahjStatus').textContent='در حال خواندن فایل‌های داخلی نهج‌البلاغه…';
+ box.innerHTML='<div class="status" style="padding:12px">در حال بارگذاری متن ذخیره‌شده در خود نرم‌افزار…</div>';
+ try{
+  await loadNahjCorpus();if(request!==nahjRequestId)return;
+  if(isAll){
+   const records=window.__nahjCorpus[t]||[];
+   box.innerHTML='<div class="status">فهرست '+nahjPluralLabel(t)+' · متن‌ها از فایل داخلی نرم‌افزار</div>'+records.map(rec=>'<button class="btn light" style="display:block;width:100%;margin:7px 0;text-align:right" onclick="openNahjRecord(\''+t+'\','+rec.number+')">'+esc(rec.title)+' · '+fa(rec.segments.length)+' فراز</button>').join('');
+   $('nahjStatus').textContent='فهرست داخلی آماده است؛ برای خواندن، یکی از موارد را انتخاب کنید.';
+  }else{
+   const rec=(window.__nahjCorpus[t]||[]).find(x=>Number(x.number)===n);
+   if(!rec)throw Error('این بخش در مجموعهٔ فعلی موجود نیست.');
+   nahjRenderRecord(rec);
+  }
+ }catch(e){if(request!==nahjRequestId)return;$('nahjStatus').textContent='خواندن متن داخلی ممکن نشد: '+e.message;box.innerHTML='<div class="status">فایل‌های نهج‌البلاغه بارگذاری نشدند. مسیر فایل‌های داخلی را بررسی کنید.</div>'}
+}
+async function searchNahjSource(){
+ const q=($('nahjSearch').value||'').trim();if(!q){$('nahjStatus').textContent='عبارت مورد جست‌وجو را وارد کنید.';return}
+ $('nahjStatus').textContent='در حال جست‌وجو در متن‌های داخلی…';
+ try{
+  await loadNahjCorpus();const records=[...window.__nahjCorpus.hekmat,...window.__nahjCorpus.khutba,...window.__nahjCorpus.nameh],hits=[];
+  for(const rec of records)for(const seg of rec.segments||[])if((seg.persian||'').includes(q)||(seg.arabic||'').includes(q))hits.push({rec,seg});
+  $('nahjStatus').textContent=hits.length?'نتیجه جست‌وجو: '+fa(hits.length)+' فراز':'عبارت موردنظر در متن‌های موجود پیدا نشد.';
+  $('nahjContent').innerHTML=hits.slice(0,100).map(x=>'<article class="verse"><b>'+esc(x.rec.title)+' · فراز '+fa(x.seg.number)+'</b><div class="arabic">'+esc(x.seg.arabic)+'</div><div class="translation">'+esc(x.seg.persian)+'</div><button class="btn light" onclick="openNahjRecord(\''+x.rec.type+'\','+x.rec.number+')">رفتن به متن کامل</button></article>').join('');
+ }catch(e){$('nahjStatus').textContent='جست‌وجوی داخلی ناموفق بود: '+e.message}
+}
