@@ -10,14 +10,30 @@ try {
   await page.setViewportSize({ width: 360, height: 800 });
   const pageErrors = [];
   page.on('pageerror', error => pageErrors.push(error.message));
+
   await page.goto('http://127.0.0.1:4173/tasbih/', { waitUntil: 'domcontentloaded' });
   await page.evaluate(() => { window.page('nahj'); });
   await page.waitForFunction(() => document.querySelector('#nahjStatus')?.textContent.includes('متن داخلی آزمایشی') || document.querySelector('#nahjStatus')?.textContent.includes('فهرست داخلی'));
   assert.match(await page.locator('#nahjStatus').innerText(), /هنوز در حال مقابله/);
   assert.match(await page.locator('#nahjContent').innerText(), /خطبه/);
   assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > window.innerWidth), false, 'Mobile layout should not overflow horizontally');
+
+  await page.locator('#nahjType').selectOption('nameh');
+  await page.waitForFunction(() => document.querySelector('#nahjContent')?.innerText.includes('از بنده خدا علی'));
+  assert.equal(await page.locator('#nahjNumber').inputValue(), '1');
+
+  await page.locator('#nahjType').selectOption('hekmat');
+  await page.waitForFunction(() => document.querySelector('#nahjContent')?.innerText.includes('فهرست حکمت‌ها'));
+  assert.equal(await page.locator('#nahjContent button').count(), 480, 'Expected all 480 wisdom entries');
+  await page.locator('#nahjNumber').selectOption('1');
+  await page.waitForFunction(() => document.querySelector('#nahjContent .readerTop')?.innerText.includes('حکمت'));
+
+  await page.locator('#nahjSearch').fill('تَقْوَى');
+  await page.locator('#nahjSearch').press('Enter');
+  await page.waitForFunction(() => !document.querySelector('#nahjStatus')?.textContent.includes('در حال جست‌وجو'));
   assert.match(await page.locator('#nahjContent').innerText(), /حکمت سیصد و هفتاد و هشتم/, 'Arabic harakat and yeh variants should be normalized during search');
   assert.doesNotMatch(await page.locator('#nahjStatus').innerText(), /ناموفق|بارگذاری متن داخلی ناموفق/);
+
   await page.waitForFunction(async () => {
     if (!navigator.serviceWorker.controller) return false;
     const cache = await caches.open('sahroud-tasbih-shell-v64');
@@ -27,13 +43,14 @@ try {
   });
   await context.setOffline(true);
   await page.reload({ waitUntil: 'domcontentloaded' });
-  await page.evaluate(() => page('nahj'));
+  await page.evaluate(() => { window.page('nahj'); });
   await page.waitForFunction(() => document.querySelector('#nahjStatus')?.textContent.includes('متن داخلی آزمایشی') || document.querySelector('#nahjStatus')?.textContent.includes('فهرست داخلی'));
-  assert.match(await page.locator('#nahjContent').innerText(), /حکمت/);
+  assert.match(await page.locator('#nahjContent').innerText(), /خطبه/);
+
   await page.setViewportSize({ width: 1280, height: 800 });
   assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > window.innerWidth), false, 'Desktop layout should not overflow horizontally');
   assert.deepEqual(pageErrors, [], 'Browser runtime errors detected');
-  console.log('Nahj reader online + offline browser smoke test: PASS');
+  console.log('Nahj reader online + offline, mobile + desktop browser smoke test: PASS');
 } finally {
   await browser.close();
   server.kill();
