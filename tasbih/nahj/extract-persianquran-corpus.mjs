@@ -115,7 +115,7 @@ function parsePage(job, html, url, httpStatus) {
         current.rowCount++;
       }
     } else if (e.type === "arabic_only" && current) {
-      if (/تکرار شماره/.test(e.text)) current.repeatNote = e.text;
+      if (/تکرار شماره/.test(e.text)) { current.repeatNote = e.text; if (/وقد مضى هذا الكلام|وَ قَدْ مَضى هذَا الْكَلامُ/.test(e.text)) current.sourceNote = e.text; }
       else if (/وقد مضى هذا الكلام|وَ قَدْ مَضى هذَا الْكَلامُ/.test(e.text)) current.sourceNote = e.text;
       else {
         current.arabicParts.push(e.text);
