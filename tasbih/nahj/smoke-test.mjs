@@ -21,13 +21,14 @@ try {
   assert.equal(await page.locator('#nahjContent button').count(), 480, 'Expected all 480 wisdom entries');
   await page.locator('#nahjNumber').selectOption('1');
   await page.waitForFunction(() => document.querySelector('#nahjContent')?.innerText.includes('حکمت'));
-  await page.locator('#nahjSearch').fill('تقوا');
+  await page.locator('#nahjSearch').fill('تَقْوَى');
   await page.locator('button[onclick="searchNahjSource()"]').click();
   await page.waitForFunction(() => !document.querySelector('#nahjStatus')?.textContent.includes('در حال جست‌وجو'));
+  assert.match(await page.locator('#nahjContent').innerText(), /حکمت سیصد و هفتاد و هشتم/, 'Arabic harakat and yeh variants should be normalized during search');
   assert.doesNotMatch(await page.locator('#nahjStatus').innerText(), /ناموفق|بارگذاری متن داخلی ناموفق/);
   await page.waitForFunction(async () => {
     if (!navigator.serviceWorker.controller) return false;
-    const cache = await caches.open('sahroud-tasbih-shell-v61');
+    const cache = await caches.open('sahroud-tasbih-shell-v62');
     const keys = await cache.keys();
     const paths = keys.map(request => new URL(request.url).pathname);
     return ['hekmat.json', 'khutba.json', 'nameh.json', 'nahj-reader.js'].every(file => paths.some(path => path.endsWith('/' + file)));
