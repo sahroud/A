@@ -452,7 +452,7 @@ window.addEventListener('load',()=>{
  try{let p=JSON.parse(localStorage.getItem('sahroud_prayer_location')||'null');if(p&&Number.isFinite(p.lat)&&Number.isFinite(p.lon)){if(p.timezone)prayerTimezone=p.timezone;updatePrayerTimes(p.lat,p.lon)}else locateForPrayer()}catch(e){locateForPrayer()}
 });
 
-const nahjCounts={khutba:1,nameh:1,hekmat:480};
+const nahjCounts={khutba:1,nameh:1,hekmat:169};
 window.addEventListener('load',()=>{selectNahjSection('hekmat')});
 
 const nahjCategoryIds={khutba:422,nameh:536,hekmat:537};
