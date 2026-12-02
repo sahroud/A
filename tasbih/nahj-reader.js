@@ -38,7 +38,9 @@ function nahjRenderRecord(rec){
 
 function openNahjRecord(type,number){
  const rec=(window.__nahjCorpus?.[type]||[]).find(x=>Number(x.number)===Number(number));if(!rec)return;
- $('nahjType').value=type;updateNahjRange();$('nahjNumber').value=String(number);updateNahjSelection();saveNahjStudy(false);nahjRenderRecord(rec);
+ $('nahjType').value=type;updateNahjRange();$('nahjNumber').value=String(number);updateNahjSelection();
+ if(typeof selectNahjSection==='function'){document.querySelectorAll('.nahjSectionCard').forEach(el=>el.classList.remove('active'));const key=type==='hekmat'?'Hekmat':type==='khutba'?'Khutba':'Nameh';$('nahjSection'+key)?.classList.add('active');$('nahjNumberLabel').textContent='انتخاب '+nahjPluralLabel(type)+' از همین بخش';}
+ saveNahjStudy(false);nahjRenderRecord(rec);
 }
 
 async function loadNahj(save=true){
@@ -48,6 +50,7 @@ async function loadNahj(save=true){
  box.innerHTML='<div class="status" style="padding:12px">در حال بارگذاری متن ذخیره‌شده در خود نرم‌افزار…</div>';
  try{
   await loadNahjCorpus();if(request!==nahjRequestId)return;
+  if(typeof updateNahjSectionCounts==='function')updateNahjSectionCounts(window.__nahjCorpus);
   if(isAll){
    const records=window.__nahjCorpus[t]||[];
    box.innerHTML='<div class="status">فهرست '+nahjPluralLabel(t)+' · متن‌ها از فایل داخلی نرم‌افزار</div>'+records.map(rec=>'<button class="btn light" style="display:block;width:100%;margin:7px 0;text-align:right" onclick="openNahjRecord(\''+t+'\','+rec.number+')">'+esc(rec.title)+' · '+fa(rec.segments.length)+' فراز</button>').join('');
