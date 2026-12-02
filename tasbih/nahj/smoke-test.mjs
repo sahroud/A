@@ -46,7 +46,7 @@ try {
 
   await page.waitForFunction(async () => {
     if (!navigator.serviceWorker.controller) return false;
-    const cache = await caches.open('sahroud-tasbih-shell-v65');
+    const cache = await caches.open('sahroud-tasbih-shell-v66');
     const keys = await cache.keys();
     const paths = keys.map(request => new URL(request.url).pathname);
     return ['hekmat.json', 'khutba.json', 'nameh.json', 'nahj-reader.js'].every(file => paths.some(path => path.endsWith('/' + file)));
