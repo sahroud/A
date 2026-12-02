@@ -18,6 +18,7 @@ try {
   assert.equal(await page.locator('#nahjNumber').inputValue(), '1');
   await page.locator('#nahjType').selectOption('hekmat');
   await page.waitForFunction(() => document.querySelector('#nahjContent')?.innerText.includes('فهرست حکمت‌ها'));
+  assert.equal(await page.locator('#nahjContent button').count(), 480, 'Expected all 480 wisdom entries');
   await page.locator('#nahjNumber').selectOption('1');
   await page.waitForFunction(() => document.querySelector('#nahjContent')?.innerText.includes('حکمت'));
   await page.locator('#nahjSearch').fill('تقوا');
