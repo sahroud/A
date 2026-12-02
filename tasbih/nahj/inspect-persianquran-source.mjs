@@ -28,12 +28,12 @@ for (const [tableIndex, table] of tables.entries()) {
   }
 }
 const events = [];
-const eventRe = /<h[1-6]\\b[^>]*>([\\s\\S]*?)<\\/h[1-6]>|<tr\\b[^>]*>([\\s\\S]*?)<\\/tr>/gi;
+const eventRe = /<h[1-6]\b[^>]*>([\s\S]*?)<\/h[1-6]>|<tr\b[^>]*>([\s\S]*?)<\/tr>/gi;
 let event;
 while ((event = eventRe.exec(html))) {
   if (event[1] !== undefined) events.push({ type: "heading", text: clean(event[1]) });
   else {
-    const cells = [...event[2].matchAll(/<t[dh]\\b[^>]*>([\\s\\S]*?)<\\/t[dh]>/gi)].map(m => clean(m[1]));
+    const cells = [...event[2].matchAll(/<t[dh]\b[^>]*>([\s\S]*?)<\/t[dh]>/gi)].map(m => clean(m[1]));
     if (cells.length) events.push({ type: "row", cells });
   }
 }
