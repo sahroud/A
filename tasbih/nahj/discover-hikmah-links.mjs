@@ -38,11 +38,13 @@ for (let page = 1; page <= pageCount; page++) {
   if (page > 1) url.pathname = new URL(base).pathname.replace(/\/$/, "") + `/page/${page}/`;
   url.search = filter;
   let html;
+  let httpStatus;
   try {
     const response = await fetch(url, {
       headers: { "user-agent": "SAHROUD-Nahj-Audit/1.0 (source attribution verification)" },
       signal: AbortSignal.timeout(12000)
     });
+    httpStatus = response.status;
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
     html = await response.text();
   } catch (error) {
@@ -68,7 +70,7 @@ for (let page = 1; page <= pageCount; page++) {
     candidates.set(href, item);
     found.push(href);
   }
-  pageReport.push({ page, httpStatus: response.status, matchingLinks: found.length, uniqueTotal: candidates.size });
+  pageReport.push({ page, httpStatus, matchingLinks: found.length, uniqueTotal: candidates.size });
   await new Promise(resolve => setTimeout(resolve, 150));
 }
 const result = {
