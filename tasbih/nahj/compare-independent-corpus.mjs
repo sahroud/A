@@ -68,7 +68,7 @@ for (const source of candidate) {
   }).map(r => Number(r.number));
   const ranked = independent
     .filter(r => Number(r.number) !== number)
-    .map(r => ({ number: Number(r.number), score: similarity(sourceArabic, normalize(textOf(r, "arabic"))) }))
+    .map(r => ({ number: Number(r.number), score: similarity(textOf(source, "arabic"), textOf(r, "arabic")) }))
     .sort((a, b) => b.score - a.score)
     .slice(0, 3);
   let status = "text_mismatch_same_number";
