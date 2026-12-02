@@ -40,8 +40,8 @@ while ((event = eventRe.exec(html))) {
 const report = {
   url, httpStatus: response.status, htmlBytes: Buffer.byteLength(html),
   headings, tableCount: tables.length, rowCount: rows.length,
-  eventSample: events.slice(0, 35),
-  sampleRows: rows.slice(0, 40),
+  eventSample: events,
+  sampleRows: rows,
   containsTranslatorHeading: html.includes("ترجمه استاد حسین انصاریان")
 };
 await writeFile("persianquran-source-structure.json", JSON.stringify(report, null, 2));
