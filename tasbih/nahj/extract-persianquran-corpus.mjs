@@ -68,8 +68,9 @@ function parsePage(job, html, url, httpStatus) {
       const noteMatch = rowText.match(/\(تکرار شماره[^)]*\)?/);
       if (noteMatch) {
         if (cells.length >= 2 && cells[0] && cells[1]) {
+          const arabic = cells[0].replace(/\(تکرار شماره[^)]*\)?/g, "").trim();
           const persian = cells[1].replace(/\(تکرار شماره[^)]*\)?/g, "").trim();
-          events.push({ type: "passage", arabic: cells[0], persian });
+          events.push({ type: "passage", arabic, persian });
         } else {
           const marker = rowText.indexOf("و آن حضرت فرمود");
           if (marker > 0) {
