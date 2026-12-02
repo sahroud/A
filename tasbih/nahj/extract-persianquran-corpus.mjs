@@ -56,14 +56,14 @@ function parsePage(job, html, url, httpStatus) {
       if (number !== null) events.push({ type: "record", number, title: heading });
     } else {
       const rowHtml = event[2];
-      const heading = rowHtml.match(/<h[1-6]\\b[^>]*>([\\s\\S]*?)<\\/h[1-6]>/i);
+      const heading = rowHtml.match(/<h[1-6]\b[^>]*>([\s\S]*?)<\/h[1-6]>/i);
       if (heading) {
         const title = clean(heading[1]);
         const number = hikmahNumber(title);
         if (number !== null) events.push({ type: "record", number, title });
         continue;
       }
-      const cells = [...rowHtml.matchAll(/<t[dh]\\b[^>]*>([\\s\\S]*?)<\\/t[dh]>/gi)].map(m => clean(m[1]));
+      const cells = [...rowHtml.matchAll(/<t[dh]\b[^>]*>([\s\S]*?)<\/t[dh]>/gi)].map(m => clean(m[1]));
       if (cells.length === 1) {
         const number = hikmahNumber(cells[0]);
         if (number !== null) events.push({ type: "record", number, title: cells[0] });
