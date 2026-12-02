@@ -56,6 +56,8 @@ for (const url of urls) {
     headingFound,
     fieldWidgetCounts: counts,
     fieldWidgetTotal: widgets.length,
+    orderedFieldSequence: widgets.slice(0, 40).map(w => w.field),
+    orderedTextSamples: widgets.slice(0, 20).map(w => ({field:w.field,text:w.text.slice(0,180)})),
     contentSamples: samples
   });
 }
