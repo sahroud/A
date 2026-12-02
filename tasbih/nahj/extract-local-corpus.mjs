@@ -193,6 +193,7 @@ const eligible = (audit.results || []).filter(item =>
   Number(item.titleNumber) <= 480 &&
   item.status === "translator_verified" &&
   item.translatorVerified === true &&
+  item.numberVerified === true &&
   item.destinationHttpStatus === 200
 );
 
@@ -208,8 +209,8 @@ for (let number = 1; number <= 480; number++) {
 if (eligible.length !== 480 || audit.inScopeRecords !== 480) {
   auditErrors.push(`expected 480 verified hikmahs; found ${eligible.length}`);
 }
-if (audit.statusCounts?.translator_mismatch !== 0 || audit.statusCounts?.translator_unverified !== 0) {
-  auditErrors.push("translator audit contains mismatch or unverified records");
+if (audit.statusCounts?.translator_mismatch !== 0 || audit.statusCounts?.translator_unverified !== 0 || audit.statusCounts?.number_mismatch !== 0) {
+  auditErrors.push("translator audit contains translator or hikmah-number mismatch/unverified records");
 }
 if (auditErrors.length) {
   console.error(auditErrors.join("\n"));
