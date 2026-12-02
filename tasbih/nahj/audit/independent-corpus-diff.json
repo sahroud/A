@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T09:25:31.370Z",
+  "generatedAt": "2026-12-02T09:25:57.788Z",
   "candidateSource": "fa.balaghah.net",
   "independentSource": "persianquran.com — explicit Ansiarian translation heading",
   "counts": {
@@ -1040,7 +1040,7 @@
           "score": 0.1282051282051282
         },
         {
-          "number": 320,
+          "number": 260,
           "score": 0.0975609756097561
         }
       ],
@@ -2837,7 +2837,7 @@
         },
         {
           "number": 260,
-          "score": 0.7037037037037037
+          "score": 0.8636363636363636
         },
         {
           "number": 462,
@@ -3851,7 +3851,7 @@
         },
         {
           "number": 260,
-          "score": 0.09375
+          "score": 0.1111111111111111
         },
         {
           "number": 99,
@@ -11453,7 +11453,7 @@
         },
         {
           "number": 260,
-          "score": 0.14285714285714285
+          "score": 0.17391304347826086
         }
       ],
       "candidateSource": "https://fa.balaghah.net/balagha/464/",

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T09:25:17.096Z",
+  "generatedAt": "2026-12-02T09:25:49.353Z",
   "status": "extracted_pending_human_review",
   "source": "https://persianquran.com/hadis/nahj/hikmat/",
   "translator": "استاد شیخ حسین انصاریان",
@@ -11,7 +11,7 @@
   "unresolvedTranslations": [
     {
       "number": 260,
-      "repeatNote": null,
+      "repeatNote": "تكرار شماره 116)",
       "sourceNote": "- وَ قَدْ مَضى هذَا الْكَلامُ فيما تَقَدَّمَ، اِلاّ اَنَّ فيهِ ههُنا زِيادَةً"
     }
   ],
@@ -118,7 +118,7 @@
       "httpStatus": 200,
       "translatorHeaderVerified": true,
       "records": 20,
-      "rows": 50
+      "rows": 49
     },
     {
       "page": 14,
