@@ -10,7 +10,7 @@ try {
   const pageErrors = [];
   page.on('pageerror', error => pageErrors.push(error.message));
   await page.goto('http://127.0.0.1:4173/tasbih/', { waitUntil: 'domcontentloaded' });
-  await page.evaluate(() => page('nahj'));
+  await page.evaluate(() => { window.page('nahj'); });
   await page.waitForFunction(() => document.querySelector('#nahjStatus')?.textContent.includes('متن داخلی آزمایشی') || document.querySelector('#nahjStatus')?.textContent.includes('فهرست داخلی'));
   assert.match(await page.locator('#nahjStatus').innerText(), /هنوز در حال مقابله/);
   assert.match(await page.locator('#nahjContent').innerText(), /خطبه/);
@@ -37,7 +37,7 @@ try {
   await context.setOffline(true);
   await page.reload({ waitUntil: 'domcontentloaded' });
   await page.evaluate(() => page('nahj'));
-  await page.waitForFunction(() => document.querySelector('#nahjStatus')?.textContent.includes('متن از فایل‌های داخلی') || document.querySelector('#nahjStatus')?.textContent.includes('فهرست داخلی'));
+  await page.waitForFunction(() => document.querySelector('#nahjStatus')?.textContent.includes('متن داخلی آزمایشی') || document.querySelector('#nahjStatus')?.textContent.includes('فهرست داخلی'));
   assert.match(await page.locator('#nahjContent').innerText(), /حکمت/);
   assert.deepEqual(pageErrors, [], 'Browser runtime errors detected');
   console.log('Nahj reader online + offline browser smoke test: PASS');
