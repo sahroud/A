@@ -1,17 +1,19 @@
 {
-  "generatedAt": "2026-12-02T09:12:41.398Z",
+  "generatedAt": "2026-12-02T09:15:21.045Z",
   "candidateSource": "fa.balaghah.net",
   "independentSource": "persianquran.com — explicit Ansiarian translation heading",
   "counts": {
-    "text_mismatch_same_number": 313,
-    "candidate_text_found_at_other_number": 167
+    "exact_match_same_number": 77,
+    "text_mismatch_same_number": 234,
+    "candidate_text_found_at_other_number": 165,
+    "arabic_match_same_number_translation_or_note_difference": 4
   },
   "results": [
     {
       "number": 1,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
-      "persianSameNumber": false,
+      "status": "exact_match_same_number",
+      "arabicSameNumber": true,
+      "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -33,9 +35,9 @@
     },
     {
       "number": 2,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
-      "persianSameNumber": false,
+      "status": "exact_match_same_number",
+      "arabicSameNumber": true,
+      "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -809,7 +811,7 @@
       "number": 33,
       "status": "text_mismatch_same_number",
       "arabicSameNumber": false,
-      "persianSameNumber": false,
+      "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -855,9 +857,9 @@
     },
     {
       "number": 35,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
-      "persianSameNumber": false,
+      "status": "exact_match_same_number",
+      "arabicSameNumber": true,
+      "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -903,8 +905,8 @@
     },
     {
       "number": 37,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
+      "status": "exact_match_same_number",
+      "arabicSameNumber": true,
       "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
@@ -927,9 +929,9 @@
     },
     {
       "number": 38,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
-      "persianSameNumber": false,
+      "status": "exact_match_same_number",
+      "arabicSameNumber": true,
+      "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -953,7 +955,7 @@
       "number": 39,
       "status": "text_mismatch_same_number",
       "arabicSameNumber": false,
-      "persianSameNumber": false,
+      "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -975,9 +977,9 @@
     },
     {
       "number": 40,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
-      "persianSameNumber": false,
+      "status": "exact_match_same_number",
+      "arabicSameNumber": true,
+      "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -999,9 +1001,9 @@
     },
     {
       "number": 41,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
-      "persianSameNumber": false,
+      "status": "exact_match_same_number",
+      "arabicSameNumber": true,
+      "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -1047,9 +1049,9 @@
     },
     {
       "number": 43,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
-      "persianSameNumber": false,
+      "status": "exact_match_same_number",
+      "arabicSameNumber": true,
+      "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -1071,9 +1073,9 @@
     },
     {
       "number": 44,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
-      "persianSameNumber": false,
+      "status": "exact_match_same_number",
+      "arabicSameNumber": true,
+      "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -1095,9 +1097,9 @@
     },
     {
       "number": 45,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
-      "persianSameNumber": false,
+      "status": "exact_match_same_number",
+      "arabicSameNumber": true,
+      "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -1121,7 +1123,7 @@
       "number": 46,
       "status": "text_mismatch_same_number",
       "arabicSameNumber": false,
-      "persianSameNumber": false,
+      "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -1143,9 +1145,9 @@
     },
     {
       "number": 47,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
-      "persianSameNumber": false,
+      "status": "exact_match_same_number",
+      "arabicSameNumber": true,
+      "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -1167,9 +1169,9 @@
     },
     {
       "number": 48,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
-      "persianSameNumber": false,
+      "status": "exact_match_same_number",
+      "arabicSameNumber": true,
+      "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -1193,7 +1195,7 @@
       "number": 49,
       "status": "text_mismatch_same_number",
       "arabicSameNumber": false,
-      "persianSameNumber": false,
+      "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -1217,7 +1219,7 @@
       "number": 50,
       "status": "text_mismatch_same_number",
       "arabicSameNumber": false,
-      "persianSameNumber": false,
+      "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -1241,7 +1243,7 @@
       "number": 51,
       "status": "text_mismatch_same_number",
       "arabicSameNumber": false,
-      "persianSameNumber": false,
+      "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -1265,7 +1267,7 @@
       "number": 52,
       "status": "text_mismatch_same_number",
       "arabicSameNumber": false,
-      "persianSameNumber": false,
+      "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -1287,9 +1289,9 @@
     },
     {
       "number": 53,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
-      "persianSameNumber": false,
+      "status": "exact_match_same_number",
+      "arabicSameNumber": true,
+      "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -1311,9 +1313,9 @@
     },
     {
       "number": 54,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
-      "persianSameNumber": false,
+      "status": "exact_match_same_number",
+      "arabicSameNumber": true,
+      "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -1337,7 +1339,7 @@
       "number": 55,
       "status": "text_mismatch_same_number",
       "arabicSameNumber": false,
-      "persianSameNumber": false,
+      "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -1555,7 +1557,7 @@
       "number": 64,
       "status": "text_mismatch_same_number",
       "arabicSameNumber": false,
-      "persianSameNumber": false,
+      "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -1675,7 +1677,7 @@
       "number": 69,
       "status": "text_mismatch_same_number",
       "arabicSameNumber": false,
-      "persianSameNumber": false,
+      "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -1745,9 +1747,9 @@
     },
     {
       "number": 72,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
-      "persianSameNumber": false,
+      "status": "exact_match_same_number",
+      "arabicSameNumber": true,
+      "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -1769,9 +1771,9 @@
     },
     {
       "number": 73,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
-      "persianSameNumber": false,
+      "status": "exact_match_same_number",
+      "arabicSameNumber": true,
+      "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -1819,7 +1821,7 @@
       "number": 75,
       "status": "text_mismatch_same_number",
       "arabicSameNumber": false,
-      "persianSameNumber": false,
+      "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -1843,7 +1845,7 @@
       "number": 76,
       "status": "text_mismatch_same_number",
       "arabicSameNumber": false,
-      "persianSameNumber": false,
+      "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -1865,9 +1867,9 @@
     },
     {
       "number": 77,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
-      "persianSameNumber": false,
+      "status": "exact_match_same_number",
+      "arabicSameNumber": true,
+      "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -1889,9 +1891,9 @@
     },
     {
       "number": 78,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
-      "persianSameNumber": false,
+      "status": "exact_match_same_number",
+      "arabicSameNumber": true,
+      "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -1913,9 +1915,9 @@
     },
     {
       "number": 79,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
-      "persianSameNumber": false,
+      "status": "exact_match_same_number",
+      "arabicSameNumber": true,
+      "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -1939,7 +1941,7 @@
       "number": 80,
       "status": "text_mismatch_same_number",
       "arabicSameNumber": false,
-      "persianSameNumber": false,
+      "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -1985,9 +1987,9 @@
     },
     {
       "number": 82,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
-      "persianSameNumber": false,
+      "status": "exact_match_same_number",
+      "arabicSameNumber": true,
+      "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -2011,7 +2013,7 @@
       "number": 83,
       "status": "text_mismatch_same_number",
       "arabicSameNumber": false,
-      "persianSameNumber": false,
+      "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -2035,7 +2037,7 @@
       "number": 84,
       "status": "text_mismatch_same_number",
       "arabicSameNumber": false,
-      "persianSameNumber": false,
+      "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -2059,7 +2061,7 @@
       "number": 85,
       "status": "text_mismatch_same_number",
       "arabicSameNumber": false,
-      "persianSameNumber": false,
+      "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -2081,9 +2083,9 @@
     },
     {
       "number": 86,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
-      "persianSameNumber": false,
+      "status": "exact_match_same_number",
+      "arabicSameNumber": true,
+      "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -2107,7 +2109,7 @@
       "number": 87,
       "status": "text_mismatch_same_number",
       "arabicSameNumber": false,
-      "persianSameNumber": false,
+      "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -2129,9 +2131,9 @@
     },
     {
       "number": 88,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
-      "persianSameNumber": false,
+      "status": "exact_match_same_number",
+      "arabicSameNumber": true,
+      "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -2153,9 +2155,9 @@
     },
     {
       "number": 89,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
-      "persianSameNumber": false,
+      "status": "exact_match_same_number",
+      "arabicSameNumber": true,
+      "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -2177,9 +2179,9 @@
     },
     {
       "number": 90,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
-      "persianSameNumber": false,
+      "status": "exact_match_same_number",
+      "arabicSameNumber": true,
+      "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -2201,9 +2203,9 @@
     },
     {
       "number": 91,
-      "status": "candidate_text_found_at_other_number",
-      "arabicSameNumber": false,
-      "persianSameNumber": false,
+      "status": "exact_match_same_number",
+      "arabicSameNumber": true,
+      "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [
         196
@@ -2227,9 +2229,9 @@
     },
     {
       "number": 92,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
-      "persianSameNumber": false,
+      "status": "exact_match_same_number",
+      "arabicSameNumber": true,
+      "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -2275,9 +2277,9 @@
     },
     {
       "number": 94,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
-      "persianSameNumber": false,
+      "status": "exact_match_same_number",
+      "arabicSameNumber": true,
+      "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -2301,7 +2303,7 @@
       "number": 95,
       "status": "text_mismatch_same_number",
       "arabicSameNumber": false,
-      "persianSameNumber": false,
+      "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -2323,9 +2325,9 @@
     },
     {
       "number": 96,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
-      "persianSameNumber": false,
+      "status": "exact_match_same_number",
+      "arabicSameNumber": true,
+      "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -2371,9 +2373,9 @@
     },
     {
       "number": 98,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
-      "persianSameNumber": false,
+      "status": "exact_match_same_number",
+      "arabicSameNumber": true,
+      "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -2395,9 +2397,9 @@
     },
     {
       "number": 99,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
-      "persianSameNumber": false,
+      "status": "exact_match_same_number",
+      "arabicSameNumber": true,
+      "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -2419,9 +2421,9 @@
     },
     {
       "number": 100,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
-      "persianSameNumber": false,
+      "status": "exact_match_same_number",
+      "arabicSameNumber": true,
+      "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -2443,9 +2445,9 @@
     },
     {
       "number": 101,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
-      "persianSameNumber": false,
+      "status": "exact_match_same_number",
+      "arabicSameNumber": true,
+      "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -2467,9 +2469,9 @@
     },
     {
       "number": 102,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
-      "persianSameNumber": false,
+      "status": "exact_match_same_number",
+      "arabicSameNumber": true,
+      "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -2493,7 +2495,7 @@
       "number": 103,
       "status": "text_mismatch_same_number",
       "arabicSameNumber": false,
-      "persianSameNumber": false,
+      "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -3501,9 +3503,9 @@
     },
     {
       "number": 143,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
-      "persianSameNumber": false,
+      "status": "exact_match_same_number",
+      "arabicSameNumber": true,
+      "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -3525,9 +3527,9 @@
     },
     {
       "number": 144,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
-      "persianSameNumber": false,
+      "status": "exact_match_same_number",
+      "arabicSameNumber": true,
+      "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -3549,9 +3551,9 @@
     },
     {
       "number": 145,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
-      "persianSameNumber": false,
+      "status": "exact_match_same_number",
+      "arabicSameNumber": true,
+      "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -3573,9 +3575,9 @@
     },
     {
       "number": 146,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
-      "persianSameNumber": false,
+      "status": "exact_match_same_number",
+      "arabicSameNumber": true,
+      "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -3695,7 +3697,7 @@
       "number": 151,
       "status": "text_mismatch_same_number",
       "arabicSameNumber": false,
-      "persianSameNumber": false,
+      "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -3719,7 +3721,7 @@
       "number": 152,
       "status": "text_mismatch_same_number",
       "arabicSameNumber": false,
-      "persianSameNumber": false,
+      "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -3741,9 +3743,9 @@
     },
     {
       "number": 153,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
-      "persianSameNumber": false,
+      "status": "exact_match_same_number",
+      "arabicSameNumber": true,
+      "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -3791,7 +3793,7 @@
       "number": 155,
       "status": "text_mismatch_same_number",
       "arabicSameNumber": false,
-      "persianSameNumber": false,
+      "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -3813,9 +3815,9 @@
     },
     {
       "number": 156,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
-      "persianSameNumber": false,
+      "status": "exact_match_same_number",
+      "arabicSameNumber": true,
+      "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -3839,7 +3841,7 @@
       "number": 157,
       "status": "text_mismatch_same_number",
       "arabicSameNumber": false,
-      "persianSameNumber": false,
+      "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -3863,7 +3865,7 @@
       "number": 158,
       "status": "text_mismatch_same_number",
       "arabicSameNumber": false,
-      "persianSameNumber": false,
+      "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -3909,9 +3911,9 @@
     },
     {
       "number": 160,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
-      "persianSameNumber": false,
+      "status": "exact_match_same_number",
+      "arabicSameNumber": true,
+      "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -3983,7 +3985,7 @@
       "number": 163,
       "status": "text_mismatch_same_number",
       "arabicSameNumber": false,
-      "persianSameNumber": false,
+      "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -4031,7 +4033,7 @@
       "number": 165,
       "status": "text_mismatch_same_number",
       "arabicSameNumber": false,
-      "persianSameNumber": false,
+      "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -4199,7 +4201,7 @@
       "number": 172,
       "status": "text_mismatch_same_number",
       "arabicSameNumber": false,
-      "persianSameNumber": false,
+      "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -4223,7 +4225,7 @@
       "number": 173,
       "status": "text_mismatch_same_number",
       "arabicSameNumber": false,
-      "persianSameNumber": false,
+      "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -4245,9 +4247,9 @@
     },
     {
       "number": 174,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
-      "persianSameNumber": false,
+      "status": "exact_match_same_number",
+      "arabicSameNumber": true,
+      "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -4391,7 +4393,7 @@
       "number": 180,
       "status": "text_mismatch_same_number",
       "arabicSameNumber": false,
-      "persianSameNumber": false,
+      "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -4413,9 +4415,9 @@
     },
     {
       "number": 181,
-      "status": "candidate_text_found_at_other_number",
-      "arabicSameNumber": false,
-      "persianSameNumber": false,
+      "status": "exact_match_same_number",
+      "arabicSameNumber": true,
+      "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [
         471
@@ -4441,7 +4443,7 @@
       "number": 182,
       "status": "text_mismatch_same_number",
       "arabicSameNumber": false,
-      "persianSameNumber": false,
+      "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -4489,7 +4491,7 @@
       "number": 184,
       "status": "text_mismatch_same_number",
       "arabicSameNumber": false,
-      "persianSameNumber": false,
+      "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -4513,7 +4515,7 @@
       "number": 185,
       "status": "text_mismatch_same_number",
       "arabicSameNumber": false,
-      "persianSameNumber": false,
+      "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -4607,9 +4609,9 @@
     },
     {
       "number": 189,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
-      "persianSameNumber": false,
+      "status": "exact_match_same_number",
+      "arabicSameNumber": true,
+      "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -4631,9 +4633,9 @@
     },
     {
       "number": 190,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
-      "persianSameNumber": false,
+      "status": "exact_match_same_number",
+      "arabicSameNumber": true,
+      "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -4657,7 +4659,7 @@
       "number": 191,
       "status": "text_mismatch_same_number",
       "arabicSameNumber": false,
-      "persianSameNumber": false,
+      "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -4679,9 +4681,9 @@
     },
     {
       "number": 192,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
-      "persianSameNumber": false,
+      "status": "exact_match_same_number",
+      "arabicSameNumber": true,
+      "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -4703,9 +4705,9 @@
     },
     {
       "number": 193,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
-      "persianSameNumber": false,
+      "status": "exact_match_same_number",
+      "arabicSameNumber": true,
+      "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -4727,9 +4729,9 @@
     },
     {
       "number": 194,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
-      "persianSameNumber": false,
+      "status": "exact_match_same_number",
+      "arabicSameNumber": true,
+      "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -4775,8 +4777,8 @@
     },
     {
       "number": 196,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
+      "status": "arabic_match_same_number_translation_or_note_difference",
+      "arabicSameNumber": true,
       "persianSameNumber": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
@@ -4823,9 +4825,9 @@
     },
     {
       "number": 198,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
-      "persianSameNumber": false,
+      "status": "exact_match_same_number",
+      "arabicSameNumber": true,
+      "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -4849,7 +4851,7 @@
       "number": 199,
       "status": "text_mismatch_same_number",
       "arabicSameNumber": false,
-      "persianSameNumber": false,
+      "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -4871,9 +4873,9 @@
     },
     {
       "number": 200,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
-      "persianSameNumber": false,
+      "status": "exact_match_same_number",
+      "arabicSameNumber": true,
+      "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -4895,9 +4897,9 @@
     },
     {
       "number": 201,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
-      "persianSameNumber": false,
+      "status": "exact_match_same_number",
+      "arabicSameNumber": true,
+      "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -4919,9 +4921,9 @@
     },
     {
       "number": 202,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
-      "persianSameNumber": false,
+      "status": "exact_match_same_number",
+      "arabicSameNumber": true,
+      "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -4943,9 +4945,9 @@
     },
     {
       "number": 203,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
-      "persianSameNumber": false,
+      "status": "exact_match_same_number",
+      "arabicSameNumber": true,
+      "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -4967,9 +4969,9 @@
     },
     {
       "number": 204,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
-      "persianSameNumber": false,
+      "status": "exact_match_same_number",
+      "arabicSameNumber": true,
+      "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -4993,7 +4995,7 @@
       "number": 205,
       "status": "text_mismatch_same_number",
       "arabicSameNumber": false,
-      "persianSameNumber": false,
+      "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -5015,9 +5017,9 @@
     },
     {
       "number": 206,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
-      "persianSameNumber": false,
+      "status": "exact_match_same_number",
+      "arabicSameNumber": true,
+      "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -5039,9 +5041,9 @@
     },
     {
       "number": 207,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
-      "persianSameNumber": false,
+      "status": "exact_match_same_number",
+      "arabicSameNumber": true,
+      "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -5063,9 +5065,9 @@
     },
     {
       "number": 208,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
-      "persianSameNumber": false,
+      "status": "exact_match_same_number",
+      "arabicSameNumber": true,
+      "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -5087,9 +5089,9 @@
     },
     {
       "number": 209,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
-      "persianSameNumber": false,
+      "status": "exact_match_same_number",
+      "arabicSameNumber": true,
+      "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -5111,9 +5113,9 @@
     },
     {
       "number": 210,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
-      "persianSameNumber": false,
+      "status": "exact_match_same_number",
+      "arabicSameNumber": true,
+      "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -5161,7 +5163,7 @@
       "number": 212,
       "status": "text_mismatch_same_number",
       "arabicSameNumber": false,
-      "persianSameNumber": false,
+      "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -5329,7 +5331,7 @@
       "number": 219,
       "status": "text_mismatch_same_number",
       "arabicSameNumber": false,
-      "persianSameNumber": false,
+      "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -5377,7 +5379,7 @@
       "number": 221,
       "status": "text_mismatch_same_number",
       "arabicSameNumber": false,
-      "persianSameNumber": false,
+      "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -5423,9 +5425,9 @@
     },
     {
       "number": 223,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
-      "persianSameNumber": false,
+      "status": "exact_match_same_number",
+      "arabicSameNumber": true,
+      "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -5495,8 +5497,8 @@
     },
     {
       "number": 226,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
+      "status": "arabic_match_same_number_translation_or_note_difference",
+      "arabicSameNumber": true,
       "persianSameNumber": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
@@ -5519,9 +5521,9 @@
     },
     {
       "number": 227,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
-      "persianSameNumber": false,
+      "status": "exact_match_same_number",
+      "arabicSameNumber": true,
+      "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -5545,7 +5547,7 @@
       "number": 228,
       "status": "text_mismatch_same_number",
       "arabicSameNumber": false,
-      "persianSameNumber": false,
+      "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -5569,7 +5571,7 @@
       "number": 229,
       "status": "text_mismatch_same_number",
       "arabicSameNumber": false,
-      "persianSameNumber": false,
+      "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -5591,9 +5593,9 @@
     },
     {
       "number": 230,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
-      "persianSameNumber": false,
+      "status": "exact_match_same_number",
+      "arabicSameNumber": true,
+      "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -5615,9 +5617,9 @@
     },
     {
       "number": 231,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
-      "persianSameNumber": false,
+      "status": "exact_match_same_number",
+      "arabicSameNumber": true,
+      "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -5639,9 +5641,9 @@
     },
     {
       "number": 232,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
-      "persianSameNumber": false,
+      "status": "exact_match_same_number",
+      "arabicSameNumber": true,
+      "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -5663,9 +5665,9 @@
     },
     {
       "number": 233,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
-      "persianSameNumber": false,
+      "status": "exact_match_same_number",
+      "arabicSameNumber": true,
+      "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -5687,9 +5689,9 @@
     },
     {
       "number": 234,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
-      "persianSameNumber": false,
+      "status": "exact_match_same_number",
+      "arabicSameNumber": true,
+      "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -5761,9 +5763,9 @@
     },
     {
       "number": 237,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
-      "persianSameNumber": false,
+      "status": "exact_match_same_number",
+      "arabicSameNumber": true,
+      "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -5787,7 +5789,7 @@
       "number": 238,
       "status": "text_mismatch_same_number",
       "arabicSameNumber": false,
-      "persianSameNumber": false,
+      "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -5809,9 +5811,9 @@
     },
     {
       "number": 239,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
-      "persianSameNumber": false,
+      "status": "exact_match_same_number",
+      "arabicSameNumber": true,
+      "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -5833,9 +5835,9 @@
     },
     {
       "number": 240,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
-      "persianSameNumber": false,
+      "status": "exact_match_same_number",
+      "arabicSameNumber": true,
+      "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -5857,8 +5859,8 @@
     },
     {
       "number": 241,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
+      "status": "arabic_match_same_number_translation_or_note_difference",
+      "arabicSameNumber": true,
       "persianSameNumber": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
@@ -5881,9 +5883,9 @@
     },
     {
       "number": 242,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
-      "persianSameNumber": false,
+      "status": "exact_match_same_number",
+      "arabicSameNumber": true,
+      "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -5929,9 +5931,9 @@
     },
     {
       "number": 244,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
-      "persianSameNumber": false,
+      "status": "exact_match_same_number",
+      "arabicSameNumber": true,
+      "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -5979,7 +5981,7 @@
       "number": 246,
       "status": "text_mismatch_same_number",
       "arabicSameNumber": false,
-      "persianSameNumber": false,
+      "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -6073,9 +6075,9 @@
     },
     {
       "number": 250,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
-      "persianSameNumber": false,
+      "status": "exact_match_same_number",
+      "arabicSameNumber": true,
+      "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -6097,8 +6099,8 @@
     },
     {
       "number": 251,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
+      "status": "arabic_match_same_number_translation_or_note_difference",
+      "arabicSameNumber": true,
       "persianSameNumber": false,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
@@ -6121,9 +6123,9 @@
     },
     {
       "number": 252,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
-      "persianSameNumber": false,
+      "status": "exact_match_same_number",
+      "arabicSameNumber": true,
+      "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -6145,9 +6147,9 @@
     },
     {
       "number": 253,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
-      "persianSameNumber": false,
+      "status": "exact_match_same_number",
+      "arabicSameNumber": true,
+      "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -6169,9 +6171,9 @@
     },
     {
       "number": 254,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
-      "persianSameNumber": false,
+      "status": "exact_match_same_number",
+      "arabicSameNumber": true,
+      "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -6193,9 +6195,9 @@
     },
     {
       "number": 255,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
-      "persianSameNumber": false,
+      "status": "exact_match_same_number",
+      "arabicSameNumber": true,
+      "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -6241,8 +6243,8 @@
     },
     {
       "number": 257,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
+      "status": "exact_match_same_number",
+      "arabicSameNumber": true,
       "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
@@ -6267,7 +6269,7 @@
       "number": 258,
       "status": "text_mismatch_same_number",
       "arabicSameNumber": false,
-      "persianSameNumber": false,
+      "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -6289,9 +6291,9 @@
     },
     {
       "number": 259,
-      "status": "text_mismatch_same_number",
-      "arabicSameNumber": false,
-      "persianSameNumber": false,
+      "status": "exact_match_same_number",
+      "arabicSameNumber": true,
+      "persianSameNumber": true,
       "exactArabicElsewhere": [],
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
@@ -7246,15 +7248,15 @@
       ],
       "bestOtherNumberMatches": [
         {
-          "number": 286,
-          "score": 1
-        },
-        {
           "number": 1,
           "score": 0
         },
         {
           "number": 2,
+          "score": 0
+        },
+        {
+          "number": 3,
           "score": 0
         }
       ],
