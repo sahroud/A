@@ -2,7 +2,7 @@ import fs from "node:fs/promises";
 
 const inputFile = process.env.NAHJ_LINKS_INPUT || "tasbih/nahj/audit/hikmah-links-candidates.json";
 const outputFile = process.env.NAHJ_VERIFY_OUTPUT || "tasbih/nahj/audit/hikmah-translator-verification.json";
-const expected = "نهج البلاغه ترجمه استاد شیخ حسین انصاریان";
+// Only an exact heading match can pass the translator gate.\nconst expected = "نهج البلاغه ترجمه استاد شیخ حسین انصاریان";
 const concurrency = Math.max(1, Number(process.env.NAHJ_VERIFY_CONCURRENCY || 8));
 const timeoutMs = Math.max(3000, Number(process.env.NAHJ_VERIFY_TIMEOUT_MS || 12000));
 
