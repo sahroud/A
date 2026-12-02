@@ -65,10 +65,12 @@ function hikmahNumber(title) {
 }
 
 const candidates = new Map();
-const pageReport = [];
-for (let page = 1; page <= pageCount; page++) {
+const pageReport = new Array(pageCount);
+let nextPage = 1;
+const concurrency = Math.max(1, Number(process.env.NAHJ_ARCHIVE_CONCURRENCY || 5));
+async function scanPage(page) {
   const url = new URL(base);
-  if (page > 1) url.pathname = new URL(base).pathname.replace(/\/$/, "") + `/page/${page}/`;
+  if (page > 1) url.pathname = new URL(base).pathname.replace(/\\/$/, "") + `/page/${page}/`;
   url.search = filter;
   let html;
   let httpStatus;
@@ -81,17 +83,17 @@ for (let page = 1; page <= pageCount; page++) {
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
     html = await response.text();
   } catch (error) {
-    pageReport.push({ page, matchingLinks: 0, uniqueTotal: candidates.size, error: String(error.message || error) });
-    continue;
+    pageReport[page - 1] = { page, matchingLinks: 0, uniqueTotal: candidates.size, error: String(error.message || error) };
+    return;
   }
   const found = [];
-  for (const match of html.matchAll(/<a\b[^>]*href\s*=\s*(["'])(.*?)\1[^>]*>([\s\S]*?)<\/a>/gi)) {
+  for (const match of html.matchAll(/<a\\b[^>]*href\\s*=\\s*(["'])(.*?)\\1[^>]*>([\\s\\S]*?)<\\/a>/gi)) {
     const href = toAbsolute(match[2]);
     if (!href) continue;
     const title = cleanText(match[3]);
     if (!title || !/حکمت|حکمة|حكمت/i.test(title)) continue;
     const titleNumber = hikmahNumber(title);
-    const urlNumber = Number(new URL(href).pathname.match(/^\/balagha\/(\d+)/)?.[1] || 0) || null;
+    const urlNumber = Number(new URL(href).pathname.match(/^\\/balagha\\/(\\d+)/)?.[1] || 0) || null;
     const item = {
       title, url: href, titleNumber, urlNumber,
       numberMismatch: titleNumber !== null && urlNumber !== null && titleNumber !== urlNumber,
@@ -104,9 +106,18 @@ for (let page = 1; page <= pageCount; page++) {
     candidates.set(href, item);
     found.push(href);
   }
-  pageReport.push({ page, httpStatus, matchingLinks: found.length, uniqueTotal: candidates.size });
-  await new Promise(resolve => setTimeout(resolve, 150));
+  pageReport[page - 1] = { page, httpStatus, matchingLinks: found.length };
 }
+async function worker() {
+  while (true) {
+    const page = nextPage++;
+    if (page > pageCount) return;
+    await scanPage(page);
+    console.log(`Scanned archive page ${page}/${pageCount}`);
+  }
+}
+await Promise.all(Array.from({ length: Math.min(concurrency, pageCount) }, worker));
+for (const row of pageReport) row.uniqueTotal = candidates.size;
 const result = {
   generatedAt: new Date().toISOString(),
   archive: base + "?" + filter,
