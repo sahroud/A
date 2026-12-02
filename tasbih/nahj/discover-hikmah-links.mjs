@@ -70,7 +70,7 @@ let nextPage = 1;
 const concurrency = Math.max(1, Number(process.env.NAHJ_ARCHIVE_CONCURRENCY || 5));
 async function scanPage(page) {
   const url = new URL(base);
-  if (page > 1) url.pathname = new URL(base).pathname.replace(/\\/$/, "") + `/page/${page}/`;
+  if (page > 1) { const basePath = new URL(base).pathname; url.pathname = (basePath.endsWith("/") ? basePath.slice(0, -1) : basePath) + `/page/${page}/`; }
   url.search = filter;
   let html;
   let httpStatus;
@@ -87,13 +87,13 @@ async function scanPage(page) {
     return;
   }
   const found = [];
-  for (const match of html.matchAll(/<a\\b[^>]*href\\s*=\\s*(["'])(.*?)\\1[^>]*>([\\s\\S]*?)<\\/a>/gi)) {
+  for (const match of html.matchAll(/<a\b[^>]*href\s*=\s*(["'])(.*?)\1[^>]*>([\s\S]*?)<\/a>/gi)) {
     const href = toAbsolute(match[2]);
     if (!href) continue;
     const title = cleanText(match[3]);
     if (!title || !/حکمت|حکمة|حكمت/i.test(title)) continue;
     const titleNumber = hikmahNumber(title);
-    const urlNumber = Number(new URL(href).pathname.match(/^\\/balagha\\/(\\d+)/)?.[1] || 0) || null;
+    const urlNumber = Number(new URL(href).pathname.match(/^\/balagha\/(\d+)/)?.[1] || 0) || null;
     const item = {
       title, url: href, titleNumber, urlNumber,
       numberMismatch: titleNumber !== null && urlNumber !== null && titleNumber !== urlNumber,
