@@ -29,24 +29,3 @@ jobs:
           node-version: 20
       - name: Validate Nahj corpus
         run: node tasbih/nahj/validate-corpus.mjs
-
-  discover:
-    runs-on: ubuntu-latest
-    continue-on-error: true
-    steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
-      - name: Set up Node.js
-        uses: actions/setup-node@v4
-        with:
-          node-version: 20
-      - name: Discover candidate links from translator archive
-        run: node tasbih/nahj/discover-hikmah-links.mjs
-      - name: Upload discovery report
-        if: always()
-        uses: actions/upload-artifact@v4
-        with:
-          name: nahj-hikmah-link-candidates
-          path: tasbih/nahj/audit/hikmah-links-candidates.json
-          if-no-files-found: warn
-          retention-days: 30
