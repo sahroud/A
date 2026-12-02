@@ -186,6 +186,12 @@ for (const record of records) {
     record.extraction.repeatedTranslationUnresolved = true;
     continue;
   }
+  if (record.repeatNote) {
+    const digits = record.repeatNote.replace(/[۰-۹]/g, d => String("۰۱۲۳۴۵۶۷۸۹".indexOf(d))).replace(/[٠-٩]/g, d => String("٠١٢٣٤٥٦٧٨٩".indexOf(d))).match(/\d+/);
+    const notedNumber = digits ? Number(digits[0]) : null;
+    record.extraction.repeatNoteTargetNumber = notedNumber;
+    record.extraction.repeatNoteTargetMismatch = notedNumber !== null && notedNumber !== match.number;
+  }
   record.segments[0].persian = match.segments[0].persian;
   record.repeatOf = match.number;
   record.extraction.needsRepeatedTranslation = false;
