@@ -1,0 +1,31 @@
+name: Inspect Nahj source page structure
+
+on:
+  push:
+    branches:
+      - feat/nahj-internal-reader
+    paths:
+      - "tasbih/nahj/inspect-source-structure.mjs"
+      - ".github/workflows/nahj-source-inspection.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Inspect three representative source pages
+        run: node tasbih/nahj/inspect-source-structure.mjs
+      - name: Upload source structure samples
+        uses: actions/upload-artifact@v4
+        with:
+          name: nahj-source-structure-samples
+          path: tasbih/nahj/audit/source-structure-samples.json
+          if-no-files-found: error
+          retention-days: 30
