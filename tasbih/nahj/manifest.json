@@ -5,7 +5,12 @@
     "name": "پایگاه تخصصی نهج‌البلاغه",
     "url": "https://fa.balaghah.net/",
     "translation": "استاد شیخ حسین انصاریان",
-    "attribution": "استفاده از محتوا با ذکر منبع بلامانع است"
+    "attribution": "استفاده از محتوا با ذکر منبع بلامانع است",
+    "translationPolicy": "Include a record only when the same source record/page explicitly verifies translator as استاد شیخ حسین انصاریان. Exclude all other, ambiguous, or unverified translations; never substitute another translator.",
+    "excludedStatuses": [
+      "translator_unverified",
+      "translator_mismatch"
+    ]
   },
   "status": "corpus_pending",
   "sections": {
@@ -26,7 +31,7 @@
     }
   },
   "records": 0,
-  "note": "نسخه اول شامل تمام 480 حکمت، خطبه اول و نامه اول است. سایر خطبه‌ها و نامه‌ها برای نسخه بعد نگه داشته می‌شوند. تا زمان تکمیل داده‌های محلی، نمایش متن از صفحات منبع انجام می‌شود و این نسخه هنوز کاملاً آفلاین نیست.",
+  "note": "نسخه اول شامل تمام 480 حکمت، خطبه اول و نامه اول است. سایر خطبه‌ها و نامه‌ها برای نسخه بعد نگه داشته می‌شوند. تا زمان تکمیل داده‌های محلی، نمایش متن از صفحات منبع انجام می‌شود و این نسخه هنوز کاملاً آفلاین نیست. فقط رکوردهایی پذیرفته می‌شوند که مترجم انصاریان در همان صفحه صریحاً تأیید شده باشد؛ موارد مبهم یا متعلق به مترجم دیگر حذف می‌شوند و با ترجمه دیگر جایگزین نخواهند شد.",
   "releaseScope": {
     "included": {
       "khutba": [
