@@ -38,6 +38,11 @@ try {
   await page.waitForFunction(() => !document.querySelector('#nahjStatus')?.textContent.includes('در حال جست‌وجو'));
   assert.doesNotMatch(await page.locator('#nahjContent').innerText(), /حکمت (?:یکصد و هفتاد|دویست|سیصد|چهارصد)/, 'Search results must stay within the first 169 wisdom entries');
   assert.doesNotMatch(await page.locator('#nahjStatus').innerText(), /ناموفق|بارگذاری متن داخلی ناموفق/);
+  const searchOpenButtons = page.locator('#nahjContent article.verse button');
+  assert.ok(await searchOpenButtons.count() > 0, 'Search results must provide an action to open the full record');
+  await searchOpenButtons.first().click();
+  await page.waitForFunction(() => document.querySelector('#nahjContent .readerTop b')?.textContent.includes('حکمت'));
+  assert.match(await page.locator('#nahjContent .readerTop').innerText(), /فراز/);
 
   await page.waitForFunction(async () => {
     if (!navigator.serviceWorker.controller) return false;
