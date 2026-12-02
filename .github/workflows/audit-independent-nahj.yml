@@ -1,0 +1,54 @@
+name: Audit independent Ansiarian Nahj corpus
+
+on:
+  push:
+    branches:
+      - feat/nahj-internal-reader
+    paths:
+      - "tasbih/nahj/extract-persianquran-corpus.mjs"
+      - "tasbih/nahj/compare-independent-corpus.mjs"
+      - "tasbih/nahj/numbering.mjs"
+      - ".github/workflows/audit-independent-nahj.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: nahj-independent-audit-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: feat/nahj-internal-reader
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Check extraction and comparison scripts
+        run: |
+          node --check tasbih/nahj/numbering.mjs
+          node --check tasbih/nahj/extract-persianquran-corpus.mjs
+          node --check tasbih/nahj/compare-independent-corpus.mjs
+      - name: Extract independent 480-wisdom Ansiarian corpus
+        env:
+          NAHJ_PQ_CONCURRENCY: "4"
+          NAHJ_PQ_TIMEOUT_MS: "20000"
+        run: node tasbih/nahj/extract-persianquran-corpus.mjs
+      - name: Compare independent corpus with current candidate
+        run: node tasbih/nahj/compare-independent-corpus.mjs
+      - name: Commit isolated comparison artifacts
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add tasbih/nahj/independent-candidate tasbih/nahj/audit/independent-corpus-diff.json tasbih/nahj/audit/independent-corpus-diff.md
+          if ! git diff --cached --quiet; then
+            git commit -m "data(nahj): add independent Ansiarian corpus comparison"
+            git push origin feat/nahj-internal-reader
+          else
+            echo "Independent corpus and comparison are unchanged."
+          fi
