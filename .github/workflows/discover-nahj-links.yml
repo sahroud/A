@@ -1,6 +1,12 @@
 name: Discover Nahj Hikmah archive links
 
 on:
+  push:
+    branches:
+      - feat/nahj-internal-reader
+    paths:
+      - "tasbih/nahj/discover-hikmah-links.mjs"
+      - ".github/workflows/discover-nahj-links.yml"
   workflow_dispatch:
     inputs:
       pages:
