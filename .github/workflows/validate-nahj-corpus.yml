@@ -1,0 +1,31 @@
+name: Validate Nahj corpus
+
+on:
+  push:
+    branches:
+      - main
+      - feat/nahj-internal-reader
+    paths:
+      - "tasbih/nahj/**"
+      - ".github/workflows/validate-nahj-corpus.yml"
+  pull_request:
+    paths:
+      - "tasbih/nahj/**"
+      - ".github/workflows/validate-nahj-corpus.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Validate Nahj corpus
+        run: node tasbih/nahj/validate-corpus.mjs
