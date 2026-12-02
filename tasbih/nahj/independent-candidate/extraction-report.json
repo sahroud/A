@@ -1,0 +1,212 @@
+{
+  "generatedAt": "2026-12-02T09:12:28.621Z",
+  "status": "extracted_pending_human_review",
+  "source": "https://persianquran.com/hadis/nahj/hikmat/",
+  "translator": "استاد شیخ حسین انصاریان",
+  "sourcePolicy": "Every one of 24 source pages must explicitly identify the Anṣāriyān translation; each page must contain exactly its expected 20 numbered hikmahs.",
+  "pagesChecked": 24,
+  "records": 480,
+  "segments": 480,
+  "unresolvedTranslations": [
+    {
+      "number": 260,
+      "repeatNote": null,
+      "sourceNote": "- وَ قَدْ مَضى هذَا الْكَلامُ فيما تَقَدَّمَ، اِلاّ اَنَّ فيهِ ههُنا زِيادَةً"
+    }
+  ],
+  "pageReports": [
+    {
+      "page": 1,
+      "url": "https://persianquran.com/hadis/nahj/hikmat/1/",
+      "httpStatus": 200,
+      "translatorHeaderVerified": true,
+      "records": 20,
+      "rows": 45
+    },
+    {
+      "page": 2,
+      "url": "https://persianquran.com/hadis/nahj/hikmat/2/",
+      "httpStatus": 200,
+      "translatorHeaderVerified": true,
+      "records": 20,
+      "rows": 84
+    },
+    {
+      "page": 3,
+      "url": "https://persianquran.com/hadis/nahj/hikmat/3/",
+      "httpStatus": 200,
+      "translatorHeaderVerified": true,
+      "records": 20,
+      "rows": 49
+    },
+    {
+      "page": 4,
+      "url": "https://persianquran.com/hadis/nahj/hikmat/4/",
+      "httpStatus": 200,
+      "translatorHeaderVerified": true,
+      "records": 20,
+      "rows": 51
+    },
+    {
+      "page": 5,
+      "url": "https://persianquran.com/hadis/nahj/hikmat/5/",
+      "httpStatus": 200,
+      "translatorHeaderVerified": true,
+      "records": 20,
+      "rows": 71
+    },
+    {
+      "page": 6,
+      "url": "https://persianquran.com/hadis/nahj/hikmat/6/",
+      "httpStatus": 200,
+      "translatorHeaderVerified": true,
+      "records": 20,
+      "rows": 91
+    },
+    {
+      "page": 7,
+      "url": "https://persianquran.com/hadis/nahj/hikmat/7/",
+      "httpStatus": 200,
+      "translatorHeaderVerified": true,
+      "records": 20,
+      "rows": 89
+    },
+    {
+      "page": 8,
+      "url": "https://persianquran.com/hadis/nahj/hikmat/8/",
+      "httpStatus": 200,
+      "translatorHeaderVerified": true,
+      "records": 20,
+      "rows": 98
+    },
+    {
+      "page": 9,
+      "url": "https://persianquran.com/hadis/nahj/hikmat/9/",
+      "httpStatus": 200,
+      "translatorHeaderVerified": true,
+      "records": 20,
+      "rows": 27
+    },
+    {
+      "page": 10,
+      "url": "https://persianquran.com/hadis/nahj/hikmat/10/",
+      "httpStatus": 200,
+      "translatorHeaderVerified": true,
+      "records": 20,
+      "rows": 53
+    },
+    {
+      "page": 11,
+      "url": "https://persianquran.com/hadis/nahj/hikmat/11/",
+      "httpStatus": 200,
+      "translatorHeaderVerified": true,
+      "records": 20,
+      "rows": 44
+    },
+    {
+      "page": 12,
+      "url": "https://persianquran.com/hadis/nahj/hikmat/12/",
+      "httpStatus": 200,
+      "translatorHeaderVerified": true,
+      "records": 20,
+      "rows": 57
+    },
+    {
+      "page": 13,
+      "url": "https://persianquran.com/hadis/nahj/hikmat/13/",
+      "httpStatus": 200,
+      "translatorHeaderVerified": true,
+      "records": 20,
+      "rows": 50
+    },
+    {
+      "page": 14,
+      "url": "https://persianquran.com/hadis/nahj/hikmat/14/",
+      "httpStatus": 200,
+      "translatorHeaderVerified": true,
+      "records": 20,
+      "rows": 95
+    },
+    {
+      "page": 15,
+      "url": "https://persianquran.com/hadis/nahj/hikmat/15/",
+      "httpStatus": 200,
+      "translatorHeaderVerified": true,
+      "records": 20,
+      "rows": 56
+    },
+    {
+      "page": 16,
+      "url": "https://persianquran.com/hadis/nahj/hikmat/16/",
+      "httpStatus": 200,
+      "translatorHeaderVerified": true,
+      "records": 20,
+      "rows": 54
+    },
+    {
+      "page": 17,
+      "url": "https://persianquran.com/hadis/nahj/hikmat/17/",
+      "httpStatus": 200,
+      "translatorHeaderVerified": true,
+      "records": 20,
+      "rows": 46
+    },
+    {
+      "page": 18,
+      "url": "https://persianquran.com/hadis/nahj/hikmat/18/",
+      "httpStatus": 200,
+      "translatorHeaderVerified": true,
+      "records": 20,
+      "rows": 64
+    },
+    {
+      "page": 19,
+      "url": "https://persianquran.com/hadis/nahj/hikmat/19/",
+      "httpStatus": 200,
+      "translatorHeaderVerified": true,
+      "records": 20,
+      "rows": 105
+    },
+    {
+      "page": 20,
+      "url": "https://persianquran.com/hadis/nahj/hikmat/20/",
+      "httpStatus": 200,
+      "translatorHeaderVerified": true,
+      "records": 20,
+      "rows": 55
+    },
+    {
+      "page": 21,
+      "url": "https://persianquran.com/hadis/nahj/hikmat/21/",
+      "httpStatus": 200,
+      "translatorHeaderVerified": true,
+      "records": 20,
+      "rows": 71
+    },
+    {
+      "page": 22,
+      "url": "https://persianquran.com/hadis/nahj/hikmat/22/",
+      "httpStatus": 200,
+      "translatorHeaderVerified": true,
+      "records": 20,
+      "rows": 63
+    },
+    {
+      "page": 23,
+      "url": "https://persianquran.com/hadis/nahj/hikmat/23/",
+      "httpStatus": 200,
+      "translatorHeaderVerified": true,
+      "records": 20,
+      "rows": 39
+    },
+    {
+      "page": 24,
+      "url": "https://persianquran.com/hadis/nahj/hikmat/24/",
+      "httpStatus": 200,
+      "translatorHeaderVerified": true,
+      "records": 20,
+      "rows": 72
+    }
+  ],
+  "note": "Independent extraction for comparison only. Not connected to the app and not approved for release until source-by-source and human review is complete."
+}
