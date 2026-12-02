@@ -23,6 +23,8 @@ let total = 0;
 if (manifest.schemaVersion !== 1) errors.push('Unsupported schemaVersion.');
 if (!manifest.source?.url || !manifest.source?.name) errors.push('Source attribution is incomplete.');
 if (!manifest.source?.translation) errors.push('Translator attribution is missing.');
+if (!manifest.source?.translationPolicy) errors.push('Explicit translator verification policy is missing.');
+if (!Array.isArray(manifest.source?.excludedStatuses)) errors.push('Excluded translator statuses are not configured.');
 
 for (const [type, section] of Object.entries(manifest.sections ?? {})) {
   const file = path.join(root, section.recordsFile ?? '');
@@ -62,8 +64,15 @@ for (const [type, section] of Object.entries(manifest.sections ?? {})) {
     if (record.translator !== manifest.source.translation) {
       errors.push(`${label}: translator does not match manifest attribution.`);
     }
-    if (record.status && record.status !== 'complete') {
-      errors.push(`${label}: record status is not complete.`);
+    if (record.translatorVerified !== true) {
+      errors.push(`${label}: translatorVerified must be true based on the same source page.`);
+    }
+    if (record.status !== 'complete') {
+      const status = record.status ?? 'missing';
+      errors.push(`${label}: record status must be complete (found ${status}).`);
+    }
+    if (manifest.source?.excludedStatuses?.includes(record.status)) {
+      errors.push(`${label}: excluded translator status ${record.status} cannot enter the corpus.`);
     }
 
     const passages = Array.isArray(record.segments)
@@ -103,6 +112,15 @@ for (const [type, section] of Object.entries(manifest.sections ?? {})) {
 }
 
 console.log(`Validated records: ${total}`);
+if (Number.isInteger(manifest.records) && manifest.records !== total) {
+  warnings.push(`manifest.records says ${manifest.records}, but data files contain ${total}.`);
+}
+const expectedTotal = Object.values(manifest.sections ?? {}).reduce(
+  (sum, section) => sum + (Number.isInteger(section.expectedCount) ? section.expectedCount : 0), 0
+);
+if (manifest.status === 'complete' && total !== expectedTotal) {
+  errors.push(`Manifest cannot be complete: expected ${expectedTotal} records, found ${total}.`);
+}
 for (const warning of warnings) console.warn(`WARNING: ${warning}`);
 if (errors.length) {
   for (const error of errors) console.error(`ERROR: ${error}`);
