@@ -65,7 +65,8 @@ function parsePage(job, html, url, httpStatus) {
       }
       const cells = [...rowHtml.matchAll(/<t[dh]\b[^>]*>([\s\S]*?)<\/t[dh]>/gi)].map(m => clean(m[1]));
       const rowText = clean(rowHtml);
-      const noteMatch = rowText.match(/\(تکرار شماره[^)]*\)?/);
+      const repeatIndex = rowText.indexOf("تکرار");
+      const noteMatch = repeatIndex >= 0 && rowText.slice(repeatIndex).includes("شماره") ? rowText.slice(repeatIndex) : null;
       if (noteMatch) {
         if (cells.length >= 2 && cells[0] && cells[1]) {
           const arabic = cells[0].replace(/\(تکرار شماره[^)]*\)?/g, "").trim();
@@ -79,7 +80,7 @@ function parsePage(job, html, url, httpStatus) {
             events.push({ type: "passage", arabic, persian });
           }
         }
-        events.push({ type: "repeat_note", text: noteMatch[0] });
+        events.push({ type: "repeat_note", text: noteMatch });
         continue;
       }
       if (cells.length === 1) {
