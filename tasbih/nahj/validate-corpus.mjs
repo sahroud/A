@@ -25,6 +25,7 @@ if (!manifest.source?.url || !manifest.source?.name) errors.push('Source attribu
 if (!manifest.source?.translation) errors.push('Translator attribution is missing.');
 if (!manifest.source?.translationPolicy) errors.push('Explicit translator verification policy is missing.');
 if (!Array.isArray(manifest.source?.excludedStatuses)) errors.push('Excluded translator statuses are not configured.');
+if (Array.isArray(manifest.source?.excludedStatuses) && !manifest.source.excludedStatuses.includes('number_mismatch')) errors.push('Manifest must explicitly exclude number_mismatch records.');
 
 for (const [type, section] of Object.entries(manifest.sections ?? {})) {
   const file = path.join(root, section.recordsFile ?? '');
