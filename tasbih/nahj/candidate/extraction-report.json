@@ -1,0 +1,27 @@
+{
+  "generatedAt": "2026-12-02T07:18:49.360Z",
+  "status": "extracted_pending_human_review",
+  "translator": "استاد شیخ حسین انصاریان",
+  "translatorAudit": {
+    "pagesChecked": 481,
+    "inScopeRecords": 480,
+    "statusCounts": {
+      "translator_verified": 480,
+      "translator_mismatch": 0,
+      "translator_unverified": 0
+    }
+  },
+  "extractedRecords": {
+    "hekmat": 480,
+    "khutba": 1,
+    "nameh": 1,
+    "total": 482
+  },
+  "extractedSegments": {
+    "hekmat": 680,
+    "khutba": 48,
+    "nameh": 3
+  },
+  "duplicateHtmlWidgetsRemoved": 733,
+  "note": "Extraction only. Do not mark the manifest complete or publish until human review and offline-reader integration pass."
+}
