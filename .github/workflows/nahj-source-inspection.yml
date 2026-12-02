@@ -1,5 +1,6 @@
 name: Inspect Nahj source page structure
 
+# This workflow records ordered widget fields for the local Nahj text extractor.
 on:
   push:
     branches:
