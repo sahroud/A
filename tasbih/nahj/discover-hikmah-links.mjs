@@ -1,6 +1,7 @@
 import fs from "node:fs/promises";
 import path from "node:path";
 
+// Re-run after confirming HTTP status is captured outside the fetch block.
 const base = "https://fa.balaghah.net/motarjem/شیخ-حسین-انصاریان/";
 const filter = "jsf=epro-loop-builder&tax=mozoaa:537";
 const pageCount = Number(process.env.NAHJ_ARCHIVE_PAGES || 41);
