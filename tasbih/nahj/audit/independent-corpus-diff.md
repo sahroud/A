@@ -229,7 +229,7 @@
 - 294: text_mismatch_same_number; Arabic same number=false; Persian same number=false; exact other numbers=[]; contained other numbers=[]; best=[1:0.00, 2:0.00, 3:0.00]
 - 295: text_mismatch_same_number; Arabic same number=false; Persian same number=false; exact other numbers=[]; contained other numbers=[]; best=[1:0.00, 2:0.00, 3:0.00]
 - 296: candidate_text_found_at_other_number; Arabic same number=false; Persian same number=false; exact other numbers=[]; contained other numbers=[285]; best=[1:0.00, 2:0.00, 3:0.00]
-- 297: candidate_text_found_at_other_number; Arabic same number=false; Persian same number=false; exact other numbers=[286]; contained other numbers=[286]; best=[1:0.00, 2:0.00, 3:0.00]
+- 297: candidate_text_found_at_other_number; Arabic same number=false; Persian same number=false; exact other numbers=[286]; contained other numbers=[286]; best=[286:1.00, 1:0.00, 2:0.00]
 - 298: text_mismatch_same_number; Arabic same number=false; Persian same number=false; exact other numbers=[]; contained other numbers=[]; best=[1:0.00, 2:0.00, 3:0.00]
 - 299: candidate_text_found_at_other_number; Arabic same number=false; Persian same number=false; exact other numbers=[]; contained other numbers=[288]; best=[1:0.00, 2:0.00, 3:0.00]
 - 300: candidate_text_found_at_other_number; Arabic same number=false; Persian same number=false; exact other numbers=[]; contained other numbers=[289]; best=[1:0.00, 2:0.00, 3:0.00]
