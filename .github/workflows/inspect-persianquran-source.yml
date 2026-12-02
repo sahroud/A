@@ -23,6 +23,8 @@ jobs:
         with:
           node-version: 20
       - name: Inspect a representative 20-wisdom page
+        env:
+          NAHJ_PQ_URL: "https://persianquran.com/hadis/nahj/hikmat/13/"
         run: node tasbih/nahj/inspect-persianquran-source.mjs
       - name: Upload source structure
         uses: actions/upload-artifact@v4
