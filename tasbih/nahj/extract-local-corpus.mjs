@@ -63,7 +63,7 @@ function readWidgets(html) {
   return widgets;
 }
 
-function parseSegments(widgets) {
+function parseSegments(widgets, allowArabicOnlySupplement = false) {
   const raw = [];
   let current = null;
   const flush = () => {
@@ -97,8 +97,15 @@ function parseSegments(widgets) {
   }
 
   const errors = [];
+  const omittedArabicOnly = [];
+  const included = [];
   const seenNumbers = new Set();
   for (const [index, segment] of unique.entries()) {
+    if (allowArabicOnlySupplement && segment.arabic?.trim() && !segment.persian?.trim() && !segment.titleArabic && !segment.titlePersian) {
+      omittedArabicOnly.push({ number: segment.number, arabic: segment.arabic, reason: "Arabic-only manuscript note; no Persian translation field on source page" });
+      continue;
+    }
+    included.push(segment);
     if (!Number.isInteger(segment.number) || segment.number < 1) {
       errors.push(`segment ${index + 1}: invalid passage number`);
     } else if (seenNumbers.has(segment.number)) {
@@ -117,7 +124,8 @@ function parseSegments(widgets) {
   return {
     rawCount: raw.length,
     duplicateCount: raw.length - unique.length,
-    segments: unique,
+    segments: included,
+    omittedArabicOnly,
     errors
   };
 }
@@ -150,7 +158,7 @@ async function extractRecord(source) {
   }
 
   const widgets = readWidgets(html);
-  const parsed = parseSegments(widgets);
+  const parsed = parseSegments(widgets, source.type === "hekmat" && [464, 476].includes(Number(source.number)));
   if (!parsed.segments.length) throw new Error("No passage segments were extracted");
   if (parsed.errors.length) throw new Error(parsed.errors.join("; "));
 
@@ -167,7 +175,9 @@ async function extractRecord(source) {
       httpStatus: status,
       widgetCount: widgets.length,
       rawSegmentCount: parsed.rawCount,
-      duplicateSegmentsRemoved: parsed.duplicateCount
+      duplicateSegmentsRemoved: parsed.duplicateCount,
+      omittedArabicOnlySupplementCount: parsed.omittedArabicOnly.length,
+      omittedArabicOnlySupplements: parsed.omittedArabicOnly
     }
   };
 }
