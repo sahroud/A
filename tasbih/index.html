@@ -450,7 +450,7 @@ window.addEventListener('load',()=>{
  try{let p=JSON.parse(localStorage.getItem('sahroud_prayer_location')||'null');if(p&&Number.isFinite(p.lat)&&Number.isFinite(p.lon)){if(p.timezone)prayerTimezone=p.timezone;updatePrayerTimes(p.lat,p.lon)}else locateForPrayer()}catch(e){locateForPrayer()}
 });
 
-const nahjCounts={khutba:239,nameh:79,hekmat:480};
+const nahjCounts={khutba:1,nameh:1,hekmat:480};
 const nahjCategoryIds={khutba:422,nameh:536,hekmat:537};
 function nahjCategoryUrl(t){return 'https://fa.balaghah.net/balagha/?jsf=epro-loop-builder&tax=mozoaa%3A'+nahjCategoryIds[t]}
 function nahjTypeLabel(t){return t==='khutba'?'خطبه':t==='nameh'?'نامه':'حکمت'}
@@ -463,13 +463,13 @@ function updateNahjSelection(){
 }
 function updateNahjRange(){
  const t=$('nahjType').value,n=nahjCounts[t];$('nahjNumber').innerHTML='';
- let all=document.createElement('option');all.value='all';all.textContent='همه '+nahjPluralLabel(t);$('nahjNumber').appendChild(all);
+ if(t==='hekmat'){let all=document.createElement('option');all.value='all';all.textContent='همه '+nahjPluralLabel(t);$('nahjNumber').appendChild(all);}
  for(let i=1;i<=n;i++){let o=document.createElement('option');o.value=i;o.textContent=fa(i)+' · '+nahjTypeLabel(t);$('nahjNumber').appendChild(o)}
  $('nahjNumber').value='all';updateNahjSelection();
 }
 function nahjUrl(t,n){
  n=Number(n);
- if(String(n)==='NaN'||String(n)==='all')return nahjCategoryUrl(t);
+ if(String(n)==='NaN'||String(n)==='all')return t==='hekmat'?nahjCategoryUrl(t):('https://fa.balaghah.net/balagha/'+(t==='khutba'?'1-2/':'1/'));
  let slug;
  if(t==='khutba')slug=String(n)+'-2';
  else if(t==='nameh')slug=n===1?'1/':String(n)+'-2';
