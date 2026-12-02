@@ -56,6 +56,10 @@ function parsePage(job, html, url, httpStatus) {
       if (number !== null) events.push({ type: "record", number, title: heading });
     } else {
       const rowHtml = event[2];
+      if (clean(rowHtml).includes("تکرار شماره")) {
+        events.push({ type: "repeat_note", text: clean(rowHtml) });
+        continue;
+      }
       const heading = rowHtml.match(/<h[1-6]\b[^>]*>([\s\S]*?)<\/h[1-6]>/i);
       if (heading) {
         const title = clean(heading[1]);
