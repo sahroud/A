@@ -14,12 +14,12 @@ try {
   await page.waitForFunction(() => document.querySelector('#nahjStatus')?.textContent.includes('متن از فایل‌های داخلی') || document.querySelector('#nahjStatus')?.textContent.includes('فهرست داخلی'));
   assert.match(await page.locator('#nahjContent').innerText(), /خطبه/);
   await page.locator('#nahjType').selectOption('nameh');
-  await page.waitForFunction(() => document.querySelector('#nahjContent')?.innerText().includes('از بنده خدا علی'));
+  await page.waitForFunction(() => document.querySelector('#nahjContent')?.innerText.includes('از بنده خدا علی'));
   assert.equal(await page.locator('#nahjNumber').inputValue(), '1');
   await page.locator('#nahjType').selectOption('hekmat');
-  await page.waitForFunction(() => document.querySelector('#nahjContent')?.innerText().includes('فهرست حکمت‌ها'));
+  await page.waitForFunction(() => document.querySelector('#nahjContent')?.innerText.includes('فهرست حکمت‌ها'));
   await page.locator('#nahjNumber').selectOption('1');
-  await page.waitForFunction(() => document.querySelector('#nahjContent')?.innerText().includes('حکمت'));
+  await page.waitForFunction(() => document.querySelector('#nahjContent')?.innerText.includes('حکمت'));
   await page.locator('#nahjSearch').fill('تقوا');
   await page.locator('button[onclick="searchNahjSource()"]').click();
   await page.waitForFunction(() => !document.querySelector('#nahjStatus')?.textContent.includes('در حال جست‌وجو'));
