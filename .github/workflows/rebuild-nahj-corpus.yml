@@ -69,14 +69,11 @@ jobs:
           fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY,summary);
           fs.appendFileSync(process.env.GITHUB_OUTPUT,`ready=${ready}\n`);
           NODE
-      - name: Extract complete corpus only when all page titles and translators match
+      - name: Extract to an isolated review area only when all page titles and translators match
         if: steps.audit_summary.outputs.ready == 'true'
         run: |
           node tasbih/nahj/extract-local-corpus.mjs
-          cp tasbih/nahj/generated/hekmat.json tasbih/nahj/candidate/hekmat.json
-          cp tasbih/nahj/generated/khutba.json tasbih/nahj/candidate/khutba.json
-          cp tasbih/nahj/generated/nameh.json tasbih/nahj/candidate/nameh.json
-          cp tasbih/nahj/generated/extraction-report.json tasbih/nahj/candidate/extraction-report.json
+          echo "Re-extracted corpus is isolated for comparison; candidate JSON and app data remain unchanged."
       - name: Keep candidate corpus unchanged when any mismatch remains
         if: steps.audit_summary.outputs.ready != 'true'
         run: echo "Source audit found unresolved translator or numbering mismatches. Candidate JSON files and manifest were not changed."
@@ -86,7 +83,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add tasbih/nahj/audit
           if [ "${{ steps.audit_summary.outputs.ready }}" = "true" ]; then
-            git add tasbih/nahj/candidate
+            git add tasbih/nahj/generated
           fi
           if ! git diff --cached --quiet; then
             git commit -m "Update Nahj source numbering audit"
