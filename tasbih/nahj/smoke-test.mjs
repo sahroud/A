@@ -26,6 +26,12 @@ try {
   await page.waitForFunction(() => document.querySelector('#nahjContent')?.innerText.includes('فهرست حکمت‌ها'));
   assert.equal(await page.locator('#nahjNumber option').count(), 170, 'Wisdom selector should contain All + 169 wisdom entries');
   assert.equal(await page.locator('#nahjContent button').count(), 169, 'Expected all 169 wisdom entries');
+  assert.deepEqual(await page.evaluate(() => ({
+    hekmat: window.__nahjCorpus.hekmat.length,
+    khutba: window.__nahjCorpus.khutba.length,
+    nameh: window.__nahjCorpus.nameh.length,
+    maxHekmat: Math.max(...window.__nahjCorpus.hekmat.map(record => Number(record.number)))
+  })), { hekmat: 169, khutba: 1, nameh: 1, maxHekmat: 169 }, 'Loaded corpus must enforce the exact first-release scope');
   assert.match(await page.locator('#nahjStatus').innerText(), /فهرست داخلی آزمایشی آماده/);
   assert.doesNotMatch(await page.locator('#nahjContent').innerText(), /خطبه اول|نامه اول/, 'Wisdom list must not contain sermons or letters');
   assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > window.innerWidth), false, 'Mobile layout should not overflow horizontally');
