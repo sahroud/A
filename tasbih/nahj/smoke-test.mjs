@@ -24,8 +24,20 @@ try {
   await page.locator('button[onclick="searchNahjSource()"]').click();
   await page.waitForFunction(() => !document.querySelector('#nahjStatus')?.textContent.includes('در حال جست‌وجو'));
   assert.doesNotMatch(await page.locator('#nahjStatus').innerText(), /ناموفق|بارگذاری متن داخلی ناموفق/);
+  await page.waitForFunction(async () => {
+    if (!navigator.serviceWorker.controller) return false;
+    const cache = await caches.open('sahroud-tasbih-shell-v61');
+    const keys = await cache.keys();
+    const paths = keys.map(request => new URL(request.url).pathname);
+    return ['hekmat.json', 'khutba.json', 'nameh.json', 'nahj-reader.js'].every(file => paths.some(path => path.endsWith('/' + file)));
+  });
+  await context.setOffline(true);
+  await page.reload({ waitUntil: 'domcontentloaded' });
+  await page.evaluate(() => page('nahj'));
+  await page.waitForFunction(() => document.querySelector('#nahjStatus')?.textContent.includes('متن از فایل‌های داخلی') || document.querySelector('#nahjStatus')?.textContent.includes('فهرست داخلی'));
+  assert.match(await page.locator('#nahjContent').innerText(), /حکمت/);
   assert.deepEqual(pageErrors, [], 'Browser runtime errors detected');
-  console.log('Nahj reader browser smoke test: PASS');
+  console.log('Nahj reader online + offline browser smoke test: PASS');
 } finally {
   await browser.close();
   server.kill();
