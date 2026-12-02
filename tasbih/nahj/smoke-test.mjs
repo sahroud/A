@@ -11,7 +11,7 @@ try {
   page.on('pageerror', error => pageErrors.push(error.message));
   await page.goto('http://127.0.0.1:4173/tasbih/', { waitUntil: 'domcontentloaded' });
   await page.evaluate(() => page('nahj'));
-  await page.waitForFunction(() => document.querySelector('#nahjStatus')?.textContent.includes('متن از فایل‌های داخلی') || document.querySelector('#nahjStatus')?.textContent.includes('فهرست داخلی'));
+  await page.waitForFunction(() => document.querySelector('#nahjStatus')?.textContent.includes('متن داخلی آزمایشی') || document.querySelector('#nahjStatus')?.textContent.includes('فهرست داخلی'));
   assert.match(await page.locator('#nahjContent').innerText(), /خطبه/);
   await page.locator('#nahjType').selectOption('nameh');
   await page.waitForFunction(() => document.querySelector('#nahjContent')?.innerText.includes('از بنده خدا علی'));
