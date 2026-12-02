@@ -46,7 +46,7 @@ try {
   await page.reload({ waitUntil: 'domcontentloaded' });
   await page.evaluate(() => { window.page('nahj'); });
   await page.waitForFunction(() => document.querySelector('#nahjStatus')?.textContent.includes('متن داخلی آزمایشی') || document.querySelector('#nahjStatus')?.textContent.includes('فهرست داخلی'));
-  assert.match(await page.locator('#nahjContent').innerText(), /خطبه/);
+  assert.match(await page.locator('#nahjContent').innerText(), /حکمت یکم|خطبه اول|نامه اول/);
 
   await page.setViewportSize({ width: 1280, height: 800 });
   assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > window.innerWidth), false, 'Desktop layout should not overflow horizontally');
