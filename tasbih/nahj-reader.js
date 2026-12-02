@@ -1,6 +1,7 @@
-/* SAHROUD Nahj internal reader. Data is bundled with the app; no source-site iframe is used. */
+/* SAHROUD Nahj internal reader. All reading and search use bundled local data. */
 window.__nahjCorpus=null;
 window.__nahjCorpusPromise=null;
+
 async function loadNahjCorpus(){
  if(window.__nahjCorpus)return window.__nahjCorpus;
  if(!window.__nahjCorpusPromise)window.__nahjCorpusPromise=Promise.all([
@@ -10,14 +11,36 @@ async function loadNahjCorpus(){
  ]).then(([hekmat,khutba,nameh])=>(window.__nahjCorpus={hekmat,khutba,nameh})).catch(e=>{window.__nahjCorpusPromise=null;throw e});
  return window.__nahjCorpusPromise;
 }
+
+/* Normalize Arabic/Persian orthography so harakat, alef forms and yeh/kaf variants
+   do not prevent a useful local search. Original displayed text is never changed. */
+function normalizeNahjSearchText(value){
+ return String(value||'')
+  .normalize('NFKC')
+  .replace(/[\u064B-\u065F\u0670\u06D6-\u06ED]/g,'')
+  .replace(/ـ/g,'')
+  .replace(/[أإآٱ]/g,'ا')
+  .replace(/[يى]/g,'ی')
+  .replace(/ك/g,'ک')
+  .replace(/[ۀة]/g,'ه')
+  .replace(/[\u200c\u200f\u200e]/g,' ')
+  .replace(/[\u0660-\u0669]/g,d=>String(d.charCodeAt(0)-0x0660))
+  .replace(/[\u06F0-\u06F9]/g,d=>String(d.charCodeAt(0)-0x06F0))
+  .replace(/\s+/g,' ')
+  .trim()
+  .toLocaleLowerCase('fa');
+}
+
 function nahjRenderRecord(rec){
  $('nahjContent').innerHTML='<div class="readerTop"><b>'+esc(rec.title)+'</b><span>'+fa(rec.segments.length)+' فراز</span></div>'+rec.segments.map(seg=>'<article class="verse"><div class="status">'+(seg.titlePersian?esc(seg.titlePersian)+' · ':'')+'فراز '+fa(seg.number)+'</div>'+(seg.titleArabic?'<div class="status" style="text-align:center">'+esc(seg.titleArabic)+'</div>':'')+'<div class="arabic">'+esc(seg.arabic)+'</div><div class="translation">'+esc(seg.persian)+'</div></article>').join('');
  $('nahjStatus').textContent='متن از فایل‌های داخلی نرم‌افزار بارگذاری شد؛ برای مطالعهٔ این بخش اتصال به سایت بیرونی لازم نیست.';
 }
+
 function openNahjRecord(type,number){
  const rec=(window.__nahjCorpus?.[type]||[]).find(x=>Number(x.number)===Number(number));if(!rec)return;
  $('nahjType').value=type;updateNahjRange();$('nahjNumber').value=String(number);updateNahjSelection();saveNahjStudy(false);nahjRenderRecord(rec);
 }
+
 async function loadNahj(save=true){
  const request=++nahjRequestId,t=$('nahjType').value,raw=$('nahjNumber').value,isAll=raw==='all',n=isAll?'all':(Number(raw)||1),box=$('nahjContent');
  updateNahjSelection();if(save)saveNahjStudy(false);
@@ -36,13 +59,19 @@ async function loadNahj(save=true){
   }
  }catch(e){if(request!==nahjRequestId)return;$('nahjStatus').textContent='خواندن متن داخلی ممکن نشد: '+e.message;box.innerHTML='<div class="status">فایل‌های نهج‌البلاغه بارگذاری نشدند. مسیر فایل‌های داخلی را بررسی کنید.</div>'}
 }
+
 async function searchNahjSource(){
- const q=($('nahjSearch').value||'').trim();if(!q){$('nahjStatus').textContent='عبارت مورد جست‌وجو را وارد کنید.';return}
+ const raw=($('nahjSearch').value||'').trim(),q=normalizeNahjSearchText(raw);
+ if(!q){$('nahjStatus').textContent='عبارت مورد جست‌وجو را وارد کنید.';return}
  $('nahjStatus').textContent='در حال جست‌وجو در متن‌های داخلی…';
  try{
-  await loadNahjCorpus();const records=[...window.__nahjCorpus.hekmat,...window.__nahjCorpus.khutba,...window.__nahjCorpus.nameh],hits=[];
-  for(const rec of records)for(const seg of rec.segments||[])if((seg.persian||'').includes(q)||(seg.arabic||'').includes(q))hits.push({rec,seg});
-  $('nahjStatus').textContent=hits.length?'نتیجه جست‌وجو: '+fa(hits.length)+' فراز':'عبارت موردنظر در متن‌های موجود پیدا نشد.';
+  await loadNahjCorpus();
+  const records=[...window.__nahjCorpus.hekmat,...window.__nahjCorpus.khutba,...window.__nahjCorpus.nameh],hits=[];
+  for(const rec of records)for(const seg of rec.segments||[]){
+   const persian=normalizeNahjSearchText(seg.persian),arabic=normalizeNahjSearchText(seg.arabic);
+   if(persian.includes(q)||arabic.includes(q))hits.push({rec,seg});
+  }
+  $('nahjStatus').textContent=hits.length?'نتیجه جست‌وجو: '+fa(hits.length)+' فراز · نمایش حداکثر ۱۰۰ نتیجه':'عبارت موردنظر در متن‌های موجود پیدا نشد.';
   $('nahjContent').innerHTML=hits.slice(0,100).map(x=>'<article class="verse"><b>'+esc(x.rec.title)+' · فراز '+fa(x.seg.number)+'</b><div class="arabic">'+esc(x.seg.arabic)+'</div><div class="translation">'+esc(x.seg.persian)+'</div><button class="btn light" onclick="openNahjRecord(\''+x.rec.type+'\','+x.rec.number+')">رفتن به متن کامل</button></article>').join('');
  }catch(e){$('nahjStatus').textContent='جست‌وجوی داخلی ناموفق بود: '+e.message}
 }
