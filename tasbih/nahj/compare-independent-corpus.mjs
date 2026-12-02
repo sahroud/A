@@ -77,13 +77,13 @@ for (const source of candidate) {
   }).map(r => Number(r.number));
   const ranked = independent
     .filter(r => Number(r.number) !== number)
-    .map(r => ({ number: Number(r.number), score: similarity(normalizeArabic(textOf(source, "arabic")), normalizeArabic(textOf(r, "arabic"))) }))
+    .map(r => ({ number: Number(r.number), score: similarity(textOf(source, "arabic"), textOf(r, "arabic")) }))
     .sort((a, b) => b.score - a.score)
     .slice(0, 3);
   let status = "text_mismatch_same_number";
   const independentTranslationMissing = !targetPersian && Boolean(sourcePersian);
   if (arabicSameNumber && persianSameNumber) status = "exact_match_same_number";
-  else if (arabicSameNumber && independentTranslationMissing && source.repeatNote) status = "arabic_match_same_number_independent_repeat_translation_unavailable";
+  else if (arabicSameNumber && independentTranslationMissing) status = "arabic_match_same_number_independent_translation_unavailable";
   else if (arabicSameNumber) status = "arabic_match_same_number_translation_or_note_difference";
   else if (exactArabicElsewhere.length || containedElsewhere.length) status = "candidate_text_found_at_other_number";
   report.push({
