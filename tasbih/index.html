@@ -465,7 +465,7 @@ function updateNahjRange(){
  const t=$('nahjType').value,n=nahjCounts[t];$('nahjNumber').innerHTML='';
  if(t==='hekmat'){let all=document.createElement('option');all.value='all';all.textContent='همه '+nahjPluralLabel(t);$('nahjNumber').appendChild(all);}
  for(let i=1;i<=n;i++){let o=document.createElement('option');o.value=i;o.textContent=fa(i)+' · '+nahjTypeLabel(t);$('nahjNumber').appendChild(o)}
- $('nahjNumber').value='all';updateNahjSelection();
+ $('nahjNumber').value=t==='hekmat'?'all':'1';updateNahjSelection();
 }
 function nahjUrl(t,n){
  n=Number(n);
