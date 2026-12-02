@@ -4886,15 +4886,15 @@
     "segments": [
       {
         "number": 1,
-        "arabic": "- وَ قالَ عَلَيْهِ السَّلامُ: - اِنَّ هذِهِ القُلُوبَ تَمَلُّ كَما تَمَلُّ",
-        "persian": "و آن حضرت فرمود: دلها همچون بدنها خسته می‌ شود،"
+        "arabic": "- وَ قالَ عَلَيْهِ السَّلامُ: - اِنَّ هذِهِ القُلُوبَ تَمَلُّ كَما تَمَلُّ الاَْبْدانُ، فَابْتَغُوا لَها طَرائِفَ الْحِكْمَةِ.",
+        "persian": "و آن حضرت فرمود: دلها همچون بدنها خسته می‌ شود، برای‌ رفع ملالت دلها لطائف حکمت را بجویید"
       }
     ],
-    "repeatNote": "الاَْبْدانُ، فَابْتَغُوا لَها طَرائِفَ الْحِكْمَةِ. برای‌ رفع ملالت دلها لطائف حکمت را بجویید (تکرار شماره : ۹۱)",
+    "repeatNote": "(تکرار شماره : ۹۱)",
     "extraction": {
       "httpStatus": 200,
       "sourcePage": 10,
-      "sourceRows": 1,
+      "sourceRows": 2,
       "translatorHeaderVerified": true,
       "sourceTitleNumberVerified": true,
       "needsRepeatedTranslation": false
@@ -10939,19 +10939,18 @@
     "segments": [
       {
         "number": 1,
-        "arabic": "",
-        "persian": ""
+        "arabic": "- وَ قالَ عَلَيْهِ السَّلامُ: - النّاسُ اَعْداءُ ما جَهِلُوا.",
+        "persian": "و آن حضرت فرمود: مردم دشمن آن چیزی‌ هستند که نمی‌ دانند."
       }
     ],
-    "repeatNote": "- وَ قالَ عَلَيْهِ السَّلامُ: - النّاسُ اَعْداءُ ما جَهِلُوا. و آن حضرت فرمود: مردم دشمن آن چیزی‌ هستند که نمی‌ دانند. (تکرار شماره ۱۷۲",
+    "repeatNote": "(تکرار شماره ۱۷۲",
     "extraction": {
       "httpStatus": 200,
       "sourcePage": 22,
-      "sourceRows": 0,
+      "sourceRows": 1,
       "translatorHeaderVerified": true,
       "sourceTitleNumberVerified": true,
-      "needsRepeatedTranslation": true,
-      "repeatedTranslationUnresolved": true
+      "needsRepeatedTranslation": false
     }
   },
   {
@@ -11091,15 +11090,15 @@
     "segments": [
       {
         "number": 1,
-        "arabic": "- وَ قالَ عَلَيْهِ السَّلامُ: - قَليلٌ مَدُومٌ عَلَيْهِ خَيْرٌ مِنْ كَثير",
-        "persian": "و آن حضرت فرمود: اندک کاری‌ که بر آن مداومت کنی‌ بهتر است از کار زیادی‌"
+        "arabic": "- وَ قالَ عَلَيْهِ السَّلامُ: - قَليلٌ مَدُومٌ عَلَيْهِ خَيْرٌ مِنْ كَثير مَمْلُول مِنْهُ.",
+        "persian": "و آن حضرت فرمود: اندک کاری‌ که بر آن مداومت کنی‌ بهتر است از کار زیادی‌ که از آن خسته شوی‌."
       }
     ],
-    "repeatNote": "مَمْلُول مِنْهُ. که از آن خسته شوی‌. (تکرار شماره ۲۷۸)",
+    "repeatNote": "(تکرار شماره ۲۷۸)",
     "extraction": {
       "httpStatus": 200,
       "sourcePage": 23,
-      "sourceRows": 1,
+      "sourceRows": 2,
       "translatorHeaderVerified": true,
       "sourceTitleNumberVerified": true,
       "needsRepeatedTranslation": false
@@ -11542,19 +11541,18 @@
     "segments": [
       {
         "number": 1,
-        "arabic": "",
-        "persian": ""
+        "arabic": "- وَ قالَ عَلَيْهِ السَّلامُ: - رُبَّ مَفْتُون بِحُسْنِ الْقَوْلِ فيهِ.",
+        "persian": "و آن حضرت فرمود: چه بسا آدمی‌ با ستایشی‌ که از او شود فریب خورد."
       }
     ],
-    "repeatNote": "- وَ قالَ عَلَيْهِ السَّلامُ: - رُبَّ مَفْتُون بِحُسْنِ الْقَوْلِ فيهِ. و آن حضرت فرمود: چه بسا آدمی‌ با ستایشی‌ که از او شود فریب خورد. (تکرار شماره ۱۶)",
+    "repeatNote": "(تکرار شماره ۱۶)",
     "extraction": {
       "httpStatus": 200,
       "sourcePage": 24,
-      "sourceRows": 0,
+      "sourceRows": 1,
       "translatorHeaderVerified": true,
       "sourceTitleNumberVerified": true,
-      "needsRepeatedTranslation": true,
-      "repeatedTranslationUnresolved": true
+      "needsRepeatedTranslation": false
     }
   },
   {
@@ -11719,15 +11717,15 @@
     "segments": [
       {
         "number": 1,
-        "arabic": "- وَ قالَ عَلَيْهِ السَّلامُ: - يَهْلِكُ فِىَّ رَجُلانِ: مُحِبٌّ مُفْرِطٌ، رَجُلانِ: مُحِبٌّ غال، وَ مُبْغِضٌ قال.",
-        "persian": "و آن حضرت فرمود: دو نفر در رابطه با من هلاک می‌ شوند: عاشق غلوّ کننده،"
+        "arabic": "- وَ قالَ عَلَيْهِ السَّلامُ: - يَهْلِكُ فِىَّ رَجُلانِ: مُحِبٌّ مُفْرِطٌ، وَ باهِتٌ مُفْتَر. - وَ هذا مِثْلُ قَوْلِهِ عَلَيْهِ السَّلامُ:- هَلَكَ فِىَّ رَجُلانِ: مُحِبٌّ غال، وَ مُبْغِضٌ قال.",
+        "persian": "و آن حضرت فرمود: دو نفر در رابطه با من هلاک می‌ شوند: عاشق غلوّ کننده، و دشمن متجاوز از حد."
       }
     ],
-    "repeatNote": "وَ باهِتٌ مُفْتَر. - وَ هذا مِثْلُ قَوْلِهِ عَلَيْهِ السَّلامُ:- هَلَكَ فِىَّ و دشمن متجاوز از حد. (تکرار شماره ۱۱۷)",
+    "repeatNote": "(تکرار شماره ۱۱۷)",
     "extraction": {
       "httpStatus": 200,
       "sourcePage": 24,
-      "sourceRows": 2,
+      "sourceRows": 3,
       "translatorHeaderVerified": true,
       "sourceTitleNumberVerified": true,
       "needsRepeatedTranslation": false
@@ -11770,15 +11768,15 @@
     "segments": [
       {
         "number": 1,
-        "arabic": "- وَ قالَ عَلَيْهِ السَّلامُ: - لاخَيْرَ فِى الصَّمْتِ عَنِ الْحُكْمِ، كَما",
-        "persian": "و آن حضرت فرمود: در خاموشی‌ از سخن حکیمانه خیری‌ نیست، چنانکه در گفتار"
+        "arabic": "- وَ قالَ عَلَيْهِ السَّلامُ: - لاخَيْرَ فِى الصَّمْتِ عَنِ الْحُكْمِ، كَما اَنَّهُ لاخَيْرَ فِى الْقَوْلِ بِالْجَهْلِ.",
+        "persian": "و آن حضرت فرمود: در خاموشی‌ از سخن حکیمانه خیری‌ نیست، چنانکه در گفتار جاهلانه خیری‌ وجود ندارد."
       }
     ],
-    "repeatNote": "اَنَّهُ لاخَيْرَ فِى الْقَوْلِ بِالْجَهْلِ. جاهلانه خیری‌ وجود ندارد. (تکرار شماره ۱۸۲)",
+    "repeatNote": "(تکرار شماره ۱۸۲)",
     "extraction": {
       "httpStatus": 200,
       "sourcePage": 24,
-      "sourceRows": 1,
+      "sourceRows": 2,
       "translatorHeaderVerified": true,
       "sourceTitleNumberVerified": true,
       "needsRepeatedTranslation": false
@@ -11875,7 +11873,7 @@
         "persian": "و آن حضرت فرمود: قناعت گنجی‌ است که تمام نمی‌ شود."
       }
     ],
-    "repeatNote": "- وَ قَدْ رَوى بَعْضُهُمْ هذَا الْكَلامَ عَنِ النَّبِىِّ صَلَّى اللّهُ عَلَيْهِ وَ آلِهِ.- (تکرار شماره (۵۷)",
+    "repeatNote": "(تکرار شماره (۵۷)",
     "extraction": {
       "httpStatus": 200,
       "sourcePage": 24,
@@ -11922,19 +11920,18 @@
     "segments": [
       {
         "number": 1,
-        "arabic": "",
-        "persian": ""
+        "arabic": "- وَ قالَ عَلَيْهِ السَّلامُ: - اَشَدُّ الذُّنُوبِ مَا اسْتَخَفَّ بِهِ صاحِبُهُ.",
+        "persian": "و آن حضرت فرمود: سخت ترین گناهان گناهی‌ است که گنهکار آن را ناچیز بشمارد."
       }
     ],
-    "repeatNote": "- وَ قالَ عَلَيْهِ السَّلامُ: - اَشَدُّ الذُّنُوبِ مَا اسْتَخَفَّ بِهِ صاحِبُهُ. و آن حضرت فرمود: سخت ترین گناهان گناهی‌ است که گنهکار آن را ناچیز بشمارد.(تکرار شماره ۳۴۸)",
+    "repeatNote": "(تکرار شماره ۳۴۸)",
     "extraction": {
       "httpStatus": 200,
       "sourcePage": 24,
-      "sourceRows": 0,
+      "sourceRows": 1,
       "translatorHeaderVerified": true,
       "sourceTitleNumberVerified": true,
-      "needsRepeatedTranslation": true,
-      "repeatedTranslationUnresolved": true
+      "needsRepeatedTranslation": false
     }
   },
   {
