@@ -492,10 +492,17 @@ window.addEventListener('scroll',()=>{
  }
 },{passive:true});
 let nahjRequestId=0;
-function searchNahjSource(){
+async function searchNahjSource(){
  const q=($('nahjSearch').value||'').trim();
  if(!q){$('nahjStatus').textContent='عبارت مورد جست‌وجو را وارد کنید.';return}
- window.open('https://fa.balaghah.net/?s='+encodeURIComponent(q),'_blank','noopener');
+ $('nahjStatus').textContent='در حال جست‌وجو در متن‌های ذخیره‌شده…';
+ try{
+  await loadNahjCorpus();
+  const records=[...nahjCorpus.hekmat,...nahjCorpus.khutba,...nahjCorpus.nameh],hits=[];
+  for(const rec of records)for(const seg of rec.segments||[])if((seg.persian||'').includes(q)||(seg.arabic||'').includes(q))hits.push({rec,seg});
+  $('nahjStatus').textContent=hits.length?'نتیجه جست‌وجو: '+fa(hits.length)+' فراز':'عبارت موردنظر در متن‌های موجود پیدا نشد.';
+  $('nahjContent').innerHTML=hits.slice(0,100).map(x=>'<article class="verse"><b>'+esc(x.rec.title)+' · فراز '+fa(x.seg.number)+'</b><div class="arabic">'+esc(x.seg.arabic)+'</div><div class="translation">'+esc(x.seg.persian)+'</div><button class="btn light" onclick="openNahjRecord(\''+x.rec.type+'\','+x.rec.number+')">رفتن به متن کامل</button></article>').join('');
+ }catch(e){$('nahjStatus').textContent='بارگذاری متن داخلی ناموفق بود: '+e.message}
 }
 function saveNahjBookmark(){
  const raw=$('nahjNumber').value;const type=$('nahjType').value;const category=type==='khutba'?'خطبه‌ها':type==='nameh'?'نامه‌ها':'حکمت‌ها';const item={type,number:raw==='all'?'all':(Number(raw)||1),label:raw==='all'?'همه '+category:(type==='khutba'?'خطبه':type==='nameh'?'نامه':'حکمت')+' '+fa(raw),url:nahjUrl(type,raw)};
@@ -516,12 +523,42 @@ function openNahjBookmark(index){
  $('nahjType').value=x.type;updateNahjRange();$('nahjNumber').value=x.number;loadNahj();
  $('nahjBookmarks').hidden=true;
 }
-function loadNahj(save=true){
- const request=++nahjRequestId,t=$('nahjType').value,raw=$('nahjNumber').value,isAll=raw==='all',n=isAll?'all':(Number(raw)||1),url=nahjUrl(t,n);
- const box=$('nahjContent'),label=nahjTypeLabel(t),plural=nahjPluralLabel(t);updateNahjSelection();
- if(save)saveNahjStudy(false);
- $('nahjStatus').textContent=isAll?'در حال نمایش فهرست همه '+plural+' از پایگاه تخصصی نهج‌البلاغه…':'در حال بازکردن '+label+' شماره '+fa(n)+' از پایگاه تخصصی نهج‌البلاغه…';
- box.innerHTML='<div class="status" style="padding:10px">منبع: پایگاه تخصصی نهج‌البلاغه · ترجمه استاد شیخ حسین انصاریان · برای دریافت متن، اتصال اینترنت لازم است.</div><div class="status" style="padding:10px">'+(isAll?'فهرست '+plural+' در حال بارگذاری است…':'در حال بارگذاری متن عربی و ترجمه فارسی…')+'</div><iframe title="'+(isAll?'فهرست '+plural:'متن نهج‌البلاغه')+'" src="'+url+'" loading="eager" referrerpolicy="strict-origin-when-cross-origin" style="width:100%;height:72vh;min-height:560px;border:1px solid #d8c79f;border-radius:13px;background:#fff"></iframe><div class="actions"><a class="btn gold" href="'+url+'" target="_blank" rel="noopener" style="text-decoration:none;display:inline-flex;align-items:center">'+(isAll?'باز کردن فهرست کامل '+plural:'باز کردن مستقیم متن در سایت منبع')+' ↗</a><a class="btn light" href="https://fa.balaghah.net/balagha/" target="_blank" rel="noopener" style="text-decoration:none;display:inline-flex;align-items:center">فهرست اصلی نهج‌البلاغه ↗</a></div>';
+let nahjCorpus=null,nahjCorpusPromise=null;
+async function loadNahjCorpus(){
+ if(nahjCorpus)return nahjCorpus;
+ if(!nahjCorpusPromise)nahjCorpusPromise=Promise.all([
+  fetch('./nahj/candidate/hekmat.json').then(r=>{if(!r.ok)throw Error('hekmat.json: '+r.status);return r.json()}),
+  fetch('./nahj/candidate/khutba.json').then(r=>{if(!r.ok)throw Error('khutba.json: '+r.status);return r.json()}),
+  fetch('./nahj/candidate/nameh.json').then(r=>{if(!r.ok)throw Error('nameh.json: '+r.status);return r.json()})
+ ]).then(([hekmat,khutba,nameh])=>(nahjCorpus={hekmat,khutba,nameh})).catch(e=>{nahjCorpusPromise=null;throw e});
+ return nahjCorpusPromise;
+}
+function nahjRenderRecord(rec){
+ const box=$('nahjContent');
+ box.innerHTML='<div class="readerTop"><b>'+esc(rec.title)+'</b><span>'+fa(rec.segments.length)+' فراز</span></div>'+rec.segments.map(seg=>'<article class="verse"><div class="status">'+(seg.titlePersian?esc(seg.titlePersian)+' · ':'')+'فراز '+fa(seg.number)+'</div>'+(seg.titleArabic?'<div class="status" style="text-align:center">'+esc(seg.titleArabic)+'</div>':'')+'<div class="arabic">'+esc(seg.arabic)+'</div><div class="translation">'+esc(seg.persian)+'</div></article>').join('');
+ $('nahjStatus').textContent='متن از فایل‌های داخلی نرم‌افزار بارگذاری شد؛ برای مطالعهٔ این بخش اتصال به سایت بیرونی لازم نیست.';
+}
+function openNahjRecord(type,number){
+ const rec=(nahjCorpus?.[type]||[]).find(x=>Number(x.number)===Number(number));if(!rec)return;
+ $('nahjType').value=type;updateNahjRange();$('nahjNumber').value=String(number);updateNahjSelection();saveNahjStudy(false);nahjRenderRecord(rec);
+}
+async function loadNahj(save=true){
+ const request=++nahjRequestId,t=$('nahjType').value,raw=$('nahjNumber').value,isAll=raw==='all',n=isAll?'all':(Number(raw)||1),box=$('nahjContent');
+ updateNahjSelection();if(save)saveNahjStudy(false);
+ $('nahjStatus').textContent='در حال خواندن فایل‌های داخلی نهج‌البلاغه…';
+ box.innerHTML='<div class="status" style="padding:12px">در حال بارگذاری متن ذخیره‌شده در خود نرم‌افزار…</div>';
+ try{
+  await loadNahjCorpus();if(request!==nahjRequestId)return;
+  if(isAll){
+   const records=nahjCorpus[t]||[];
+   box.innerHTML='<div class="status">فهرست '+nahjPluralLabel(t)+' · متن‌ها از فایل داخلی نرم‌افزار</div>'+records.map(rec=>'<button class="btn light" style="display:block;width:100%;margin:7px 0;text-align:right" onclick="openNahjRecord(\''+t+'\','+rec.number+')">'+esc(rec.title)+' · '+fa(rec.segments.length)+' فراز</button>').join('');
+   $('nahjStatus').textContent='فهرست داخلی آماده است؛ برای خواندن، یکی از موارد را انتخاب کنید.';
+  }else{
+   const rec=(nahjCorpus[t]||[]).find(x=>Number(x.number)===n);
+   if(!rec)throw Error('این بخش در مجموعهٔ فعلی موجود نیست.');
+   nahjRenderRecord(rec);
+  }
+ }catch(e){if(request!==nahjRequestId)return;$('nahjStatus').textContent='خواندن متن داخلی ممکن نشد: '+e.message;box.innerHTML='<div class="status">فایل‌های نهج‌البلاغه بارگذاری نشدند. اتصال اینترنت و مسیر فایل‌های داخلی را بررسی کنید.</div>'}
 }
 updateNahjRange();
 
