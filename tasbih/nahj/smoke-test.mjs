@@ -7,6 +7,7 @@ const browser = await chromium.launch({ headless: true });
 try {
   const context = await browser.newContext();
   const page = await context.newPage();
+  await page.setViewportSize({ width: 360, height: 800 });
   const pageErrors = [];
   page.on('pageerror', error => pageErrors.push(error.message));
   await page.goto('http://127.0.0.1:4173/tasbih/', { waitUntil: 'domcontentloaded' });
@@ -14,6 +15,7 @@ try {
   await page.waitForFunction(() => document.querySelector('#nahjStatus')?.textContent.includes('متن داخلی آزمایشی') || document.querySelector('#nahjStatus')?.textContent.includes('فهرست داخلی'));
   assert.match(await page.locator('#nahjStatus').innerText(), /هنوز در حال مقابله/);
   assert.match(await page.locator('#nahjContent').innerText(), /خطبه/);
+  assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > window.innerWidth), false, 'Mobile layout should not overflow horizontally');
   await page.locator('#nahjType').selectOption('nameh');
   await page.waitForFunction(() => document.querySelector('#nahjContent')?.innerText.includes('از بنده خدا علی'));
   assert.equal(await page.locator('#nahjNumber').inputValue(), '1');
@@ -39,6 +41,8 @@ try {
   await page.evaluate(() => page('nahj'));
   await page.waitForFunction(() => document.querySelector('#nahjStatus')?.textContent.includes('متن داخلی آزمایشی') || document.querySelector('#nahjStatus')?.textContent.includes('فهرست داخلی'));
   assert.match(await page.locator('#nahjContent').innerText(), /حکمت/);
+  await page.setViewportSize({ width: 1280, height: 800 });
+  assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > window.innerWidth), false, 'Desktop layout should not overflow horizontally');
   assert.deepEqual(pageErrors, [], 'Browser runtime errors detected');
   console.log('Nahj reader online + offline browser smoke test: PASS');
 } finally {
