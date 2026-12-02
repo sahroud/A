@@ -59,6 +59,7 @@ function parsePage(job, html, url, httpStatus) {
       if (cells.length === 1) {
         const number = hikmahNumber(cells[0]);
         if (number !== null) events.push({ type: "record", number, title: cells[0] });
+        else events.push({ type: "arabic_only", text: cells[0] });
       } else if (cells.length >= 2) {
         if (cells[0].includes("متن عربی") && cells[1].includes("ترجمه استاد")) {
           events.push({ type: "translator", value: cells[1] });
@@ -79,7 +80,7 @@ function parsePage(job, html, url, httpStatus) {
     if (!current) return;
     const arabic = current.arabicParts.join(" ").replace(/\s+/g, " ").trim();
     const persian = current.persianParts.join(" ").replace(/\s+/g, " ").trim();
-    if (!arabic || !persian) throw new Error(`Page ${job.page}, Hikmah ${current.number}: empty Arabic or Persian text.`);
+    if (!arabic) throw new Error(`Page ${job.page}, Hikmah ${current.number}: empty Arabic text.`);
     records.push({
       type: "hekmat",
       number: current.number,
@@ -90,12 +91,15 @@ function parsePage(job, html, url, httpStatus) {
       status: "complete",
       source: url,
       segments: [{ number: 1, arabic, persian }],
+      ...(current.repeatNote ? { repeatNote: current.repeatNote } : {}),
+      ...(current.sourceNote ? { sourceNote: current.sourceNote } : {}),
       extraction: {
         httpStatus,
         sourcePage: job.page,
         sourceRows: current.rowCount,
         translatorHeaderVerified: true,
-        sourceTitleNumberVerified: true
+        sourceTitleNumberVerified: true,
+        needsRepeatedTranslation: !persian
       }
     });
   };
@@ -108,6 +112,13 @@ function parsePage(job, html, url, httpStatus) {
       if (e.arabic && e.persian) {
         current.arabicParts.push(e.arabic);
         current.persianParts.push(e.persian);
+        current.rowCount++;
+      }
+    } else if (e.type === "arabic_only" && current) {
+      if (/تکرار شماره/.test(e.text)) current.repeatNote = e.text;
+      else if (/وقد مضى هذا الكلام|وَ قَدْ مَضى هذَا الْكَلامُ/.test(e.text)) current.sourceNote = e.text;
+      else {
+        current.arabicParts.push(e.text);
         current.rowCount++;
       }
     }
@@ -142,6 +153,26 @@ async function worker() {
 await Promise.all(Array.from({ length: Math.min(concurrency, jobs.length) }, worker));
 
 const records = results.flatMap(x => x.records).sort((a, b) => a.number - b.number);
+const normalizeArabic = value => String(value || "")
+  .normalize("NFKC")
+  .replace(/[\u064B-\u065F\u0670\u06D6-\u06ED]/g, "")
+  .replace(/ـ/g, "")
+  .replace(/[أإآٱ]/g, "ا")
+  .replace(/[يى]/g, "ی")
+  .replace(/ك/g, "ک")
+  .replace(/[^\p{L}\p{N}]+/gu, "");
+for (const record of records) {
+  if (record.segments[0].persian) continue;
+  const key = normalizeArabic(record.segments[0].arabic);
+  const match = records.find(other => other.number !== record.number
+    && other.segments[0].persian
+    && normalizeArabic(other.segments[0].arabic) === key);
+  if (!match) throw new Error(`Hikmah ${record.number} has Arabic-only text and no exact Ansiarian translation elsewhere in the source corpus.`);
+  record.segments[0].persian = match.segments[0].persian;
+  record.repeatOf = match.number;
+  record.extraction.needsRepeatedTranslation = false;
+  record.extraction.reusedTranslationFrom = match.number;
+}
 const seen = new Set();
 for (const record of records) {
   if (seen.has(record.number)) throw new Error(`Duplicate Hikmah ${record.number}`);
