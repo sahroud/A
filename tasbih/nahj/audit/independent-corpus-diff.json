@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T09:25:02.546Z",
+  "generatedAt": "2026-12-02T09:25:31.370Z",
   "candidateSource": "fa.balaghah.net",
   "independentSource": "persianquran.com — explicit Ansiarian translation heading",
   "counts": {
@@ -1112,8 +1112,8 @@
           "score": 0.16279069767441862
         },
         {
-          "number": 291,
-          "score": 0.15384615384615385
+          "number": 475,
+          "score": 0.16279069767441862
         }
       ],
       "candidateSource": "https://fa.balaghah.net/balagha/45-3/",
@@ -1393,7 +1393,7 @@
       "bestOtherNumberMatches": [
         {
           "number": 475,
-          "score": 0.5
+          "score": 0.1875
         },
         {
           "number": 229,
@@ -2146,8 +2146,8 @@
           "score": 0.14893617021276595
         },
         {
-          "number": 122,
-          "score": 0.14705882352941177
+          "number": 475,
+          "score": 0.14893617021276595
         }
       ],
       "candidateSource": "https://fa.balaghah.net/balagha/88-2/",
@@ -4278,16 +4278,16 @@
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
         {
+          "number": 475,
+          "score": 0.05263157894736842
+        },
+        {
           "number": 388,
           "score": 0.045454545454545456
         },
         {
           "number": 473,
           "score": 0.038461538461538464
-        },
-        {
-          "number": 291,
-          "score": 0.034482758620689655
         }
       ],
       "candidateSource": "https://fa.balaghah.net/balagha/175-2/",
@@ -5576,16 +5576,16 @@
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
         {
-          "number": 475,
-          "score": 0.09090909090909091
-        },
-        {
           "number": 470,
           "score": 0.06666666666666667
         },
         {
           "number": 226,
           "score": 0.05555555555555555
+        },
+        {
+          "number": 199,
+          "score": 0.05263157894736842
         }
       ],
       "candidateSource": "https://fa.balaghah.net/balagha/229-2/",
@@ -5842,16 +5842,16 @@
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
         {
+          "number": 475,
+          "score": 0.2222222222222222
+        },
+        {
           "number": 57,
           "score": 0.19444444444444445
         },
         {
           "number": 122,
           "score": 0.15254237288135594
-        },
-        {
-          "number": 45,
-          "score": 0.14545454545454545
         }
       ],
       "candidateSource": "https://fa.balaghah.net/balagha/240/",
@@ -6854,8 +6854,8 @@
           "score": 0.14285714285714285
         },
         {
-          "number": 386,
-          "score": 0.13043478260869565
+          "number": 475,
+          "score": 0.13793103448275862
         }
       ],
       "candidateSource": "https://fa.balaghah.net/balagha/281/",
@@ -11604,8 +11604,8 @@
           "score": 0.171875
         },
         {
-          "number": 194,
-          "score": 0.14285714285714285
+          "number": 475,
+          "score": 0.1590909090909091
         }
       ],
       "candidateSource": "https://fa.balaghah.net/balagha/470/",
@@ -11749,12 +11749,12 @@
       "containedElsewhere": [],
       "bestOtherNumberMatches": [
         {
-          "number": 475,
-          "score": 0.5
-        },
-        {
           "number": 57,
           "score": 0.2
+        },
+        {
+          "number": 475,
+          "score": 0.1875
         },
         {
           "number": 229,

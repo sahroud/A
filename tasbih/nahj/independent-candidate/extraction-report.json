@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T09:24:52.085Z",
+  "generatedAt": "2026-12-02T09:25:17.096Z",
   "status": "extracted_pending_human_review",
   "source": "https://persianquran.com/hadis/nahj/hikmat/",
   "translator": "استاد شیخ حسین انصاریان",
@@ -206,7 +206,7 @@
       "httpStatus": 200,
       "translatorHeaderVerified": true,
       "records": 20,
-      "rows": 71
+      "rows": 72
     }
   ],
   "note": "Independent extraction for comparison only. Not connected to the app and not approved for release until source-by-source and human review is complete."
