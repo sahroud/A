@@ -148,9 +148,21 @@ body{font-size:17px}.brand{font-size:20px}.brand small{font-size:13px}.btn{font-
   #rakat .rakatDisplay .rakatRitualText{top:122px!important;bottom:105px!important}
 }
 
+
+/* Today's calendar beside prayer times */
+.homeInfoRow{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(190px,.75fr);gap:12px;align-items:stretch;margin:12px 0}
+.homeInfoRow .prayerPanel,.homeInfoRow .todayCalendar{margin:0;min-width:0}
+.todayCalendar{padding:14px 16px;border:1px solid rgba(19,111,76,.18);border-radius:18px;background:linear-gradient(145deg,rgba(255,255,255,.98),rgba(237,248,241,.96));box-shadow:0 8px 24px rgba(20,80,55,.07);color:var(--ink,#173b2c)}
+.calendarHead{font-weight:800;color:#16734f;margin-bottom:9px}
+.calendarLine{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:7px 0;border-bottom:1px solid rgba(25,100,70,.10);font-size:13px}
+.calendarLine:last-child{border-bottom:0;padding-bottom:0}
+.calendarLine span{color:#668174;white-space:nowrap}
+.calendarLine b{font-weight:800;text-align:left;direction:rtl}
+@media(max-width:620px){.homeInfoRow{grid-template-columns:1fr;gap:9px}.todayCalendar{padding:12px 14px}.calendarLine{padding:6px 0}}
+
 </style></head><body><main class="app"><header class="head"><div class="brand"><div class="brandLine"><span class="brandName">SAHROUD TASBIH</span><span class="festivalTitle">جشنواره فرهنگی هنری ۱۴۰۵</span></div><small>ذکر، تلاوت و نیایش روزانه</small></div><div class="seal">﷽</div></header>
 <section id="home" class="page active">
-<div class="homeVerseBg" aria-hidden="true"><div>أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ</div><small>آگاه باشید که با یاد خدا دل‌ها آرام می‌گیرد</small></div><section class="panel prayerPanel" id="prayerPanel"><div class="prayerHead"><span>🕌 اوقات شرعی محل شما</span><small id="prayerPlace">در انتظار تعیین موقعیت</small></div><div class="prayerTimes"><div><small>اذان صبح</small><b id="pFajr">—:—</b></div><div><small>طلوع آفتاب</small><b id="pSunrise">—:—</b></div><div><small>اذان ظهر</small><b id="pDhuhr">—:—</b></div><div><small>اذان مغرب</small><b id="pMaghrib">—:—</b></div></div></section>
+<div class="homeVerseBg" aria-hidden="true"><div>أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ</div><small>آگاه باشید که با یاد خدا دل‌ها آرام می‌گیرد</small></div><div class="homeInfoRow"><section class="panel prayerPanel" id="prayerPanel"><div class="prayerHead"><span>🕌 اوقات شرعی محل شما</span><small id="prayerPlace">در انتظار تعیین موقعیت</small></div><div class="prayerTimes"><div><small>اذان صبح</small><b id="pFajr">—:—</b></div><div><small>طلوع آفتاب</small><b id="pSunrise">—:—</b></div><div><small>اذان ظهر</small><b id="pDhuhr">—:—</b></div><div><small>اذان مغرب</small><b id="pMaghrib">—:—</b></div></div></section><section class="panel todayCalendar" id="todayCalendar" aria-label="تقویم امروز"><div class="calendarHead">📅 تقویم امروز</div><div class="calendarLine"><span>روز هفته</span><b id="todayWeekday">—</b></div><div class="calendarLine"><span>تاریخ شمسی</span><b id="todaySolar">—</b></div><div class="calendarLine"><span>تاریخ قمری</span><b id="todayLunar">—</b></div></section></div>
 <div class="homeLabel">درگاه نیایش</div><div class="grid homeGrid">
 <button class="tile mainTile" onclick="page('tasbih')"><span>📿</span><b>تسبیح</b><small>تسبیحات حضرت زهرا (س)<br>۳۴ · ۳۳ · ۳۳</small></button>
 <button class="tile mainTile" onclick="page('qibla')"><span>🧭</span><b>قبله‌نما</b><small>یافتن جهت قبله با موقعیت و حسگر گوشی</small></button>
@@ -669,5 +681,30 @@ function rakatReset(){rakatCancelSpeakTimers();rakatStopProximitySensor();rakatS
 <script>window.SAHROUD_COUNTER_CONFIG={appId:"tasbih",appName:"SAHROUD TASBIH",version:"1.0"};</script>
 <script src="https://sahroud.github.io/A/counter/config.js"></script>
 <script src="https://sahroud.github.io/A/counter/client.js" defer>
+
+/* SAHROUD: live Persian and Hijri date beside prayer times */
+(function(){
+ function dateParts(locale,options){
+  try{return new Intl.DateTimeFormat(locale,options).format(new Date());}
+  catch(e){return '';}
+ }
+ function updateTodayCalendar(){
+  const weekday=document.getElementById('todayWeekday');
+  const solar=document.getElementById('todaySolar');
+  const lunar=document.getElementById('todayLunar');
+  if(!weekday||!solar||!lunar)return;
+  const now=new Date();
+  weekday.textContent=dateParts('fa-IR',{weekday:'long'})||'—';
+  solar.textContent=dateParts('fa-IR-u-ca-persian',{day:'numeric',month:'long',year:'numeric'})||'—';
+  let hijri=dateParts('fa-IR-u-ca-islamic-umalqura',{day:'numeric',month:'long',year:'numeric'});
+  if(!hijri)hijri=dateParts('fa-IR-u-ca-islamic',{day:'numeric',month:'long',year:'numeric'});
+  lunar.textContent=hijri||'در این مرورگر پشتیبانی نمی‌شود';
+ }
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',updateTodayCalendar);
+ else updateTodayCalendar();
+ window.setInterval(updateTodayCalendar,60000);
+ document.addEventListener('visibilitychange',function(){if(!document.hidden)updateTodayCalendar()});
+})();
+
 </script>
 </body></html>
