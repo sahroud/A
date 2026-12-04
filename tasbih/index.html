@@ -236,7 +236,7 @@ const names=['فاتحه','بقره','آل عمران','نساء','مائده','
 const $=id=>document.getElementById(id),fa=n=>Number(n).toLocaleString('fa-IR');let currentPage='home',pageChanging=false,ignoreStudyScrollUntil=0;
 function saveAppState(){try{const fields={};document.querySelectorAll('input[id],select[id],textarea[id]').forEach(e=>{if(e.type==='password')return;fields[e.id]=e.type==='checkbox'||e.type==='radio'?e.checked:e.value});const q=$('qAudio');if(q&&currentPage==='quran')saveQuranPlaybackState();localStorage.setItem('sahroud_app_state_v2',JSON.stringify({page:currentPage,fields,scrollY:window.scrollY,readerVisible:!!($('quranReader')&&$('quranReader').style.display!=='none'),quranMode:$('quranReader')?.dataset.mode||'text',savedAt:Date.now()}))}catch(e){}}
 function restoreAppFields(st){if(!st||!st.fields)return;Object.entries(st.fields).forEach(([id,v])=>{const e=$(id);if(!e)return;if(e.type==='checkbox'||e.type==='radio')e.checked=!!v;else e.value=v})}
-function page(id,fromPop=false){if(!$(id))return;if(currentPage&&currentPage!==id)saveAppState();document.querySelectorAll('.page').forEach(x=>x.classList.remove('active'));$(id).classList.add('active');currentPage=id;ignoreStudyScrollUntil=Date.now()+1200;if(!fromPop){try{history.pushState({sahroudPage:id},'','#'+id)}catch(e){}}scrollTo(0,0);if(id==='rakat'&&!rakatRunning)rakatStart();if(id==='home'&&$('qAudio')&&!$('qAudio').paused){$('miniAudio').style.display='flex'}else if(id==='quran'){$('miniAudio').style.display='none'}if(id==='quran'){$('quranStart').style.display='block';$('quranReader').style.display='none';}if(id==='nahj'){if(readSaved('sahroud_study_nahj'))restoreNahjStudy();else loadNahj(false)}saveAppState()}
+function page(id,fromPop=false){if(!$(id))return;if(currentPage&&currentPage!==id)saveAppState();document.querySelectorAll('.page').forEach(x=>x.classList.remove('active'));$(id).classList.add('active');currentPage=id;ignoreStudyScrollUntil=Date.now()+1200;if(!fromPop){try{history.pushState({sahroudPage:id},'','#'+id)}catch(e){}}scrollTo(0,0);if(id==='rakat'&&!rakatRunning&&!rakatPrayerSelected)rakatStart();if(id==='home'&&$('qAudio')&&!$('qAudio').paused){$('miniAudio').style.display='flex'}else if(id==='quran'){$('miniAudio').style.display='none'}if(id==='quran'){$('quranStart').style.display='block';$('quranReader').style.display='none';}if(id==='nahj'){if(readSaved('sahroud_study_nahj'))restoreNahjStudy();else loadNahj(false)}saveAppState()}
 function openStudy(id){page(id)}
 function enterQuranMode(mode='text',goLast=false){$('quranStart').style.display='none';$('quranReader').style.display='block';updateQuranInfo(currentSurah,currentAyah);$('audioBar').style.display='flex';$('quranReader').dataset.mode='text';if(!quranListReady)renderJuzList();document.querySelectorAll('.quranListPanel').forEach(x=>x.hidden=true);if(goLast){goLastReadAyah()}else{stopAudio();$('qcontent').innerHTML='';$('playSurahBtn').disabled=true;$('playJuzBtn').disabled=true;$('juzTranslationControl').hidden=true;$('selectedSurahLabel').textContent='انتخاب سوره ▾';$('selectedJuzLabel').textContent='انتخاب جزء ▾';$('qstatus').textContent='ابتدا از فهرست بالا یک سوره یا جزء را انتخاب کنید؛ تا پیش از انتخاب، آیه‌ای نمایش داده نمی‌شود.';currentStudyMode='surah';currentJuzAyahs=[];}}
 function returnQuranHome(){stopAudio();$('quranReader').style.display='none';$('quranStart').style.display='block'}
@@ -648,6 +648,9 @@ initSurahs();buildBeads();changeDhikr();setSpeed(1);renderSurahSidebar();if('ser
 // SAHROUD TASBIH: touch/proximity rak'at counter with configurable delayed mukabbir
 let rakatSajdaCount=0,rakatTotal=4,rakatRunning=false,rakatLastTouch=0,rakatPrayerSelected=false;
 let rakatMode='touch',rakatDelay=1000,rakatNear=false,rakatProximitySensor=null,rakatSpeakTimers=[];
+function saveRakatProgress(){try{localStorage.setItem('sahroud_rakat_progress_v1',JSON.stringify({sajda:rakatSajdaCount,total:rakatTotal,running:rakatRunning,selected:rakatPrayerSelected,mode:rakatMode,delay:rakatDelay,savedAt:Date.now()}))}catch(e){}}
+function restoreRakatProgress(){try{const p=JSON.parse(localStorage.getItem('sahroud_rakat_progress_v1')||'null');if(!p)return;rakatSajdaCount=Math.max(0,Math.min(Number(p.sajda)||0,Number(p.total||4)*2));rakatTotal=[2,3,4].includes(Number(p.total))?Number(p.total):4;rakatRunning=!!p.running;rakatPrayerSelected=!!p.selected;if(p.mode==='touch'||p.mode==='proximity')rakatMode=p.mode;if([1000,1500,2000].includes(Number(p.delay)))rakatDelay=Number(p.delay);const sel=document.getElementById('rakatPrayerTotal');if(sel)sel.value=String(rakatTotal);if(rakatRunning)document.getElementById('rakat')?.classList.add('rakat-running');else document.getElementById('rakat')?.classList.remove('rakat-running');if(typeof rakatRender==='function')rakatRender()}catch(e){}}
+
 function loadRakatSettings(){
  try{const v=JSON.parse(localStorage.getItem('sahroud_rakat_settings_v1')||'{}');if(v.mode==='proximity'||v.mode==='touch')rakatMode=v.mode;if([1000,1500,2000].includes(Number(v.delay)))rakatDelay=Number(v.delay)}catch(e){}
  const m=document.getElementById('rakatModeSetting'),d=document.getElementById('rakatDelaySetting');if(m)m.value=rakatMode;if(d)d.value=String(rakatDelay);
@@ -754,24 +757,24 @@ function rakatStart(total){
  document.getElementById('rakatStatus').textContent=rakatMode==='touch'?'شمارش لمسی آغاز شد؛ برای هر سجده یک بار صفحه را لمس کنید.':'حالت مجاورت آغاز شد؛ برای هر سجده بینی را به حسگر بالای گوشی نزدیک و سپس دور کنید.';
  const hint=document.querySelector('#rakat .rakatTouchHint');
  if(hint)hint.textContent=rakatMode==='touch'?'حالت لمسی فعال است · هر لمس معتبر یک سجده ثبت می‌کند':'حالت مجاورت فعال است · نزدیک‌شدن بینی یک سجده و دورشدن، حسگر را برای سجده بعدی آماده می‌کند';
- rakatRender();
+ rakatRender();saveRakatProgress();
 }
 function rakatRegisterTouch(source='touch'){
  if(!rakatRunning||rakatSajdaCount>=rakatTotal*2)return;
  if(source==='touch'&&rakatMode!=='touch')return;
  if(source==='proximity'&&rakatMode!=='proximity')return;
  const now=Date.now();if(now-rakatLastTouch<450)return;rakatLastTouch=now;
- rakatSajdaCount++;rakatRender();
+ rakatSajdaCount++;rakatRender();saveRakatProgress();
  const completed=Math.floor(rakatSajdaCount/2),partial=rakatSajdaCount%2;
  const isFirstSajda=partial===1,isLastPrayerSajda=rakatSajdaCount>=rakatTotal*2;
  const st=document.getElementById('rakatStatus');
  st.className='rakatStatus good';
  st.textContent=isFirstSajda?'سجده اول رکعت '+rakatFa(completed+1)+' ثبت شد.':(isLastPrayerSajda?'سجده دوم رکعت آخر ثبت شد.':'سجده دوم رکعت '+rakatFa(completed)+' ثبت شد.');
  rakatScheduleSpeak();
- if(isLastPrayerSajda){rakatRunning=false;rakatStopProximitySensor();document.getElementById('rakat').classList.remove('rakat-running')}
+ if(isLastPrayerSajda){rakatRunning=false;rakatStopProximitySensor();document.getElementById('rakat').classList.remove('rakat-running')}saveRakatProgress();
 }
-function rakatUndo(){if(rakatSajdaCount>0){rakatCancelSpeakTimers();rakatSajdaCount--;rakatRunning=true;if(rakatMode==='proximity')rakatStartProximitySensor();document.getElementById('rakat').classList.add('rakat-running');document.getElementById('rakatStatus').className='rakatStatus';document.getElementById('rakatStatus').textContent='آخرین سجده برگشت داده شد؛ شمارش را ادامه دهید.';rakatRender()}}
-function rakatReset(){rakatCancelSpeakTimers();rakatStopProximitySensor();rakatSajdaCount=0;rakatRunning=false;rakatLastTouch=0;document.getElementById('rakat').classList.remove('rakat-running');rakatStart(rakatTotal)}
+function rakatUndo(){if(rakatSajdaCount>0){rakatCancelSpeakTimers();rakatSajdaCount--;rakatRunning=true;if(rakatMode==='proximity')rakatStartProximitySensor();document.getElementById('rakat').classList.add('rakat-running');document.getElementById('rakatStatus').className='rakatStatus';document.getElementById('rakatStatus').textContent='آخرین سجده برگشت داده شد؛ شمارش را ادامه دهید.';rakatRender();saveRakatProgress()}}
+function rakatReset(){rakatCancelSpeakTimers();rakatStopProximitySensor();rakatSajdaCount=0;rakatRunning=false;rakatLastTouch=0;rakatPrayerSelected=false;document.getElementById('rakat').classList.remove('rakat-running');rakatStart(rakatTotal);saveRakatProgress()}
 (()=>{const area=document.getElementById('rakatTouchArea');if(!area)return;area.addEventListener('pointerup',e=>{if(e.target.closest('button,a,input,select,label'))return;e.preventDefault();const welcome=document.getElementById('rakatWelcome');if(welcome&&!welcome.hidden){welcome.hidden=true;return}if(rakatMode==='touch')rakatRegisterTouch('touch')});area.addEventListener('contextmenu',e=>e.preventDefault());document.getElementById('rakatUndo').addEventListener('click',rakatUndo);document.getElementById('rakatReset').addEventListener('click',rakatReset);rakatRender()})();
 
 </script>
@@ -804,7 +807,7 @@ function rakatReset(){rakatCancelSpeakTimers();rakatStopProximitySensor();rakatS
  document.addEventListener('visibilitychange',function(){if(!document.hidden)updateTodayCalendar()});
 })();
 
-function restoreAppState(){const st=readSaved('sahroud_app_state_v2');if(!st)return;const playback=readSaved('sahroud_quran_playback_v1');restoreAppFields(st);const target=st.page&&$(st.page)?st.page:'home';page(target,true);if(target==='quran'&&st.readerVisible){$('quranStart').style.display='none';$('quranReader').style.display='block';restoreQuranStudy().then(()=>{const q=playback;if(q){try{localStorage.setItem('sahroud_quran_playback_v1',JSON.stringify(q))}catch(e){}audioQueue=Array.isArray(q.queue)?q.queue:[];audioQueueIndex=Math.max(0,Number(q.index)||0);currentSurah=Number(q.surah)||currentSurah;currentAyah=Number(q.ayah)||currentAyah;playingSurah=!!q.wasQueue;window.__quranResumeAt=Math.max(0,Number(q.time)||0);updateQuranPauseButtons();$('audioStatus').textContent='موقعیت تلاوت قبلی محفوظ است؛ برای ادامه، دکمه «ادامه» کنار آیه را بزنید.'}})}else if(target==='nahj'){restoreNahjStudy()}requestAnimationFrame(()=>{window.scrollTo(0,Math.max(0,Number(st.scrollY)||0))})}
+function restoreAppState(){const st=readSaved('sahroud_app_state_v2');if(!st)return;const playback=readSaved('sahroud_quran_playback_v1');restoreAppFields(st);restoreRakatProgress();const target=st.page&&$(st.page)?st.page:'home';page(target,true);if(target==='quran'&&st.readerVisible){$('quranStart').style.display='none';$('quranReader').style.display='block';restoreQuranStudy().then(()=>{const q=playback;if(q){try{localStorage.setItem('sahroud_quran_playback_v1',JSON.stringify(q))}catch(e){}audioQueue=Array.isArray(q.queue)?q.queue:[];audioQueueIndex=Math.max(0,Number(q.index)||0);currentSurah=Number(q.surah)||currentSurah;currentAyah=Number(q.ayah)||currentAyah;playingSurah=!!q.wasQueue;window.__quranResumeAt=Math.max(0,Number(q.time)||0);updateQuranPauseButtons();$('audioStatus').textContent='موقعیت تلاوت قبلی محفوظ است؛ برای ادامه، دکمه «ادامه» کنار آیه را بزنید.'}})}else if(target==='nahj'){restoreNahjStudy()}requestAnimationFrame(()=>{window.scrollTo(0,Math.max(0,Number(st.scrollY)||0))})}
 let appRestoreDone=false;window.addEventListener('DOMContentLoaded',()=>{if(!appRestoreDone){appRestoreDone=true;restoreAppState()}});
 document.addEventListener('input',()=>saveAppState(),true);document.addEventListener('change',()=>saveAppState(),true);
 let appStateScrollTimer;window.addEventListener('scroll',()=>{clearTimeout(appStateScrollTimer);appStateScrollTimer=setTimeout(saveAppState,350)},{passive:true});
