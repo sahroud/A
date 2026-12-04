@@ -213,10 +213,10 @@ body{font-size:17px}.brand{font-size:20px}.brand small{font-size:13px}.btn{font-
 <div id="quranReader" style="display:none">
 <div class="readerTop"><button class="btn light" onclick="returnQuranHome()">↩ بازگشت</button><button class="btn gold" id="goLastReadBtn" onclick="goLastReadAyah()">آخرین آیه مطالعه‌شده</button></div>
 <div id="quranInfoBar" class="quranInfoBar" aria-label="مشخصات محل مطالعه قرآن">
-<div class="quranInfoItem"><small>سوره</small><b id="qInfoSurah">—</b></div>
-<div class="quranInfoItem"><small>جزء</small><b id="qInfoJuz">—</b></div>
-<div class="quranInfoItem"><small>حزب</small><b id="qInfoHizb">—</b></div>
-<div class="quranInfoItem"><small>صفحه</small><b id="qInfoPage">—</b></div>
+<div class="quranInfoItem"><small>نام سوره</small><b id="qInfoSurah">—</b></div>
+<div class="quranInfoItem"><small>شماره جزء</small><b id="qInfoJuz">—</b></div>
+<div class="quranInfoItem"><small>شماره حزب</small><b id="qInfoHizb">—</b></div>
+<div class="quranInfoItem"><small>شماره صفحه</small><b id="qInfoPage">—</b></div>
 <button type="button" class="btn gold quranSaveBtn" onclick="saveQuranStudy(true)">ذخیره آخرین آیه</button>
 </div>
 <div class="quranPickers"><div class="quranPicker"><button class="quranPickerBtn" onclick="toggleQuranList('surahListPanel')"><span>📖 فهرست سوره‌ها</span><b id="selectedSurahLabel">انتخاب سوره ▾</b></button><div id="surahListPanel" class="quranListPanel" hidden><input id="surahSearch" class="field" placeholder="جستجوی نام یا شماره سوره…" oninput="filterQuranList('surah')"><div id="surahListItems" class="quranListItems"></div></div></div><div class="quranPicker"><button class="quranPickerBtn" onclick="toggleQuranList('juzListPanel')"><span>📚 فهرست جزءها</span><b id="selectedJuzLabel">انتخاب جزء ▾</b></button><div id="juzListPanel" class="quranListPanel" hidden><input id="juzSearch" class="field" placeholder="جستجوی شماره جزء…" oninput="filterQuranList('juz')"><div id="juzListItems" class="quranListItems"></div></div></div><select id="surah" hidden></select><select id="juzSelect" hidden></select></div>
@@ -264,7 +264,7 @@ function updateQuranInfo(ch=currentSurah,ay=currentAyah){
  const set=(id,value)=>{const el=$(id);if(el)el.textContent=value==null||value===''?'—':fa(value)};
  set('qInfoSurah',names[ch-1]||'—');
  const m=quranAyahMeta[ch+':'+ay];
- if(m){set('qInfoJuz',m.juz);set('qInfoHizb',m.hizbQuarter?Math.ceil(m.hizbQuarter/4):null);set('qInfoPage',m.page)}
+ if(m){set('qInfoJuz',m.juz);set('qInfoHizb',Number.isInteger(Number(m.hizbQuarter))&&Number(m.hizbQuarter)>=1&&Number(m.hizbQuarter)<=240?Math.floor((Number(m.hizbQuarter)-1)/4)+1:null);set('qInfoPage',m.page)}
  else{set('qInfoJuz','—');set('qInfoHizb','—');set('qInfoPage','—');loadSurahAyahMeta(ch).then(()=>{if(ch===currentSurah&&ay===currentAyah)updateQuranInfo(ch,ay)})}
 }
 async function getSurahData(ch){let cached=await dbGet(ch);if(cached){if(!quranAyahMeta[ch+':1'])await loadSurahAyahMeta(ch);return cached}let [ar,faText]=await Promise.all([fetchEdition(ch,'quran-uthmani'),fetchEdition(ch,'fa.makarem')]);if(ar.length!==faText.length)throw Error('تعداد آیات عربی و ترجمه یکسان نیست');let item={id:ch,ar,fa:faText,stored:Date.now()};await dbPut(item);await loadSurahAyahMeta(ch);return item}
