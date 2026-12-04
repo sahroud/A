@@ -223,7 +223,7 @@ body{font-size:17px}.brand{font-size:20px}.brand small{font-size:13px}.btn{font-
 </div>
 <div class="quranMetaNote">مبنای نمایش در این نرم‌افزار: هر جزء به ۴ حزب مستقل تقسیم شده و شماره حزب در آغاز هر جزء از ۱ شروع می‌شود. این تقسیم‌بندی از داده‌های ۲۴۰ ربع‌حزب API قرآن استخراج شده است؛ هر حزبِ این نمایش برابر با ۲ ربع‌حزب است. <a href="https://alquran.cloud/api" target="_blank" rel="noopener">مستندات رسمی API و مشخصات hizbQuarter، juz و page</a></div>
 <div class="quranPickers"><div class="quranPicker"><button class="quranPickerBtn" onclick="toggleQuranList('surahListPanel')"><span>📖 فهرست سوره‌ها</span><b id="selectedSurahLabel">انتخاب سوره ▾</b></button><div id="surahListPanel" class="quranListPanel" hidden><input id="surahSearch" class="field" placeholder="جستجوی نام یا شماره سوره…" oninput="filterQuranList('surah')"><div id="surahListItems" class="quranListItems"></div></div></div><div class="quranPicker"><button class="quranPickerBtn" onclick="toggleQuranList('juzListPanel')"><span>📚 فهرست جزءها</span><b id="selectedJuzLabel">انتخاب جزء ▾</b></button><div id="juzListPanel" class="quranListPanel" hidden><input id="juzSearch" class="field" placeholder="جستجوی شماره جزء…" oninput="filterQuranList('juz')"><div id="juzListItems" class="quranListItems"></div></div></div><select id="surah" hidden></select><select id="juzSelect" hidden></select></div>
-<div class="audioBar" id="audioBar"><div class="audioBarTitle">🎧 تلاوت استاد شهریار پرهیزگار</div><div class="audioActionRow"><button class="btn" id="playSurahBtn" onclick="playSurah()" disabled>▶ پخش سوره</button><button class="btn gold" id="playJuzBtn" onclick="playJuz()" disabled>▶ پخش جزء</button><button class="btn light" onclick="stopAudio()">■ توقف</button></div><div id="juzTranslationControl" hidden><button class="btn meaningToggle" id="juzMeaningBtn" onclick="toggleJuzTranslations()">نمایش ترجمه همه آیات</button></div><span id="audioStatus" class="status">ابتدا سوره یا جزء را انتخاب کنید.</span><div class="speedRow"><span class="muted">سرعت:</span><button class="btn light speedBtn" data-rate="1" onclick="setSpeed(1)">۱×</button><button class="btn light speedBtn" data-rate="1.5" onclick="setSpeed(1.5)">۱٫۵×</button><button class="btn light speedBtn" data-rate="2" onclick="setSpeed(2)">۲×</button></div></div><audio id="qAudio" preload="none"></audio>
+<div class="audioBar" id="audioBar"><div class="audioBarTitle">🎧 تلاوت استاد شهریار پرهیزگار</div><div class="audioActionRow"><button class="btn" id="playSurahBtn" onclick="playSurah()" disabled>▶ پخش سوره</button><button class="btn gold" id="playJuzBtn" onclick="playJuz()" disabled>▶ پخش جزء</button><button class="btn light" onclick="stopAudio()">■ توقف</button></div><div id="juzTranslationControl" hidden><button class="btn meaningToggle" id="juzMeaningBtn" onclick="toggleJuzTranslations()">نمایش ترجمه همه آیات</button></div><span id="audioStatus" class="status">ابتدا سوره یا جزء را انتخاب کنید.</span><div class="speedRow"><span class="muted">سرعت:</span><button class="btn light speedBtn" data-rate="1" onclick="setSpeed(1)">۱×</button><button class="btn light speedBtn" data-rate="1.5" onclick="setSpeed(1.5)">۱٫۵×</button><button class="btn light speedBtn" data-rate="2" onclick="setSpeed(2)">۲×</button></div></div><audio id="qAudio" preload="auto" playsinline></audio>
 <div class="actions"><button class="btn light" onclick="downloadAll()">ذخیره متن برای استفاده آفلاین</button></div><div class="progress" style="margin-top:12px"><i id="dlbar"></i></div><div id="qstatus" class="status">برای شروع، یک سوره یا جزء را انتخاب کنید.</div><div id="qcontent" class="quranContent"></div>
 </div></div></section>
 
@@ -348,7 +348,54 @@ async function loadJuz(j=Number($('juzSelect').value),save=true){
 }
 function audioUrl(ch,ay){return 'https://everyayah.com/data/Parhizgar_48kbps/'+String(ch).padStart(3,'0')+String(ay).padStart(3,'0')+'.mp3'}
 function clearWordHighlight(){document.querySelectorAll('.qword.active').forEach(x=>x.classList.remove('active'))}
-function playAyah(ch,ay,fromQueue=false){let a=$('qAudio');if(!fromQueue){audioQueue=[];audioQueueIndex=0;playingSurah=false}const token=++audioPlayToken;currentSurah=ch;currentAyah=ay;updateQuranInfo(ch,ay);clearWordHighlight();document.querySelectorAll('.verse.current-reading,.verse.audio-reading').forEach(v=>v.classList.remove('current-reading','audio-reading'));let verse=$('verse-'+ch+'-'+ay);a.pause();a.playbackRate=currentSpeed;a.src=audioUrl(ch,ay);$('audioStatus').textContent='در حال دریافت تلاوت آیه '+fa(ay)+'…';a.onerror=()=>{if(token===audioPlayToken)$('audioStatus').textContent='صوت این آیه در دسترس نیست.'};a.oncanplay=()=>{if(token!==audioPlayToken)return;a.defaultPlaybackRate=currentSpeed;a.playbackRate=currentSpeed;$('audioStatus').textContent='تلاوت استاد پرهیزگار · آیه '+fa(ay)+' · سرعت '+currentSpeed+'×';a.play().catch(()=>{if(token===audioPlayToken)$('audioStatus').textContent='برای پخش صوت، دکمه پخش را دوباره لمس کنید.'})};a.onplaying=()=>{if(token!==audioPlayToken)return;if(verse){verse.classList.add('current-reading','audio-reading');ignoreStudyScrollUntil=Date.now()+1600;verse.scrollIntoView({behavior:'smooth',block:'start'});}localStorage.setItem('sahroud_study_quran',JSON.stringify({mode:currentStudyMode,juz:currentJuz,surah:ch,ayah:ay,savedAt:Date.now()}));};a.onended=()=>{if(token!==audioPlayToken)return;clearWordHighlight();if(playingSurah)playNextAyah()};a.ontimeupdate=()=>{if(token===audioPlayToken)highlightWord(ch,ay,a)};a.load()}
+function playAyah(ch,ay,fromQueue=false,retry=0){
+ let a=$('qAudio');
+ if(!fromQueue){audioQueue=[];audioQueueIndex=0;playingSurah=false}
+ const token=++audioPlayToken;
+ currentSurah=ch;currentAyah=ay;updateQuranInfo(ch,ay);clearWordHighlight();
+ document.querySelectorAll('.verse.current-reading,.verse.audio-reading').forEach(v=>v.classList.remove('current-reading','audio-reading'));
+ const verse=$('verse-'+ch+'-'+ay);
+ a.pause();a.removeAttribute('src');a.load();a.playbackRate=currentSpeed;a.defaultPlaybackRate=currentSpeed;
+ $('audioStatus').textContent='در حال دریافت تلاوت آیه '+fa(ay)+'…'+(retry?' · تلاش مجدد '+fa(retry):'');
+ let started=false,watchdog=null;
+ const clearWatchdog=()=>{if(watchdog){clearTimeout(watchdog);watchdog=null}};
+ const fail=(message)=>{
+  if(token!==audioPlayToken)return;
+  clearWatchdog();a.oncanplay=null;a.onerror=null;a.onstalled=null;
+  if(retry<2){
+   $('audioStatus').textContent=message+' · تلاش مجدد خودکار…';
+   setTimeout(()=>{if(token===audioPlayToken)playAyah(ch,ay,fromQueue,retry+1)},900*(retry+1));
+  }else{
+   $('audioStatus').textContent='پخش آیه '+fa(ay)+' پس از ۳ تلاش ناموفق بود. اتصال اینترنت را بررسی و دوباره همان آیه یا پخش سوره/جزء را انتخاب کنید.';
+   if(playingSurah){playingSurah=false;$('playSurahBtn').textContent='▶ پخش سوره';$('playJuzBtn').textContent='▶ پخش جزء'}
+  }
+ };
+ a.oncanplay=()=>{
+  if(token!==audioPlayToken||started)return;
+  started=true;clearWatchdog();a.defaultPlaybackRate=currentSpeed;a.playbackRate=currentSpeed;
+  $('audioStatus').textContent='تلاوت استاد پرهیزگار · آیه '+fa(ay)+' · سرعت '+currentSpeed+'×';
+  const p=a.play();
+  if(p&&p.catch)p.catch(()=>{if(token===audioPlayToken)$('audioStatus').textContent='مرورگر پخش را مسدود کرد؛ دکمه پخش را دوباره لمس کنید.'});
+ };
+ a.onplaying=()=>{
+  if(token!==audioPlayToken)return;
+  clearWatchdog();
+  if(verse){verse.classList.add('current-reading','audio-reading');ignoreStudyScrollUntil=Date.now()+1600;verse.scrollIntoView({behavior:'smooth',block:'start'});}
+  localStorage.setItem('sahroud_study_quran',JSON.stringify({mode:currentStudyMode,juz:currentJuz,surah:ch,ayah,savedAt:Date.now()}));
+ };
+ a.onended=()=>{
+  if(token!==audioPlayToken)return;
+  clearWatchdog();clearWordHighlight();
+  if(playingSurah)playNextAyah();
+  else $('audioStatus').textContent='پایان پخش آیه '+fa(ay)+'.';
+ };
+ a.onerror=()=>fail('دریافت فایل صوتی آیه '+fa(ay)+' ناموفق بود.');
+ a.onstalled=()=>{if(!started){clearWatchdog();watchdog=setTimeout(()=>fail('بارگذاری صوت متوقف شد.'),18000)}};
+ a.ontimeupdate=()=>{if(token===audioPlayToken)highlightWord(ch,ay,a)};
+ a.src=audioUrl(ch,ay)+(retry?'?sahroud_retry='+retry+'&t='+Date.now():'');
+ watchdog=setTimeout(()=>{if(token===audioPlayToken&&!started)fail('بارگذاری صوت بیش از حد طول کشید.' )},25000);
+ a.load();
+}
 function highlightWord(ch,ay,a){let el=$('arabic-'+ch+'-'+ay);if(!el||!Number.isFinite(a.duration)||a.duration<=0||a.paused)return;let words=[...el.querySelectorAll('.qword')];if(!words.length)return;const weights=words.map(w=>{const t=w.textContent;const letters=(t.match(/[\u0621-\u064A\u0671-\u06D3]/g)||[]).length;const longVowels=(t.match(/[اويى]/g)||[]).length;return Math.max(1,letters+longVowels*.35)});const total=weights.reduce((x,y)=>x+y,0),position=Math.min(total-.001,Math.max(0,a.currentTime/a.duration*total));let sum=0,idx=0;for(;idx<weights.length-1;idx++){sum+=weights[idx];if(position<sum)break;}words.forEach((w,i)=>w.classList.toggle('active',i===idx))}
 async function playSurah(){if(playingSurah){stopAudio();return}let ch=Number($('surah').value);if(!$('qcontent').children.length||currentStudyMode!=='surah'||currentSurah!==ch)await showSurah(ch);let d=await getSurahData(ch);audioQueue=d.ar.map((_,i)=>({surah:ch,ayah:i+1}));audioQueueIndex=0;playQueueStart();$('playSurahBtn').textContent='Ⅱ توقف پخش سوره'}
 function playJuz(){if(playingSurah){stopAudio();return}if(!currentJuzAyahs.length){$('qstatus').textContent='ابتدا جزء را نمایش دهید.';return}audioQueue=currentJuzAyahs.map(x=>({surah:x.surah,ayah:x.ayah}));audioQueueIndex=0;playQueueStart();$('playJuzBtn').textContent='Ⅱ توقف پخش جزء'}
