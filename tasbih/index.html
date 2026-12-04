@@ -346,7 +346,7 @@ async function loadJuz(j=Number($('juzSelect').value),save=true){
   updateQuranInfo(currentSurah,currentAyah);if(save)saveQuranStudy(false);
  }catch(e){currentJuzAyahs=[];$('qstatus').textContent='دریافت جزء ناموفق بود؛ اتصال اینترنت را بررسی کنید. '+e.message}
 }
-function audioUrl(ch,ay){return 'https://everyayah.com/data/Parhizgar_48kbps/'+String(ch).padStart(3,'0')+String(ay).padStart(3,'0')+'.mp3'}
+function audioUrl(ch,ay,host='www.everyayah.com'){return 'https://'+host+'/data/Parhizgar_48kbps/'+String(ch).padStart(3,'0')+String(ay).padStart(3,'0')+'.mp3'}
 let quranAudioDiagTimer=null,quranAudioDiagLast='';
 function quranAudioDiagnostic(reason,error){
  const a=$('qAudio'),box=$('quranAudioDiag'),out=$('quranAudioDiagText');if(!a||!box||!out)return;
@@ -375,18 +375,21 @@ function playAyah(ch,ay,fromQueue=false){
  const token=++audioPlayToken;clearTimeout(quranAudioDiagTimer);$('quranAudioDiag').hidden=true;quranAudioDiagLast='';
  currentSurah=ch;currentAyah=ay;updateQuranInfo(ch,ay);clearWordHighlight();
  document.querySelectorAll('.verse.current-reading,.verse.audio-reading').forEach(v=>v.classList.remove('current-reading','audio-reading'));
- let verse=$('verse-'+ch+'-'+ay);a.pause();a.playbackRate=currentSpeed;a.src=audioUrl(ch,ay);
+ let verse=$('verse-'+ch+'-'+ay),audioHosts=['www.everyayah.com','everyayah.com'],audioHostIndex=0;
+ a.pause();a.playbackRate=currentSpeed;
+ const setAudioSource=()=>{a.src=audioUrl(ch,ay,audioHosts[audioHostIndex]);a.load()};
+ const retryAudioHost=()=>{if(token!==audioPlayToken||audioHostIndex>=audioHosts.length-1)return false;audioHostIndex++;clearTimeout(quranAudioDiagTimer);$('audioStatus').textContent='مسیر اول صوت در دسترس نیست؛ تلاش با نشانی جایگزین همان قاری…';setAudioSource();diagnoseLater('مسیر جایگزین در حال آزمایش است');return true};
  $('audioStatus').textContent='در حال دریافت تلاوت آیه '+fa(ay)+'…';
- const diagnoseLater=(reason,err)=>{clearTimeout(quranAudioDiagTimer);quranAudioDiagTimer=setTimeout(()=>{if(token===audioPlayToken&&a.paused&&!a.ended)quranAudioDiagnostic(reason,err)},10000)};
- diagnoseLater('فایل صوتی تا ۱۰ ثانیه آماده پخش نشد؛ احتمال اختلال دریافت یا پاسخ‌ندادن سرور');
- a.onerror=()=>{if(token!==audioPlayToken)return;clearTimeout(quranAudioDiagTimer);$('audioStatus').textContent='خطا در دریافت یا خواندن فایل صوتی.';quranAudioDiagnostic('رویداد error هنگام دریافت فایل')};
- a.onstalled=()=>{if(token===audioPlayToken)diagnoseLater('مرورگر اعلام کرد دریافت صوت متوقف شده است')};
+ const diagnoseLater=(reason,err)=>{clearTimeout(quranAudioDiagTimer);quranAudioDiagTimer=setTimeout(()=>{if(token===audioPlayToken&&a.paused&&!a.ended){if(!retryAudioHost())quranAudioDiagnostic(reason,err)}},10000)};
+ diagnoseLater('فایل صوتی از هر دو نشانی تا ۱۰ ثانیه آماده پخش نشد؛ احتمال محدودیت مسیر شبکه');
+ a.onerror=()=>{if(token!==audioPlayToken)return;if(retryAudioHost())return;clearTimeout(quranAudioDiagTimer);$('audioStatus').textContent='دریافت صوت از هر دو نشانی ناموفق بود.';quranAudioDiagnostic('خطای دریافت از هر دو میزبان EveryAyah')};
+ a.onstalled=()=>{if(token===audioPlayToken)diagnoseLater('دریافت صوت متوقف شد؛ مسیر جایگزین بررسی می‌شود')};
  a.onwaiting=()=>{if(token===audioPlayToken)diagnoseLater('پخش در حالت انتظار/بافر ماند')};
  a.oncanplay=()=>{if(token!==audioPlayToken)return;clearTimeout(quranAudioDiagTimer);a.defaultPlaybackRate=currentSpeed;a.playbackRate=currentSpeed;$('audioStatus').textContent='فایل آماده است؛ در حال آغاز تلاوت…';a.play().catch(err=>{if(token===audioPlayToken){$('audioStatus').textContent='مرورگر پخش را نپذیرفت.';quranAudioDiagnostic('درخواست play() با خطا رد شد',err)}})};
  a.onplaying=()=>{if(token!==audioPlayToken)return;clearTimeout(quranAudioDiagTimer);$('audioStatus').textContent='تلاوت استاد پرهیزگار · آیه '+fa(ay)+' · سرعت '+currentSpeed+'×';if(verse){verse.classList.add('current-reading','audio-reading');ignoreStudyScrollUntil=Date.now()+1600;verse.scrollIntoView({behavior:'smooth',block:'start'});}localStorage.setItem('sahroud_study_quran',JSON.stringify({mode:currentStudyMode,juz:currentJuz,surah:ch,ayah:ay,savedAt:Date.now()}));};
  a.onended=()=>{if(token!==audioPlayToken)return;clearTimeout(quranAudioDiagTimer);clearWordHighlight();if(playingSurah)playNextAyah()};
  a.ontimeupdate=()=>{if(token===audioPlayToken)highlightWord(ch,ay,a)};
- a.load()
+ setAudioSource()
 }
 function highlightWord(ch,ay,a){let el=$('arabic-'+ch+'-'+ay);if(!el||!Number.isFinite(a.duration)||a.duration<=0||a.paused)return;let words=[...el.querySelectorAll('.qword')];if(!words.length)return;const weights=words.map(w=>{const t=w.textContent;const letters=(t.match(/[\\u0621-\\u064A\\u0671-\\u06D3]/g)||[]).length;const longVowels=(t.match(/[اويى]/g)||[]).length;return Math.max(1,letters+longVowels*.35)});const total=weights.reduce((x,y)=>x+y,0),position=Math.min(total-.001,Math.max(0,a.currentTime/a.duration*total));let sum=0,idx=0;for(;idx<weights.length-1;idx++){sum+=weights[idx];if(position<sum)break;}words.forEach((w,i)=>w.classList.toggle('active',i===idx))}
 async function playSurah(){if(playingSurah){stopAudio();return}let ch=Number($('surah').value);if(!$('qcontent').children.length||currentStudyMode!=='surah'||currentSurah!==ch)await showSurah(ch);let d=await getSurahData(ch);audioQueue=d.ar.map((_,i)=>({surah:ch,ayah:i+1}));audioQueueIndex=0;playQueueStart();$('playSurahBtn').textContent='Ⅱ توقف پخش سوره'}
