@@ -17,3 +17,6 @@ gradle assembleDebug
 APK output: `app/build/outputs/apk/debug/app-debug.apk`
 
 The workflow artifact also includes the standalone HTML application source.
+
+
+نسخه HTML همراه خروجی APK در artifact قرار می‌گیرد.
