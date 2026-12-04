@@ -168,6 +168,7 @@ body{font-size:17px}.brand{font-size:20px}.brand small{font-size:13px}.btn{font-
 .quranInfoItem b{display:block;color:#214b35;font-size:14px}
 .quranMetaNote{font-size:11px;line-height:1.9;color:#76613b;background:#f3ead7;border:1px solid #e1d1ad;border-radius:10px;padding:7px 10px;margin:-5px 0 12px}.quranMetaNote a{color:#245b3a;font-weight:800;text-decoration:underline}
 .quranSaveBtn{flex:0 0 auto;min-height:40px!important;padding:8px 12px!important;font-size:13px!important;border-radius:10px!important}
+.quranVerseBoundary{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin:0 0 9px;padding:7px 10px;border:1px solid #c9a65f;border-right:4px solid #98702a;border-radius:9px;background:linear-gradient(90deg,#fbf5e7,#f1e4c8);color:#674b18;font-size:12px;font-weight:800}.quranVerseBoundary span{display:inline-block;padding:2px 7px;border-radius:6px;background:#fffaf0;color:#315b3c}.quranVerseBoundary .boundaryType{background:#315b3c;color:#fffaf0}
 @media(max-width:560px){.quranInfoBar{gap:4px;padding:6px}.quranInfoItem{min-width:48px;padding:3px 5px}.quranInfoItem small{font-size:10px}.quranInfoItem b{font-size:12px}.quranSaveBtn{font-size:11px!important;padding:7px 9px!important;min-height:38px!important}}
 </style></head><body><main class="app"><header class="head"><div class="brand"><div class="brandLine"><span class="brandName">SAHROUD TASBIH</span><span class="festivalTitle">جشنواره فرهنگی هنری ۱۴۰۵</span></div><small>ذکر، تلاوت و نیایش روزانه</small></div><div class="seal">﷽</div></header>
 <section id="home" class="page active">
@@ -259,10 +260,21 @@ async function loadSurahAyahMeta(ch){
   let r=await fetch('https://api.alquran.cloud/v1/surah/'+ch+'/quran-uthmani',{cache:'force-cache'});
   if(!r.ok)throw Error('metadata unavailable');
   let j=await r.json();
-  (j.data?.ayahs||[]).forEach(x=>{quranAyahMeta[ch+':'+x.numberInSurah]={juz:x.juz,hizbQuarter:x.hizbQuarter,page:x.page}});
+  (j.data?.ayahs||[]).forEach(x=>{quranAyahMeta[ch+':'+x.numberInSurah]={juz:x.juz,hizbQuarter:x.hizbQuarter,page:x.page,globalNumber:x.number}});
  }catch(e){}
 }
 function getQuranSurahName(ch){const n=Number(ch);return names[n-1]||surahMetadata.find(x=>Number(x.number)===n)?.name||'—'}
+function getHizbInJuz(meta){const q=Number(meta?.hizbQuarter);return Number.isInteger(q)&&q>=1&&q<=240?Math.floor(((q-1)%8)/2)+1:null}
+function quranBoundaryLabel(ch,ay,forceJuzStart=false){
+ const current=quranAyahMeta[ch+':'+ay];if(!current)return '';
+ const hizb=getHizbInJuz(current),previous=Number(ay)>1?quranAyahMeta[ch+':'+(Number(ay)-1)]:null;
+ let isJuzStart=!!forceJuzStart||(!previous&&Number(current.juz)>1);
+ let isHizbStart=isJuzStart||(!previous&&Number(ch)===1&&Number(ay)===1)||(!previous?false:(Number(previous.juz)!==Number(current.juz)||getHizbInJuz(previous)!==hizb));
+ if(!isHizbStart)return '';
+ const type=isJuzStart?'آغاز جزء':'آغاز حزب';
+ const label=isJuzStart?'جزء '+fa(current.juz)+' · حزب '+fa(hizb||1)+' از '+fa(4):'حزب '+fa(hizb||1)+' از '+fa(4);
+ return '<div class="quranVerseBoundary" role="note"><b class="boundaryType">'+type+'</b><span>'+label+'</span></div>';
+}
 function updateQuranInfo(ch=currentSurah,ay=currentAyah){
  const set=(id,value)=>{const el=$(id);if(el)el.textContent=value==null||value===''?'—':(typeof value==='number'?fa(value):String(value))};
  set('qInfoSurah',getQuranSurahName(ch));
@@ -311,8 +323,8 @@ window.addEventListener('pagehide',()=>{if(currentPage==='quran'&&$('quranReader
 async function showSurah(ch){
  stopAudio();currentStudyMode='surah';currentSurah=Number(ch);$('surah').value=currentSurah;currentJuzAyahs=[];$('playJuzBtn').disabled=true;$('playSurahBtn').disabled=true;$('qstatus').textContent='در حال دریافت سوره…';$('qcontent').innerHTML='';
  try{
-  let d=await getSurahData(currentSurah);
-  $('qcontent').innerHTML=d.ar.map((a,i)=>'<div class="verse" id="verse-'+currentSurah+'-'+(i+1)+'"><small>آیه '+fa(i+1)+'</small><div class="arabic" id="arabic-'+currentSurah+'-'+(i+1)+'">'+a.trim().split(/\s+/).map((w,j)=>'<span class="qword" data-word="'+j+'">'+esc(w)+'</span>').join(' ')+'</div><div class="verseTools"><span class="muted">آیه '+fa(i+1)+'</span><button class="btn light" onclick="playAyah('+currentSurah+','+(i+1)+')">▶ پخش آیه</button><button class="btn meaningToggle" onclick="toggleMeaning(this)">معنی</button></div><div class="translation" id="meaning-'+currentSurah+'-'+(i+1)+'">'+esc(d.fa[i])+'</div></div>').join('');
+  let d=await getSurahData(currentSurah);if(currentSurah>1)await loadSurahAyahMeta(currentSurah-1);
+  $('qcontent').innerHTML=d.ar.map((a,i)=>'<div class="verse" id="verse-'+currentSurah+'-'+(i+1)+'">'+quranBoundaryLabel(currentSurah,i+1)+'<small>آیه '+fa(i+1)+'</small><div class="arabic" id="arabic-'+currentSurah+'-'+(i+1)+'">'+a.trim().split(/\s+/).map((w,j)=>'<span class="qword" data-word="'+j+'">'+esc(w)+'</span>').join(' ')+'</div><div class="verseTools"><span class="muted">آیه '+fa(i+1)+'</span><button class="btn light" onclick="playAyah('+currentSurah+','+(i+1)+')">▶ پخش آیه</button><button class="btn meaningToggle" onclick="toggleMeaning(this)">معنی</button></div><div class="translation" id="meaning-'+currentSurah+'-'+(i+1)+'">'+esc(d.fa[i])+'</div></div>').join('');
   $('playSurahBtn').disabled=false;$('playJuzBtn').disabled=true;$('juzTranslationControl').hidden=true;$('selectedSurahLabel').textContent='سوره '+fa(currentSurah)+' · '+names[currentSurah-1]+' ▾';$('audioBar').style.display='flex';$('qstatus').textContent='سوره '+names[currentSurah-1]+' آماده مطالعه و پخش است.';currentAyah=1;updateQuranInfo(currentSurah,currentAyah);
   if(currentAyah===1){let first=$('verse-'+currentSurah+'-1');if(first&&!readSaved('sahroud_study_quran'))first.classList.add('current-reading')}
  }catch(e){$('qstatus').textContent='دریافت سوره ناموفق بود؛ اتصال اینترنت را بررسی کنید. '+e.message}
@@ -320,14 +332,15 @@ async function showSurah(ch){
 function toggleMeaning(btn){let el=btn.closest('.verse').querySelector('.translation');if(!el)return;let open=el.classList.toggle('show');btn.textContent=open?'بستن معنی':'معنی';btn.setAttribute('aria-expanded',open?'true':'false')}
 function toggleJuzTranslations(){juzTranslationVisible=!juzTranslationVisible;document.querySelectorAll('#qcontent .translation').forEach(x=>x.hidden=!juzTranslationVisible);$('juzMeaningBtn').textContent=juzTranslationVisible?'پنهان‌کردن ترجمه همه آیات':'نمایش ترجمه همه آیات'}
 function loadSurah(){currentSurah=Number($('surah').value);currentAyah=1;currentStudyMode='surah';stopAudio();$('qcontent').innerHTML='';$('qstatus').textContent='در حال بارگذاری سوره '+names[currentSurah-1]+'…';showSurah(currentSurah).then(()=>{let first=$('verse-'+currentSurah+'-1');if(first){document.querySelectorAll('.verse.current-reading').forEach(x=>x.classList.remove('current-reading'));first.classList.add('current-reading');first.scrollIntoView({block:'start',behavior:'smooth'})}if($('qcontent').children.length)saveQuranStudy(false)});}
-async function getJuzData(j){let base='https://api.alquran.cloud/v1/juz/'+j+'/';let rs=await Promise.all([fetch(base+'quran-uthmani'),fetch(base+'fa.makarem')]);if(rs.some(r=>!r.ok))throw Error('خطا در دریافت اطلاعات جزء');let js=await Promise.all(rs.map(r=>r.json()));let ar=js[0].data.ayahs,fa=js[1].data.ayahs;if(!ar||!fa||ar.length!==fa.length)throw Error('اطلاعات جزء ناقص است');return ar.map((x,i)=>{quranAyahMeta[x.surah.number+':'+x.numberInSurah]={juz:x.juz,hizbQuarter:x.hizbQuarter,page:x.page};return {surah:x.surah.number,ayah:x.numberInSurah,ar:x.text,fa:fa[i].text}})}
+async function getJuzData(j){let base='https://api.alquran.cloud/v1/juz/'+j+'/';let rs=await Promise.all([fetch(base+'quran-uthmani'),fetch(base+'fa.makarem')]);if(rs.some(r=>!r.ok))throw Error('خطا در دریافت اطلاعات جزء');let js=await Promise.all(rs.map(r=>r.json()));let ar=js[0].data.ayahs,fa=js[1].data.ayahs;if(!ar||!fa||ar.length!==fa.length)throw Error('اطلاعات جزء ناقص است');return ar.map((x,i)=>{quranAyahMeta[x.surah.number+':'+x.numberInSurah]={juz:x.juz,hizbQuarter:x.hizbQuarter,page:x.page,globalNumber:x.number};return {surah:x.surah.number,ayah:x.numberInSurah,ar:x.text,fa:fa[i].text}})}
 const juzFirstSurah=[1,2,2,3,4,4,5,6,7,8,9,11,12,15,17,18,21,23,25,27,29,33,36,39,41,46,51,58,67,78];
 async function loadJuz(j=Number($('juzSelect').value),save=true){
  stopAudio();currentStudyMode='juz';currentJuz=Math.max(1,Math.min(30,Number(j)||1));$('juzSelect').value=currentJuz;$('qcontent').innerHTML='';$('playJuzBtn').disabled=true;$('playSurahBtn').disabled=true;$('qstatus').textContent='در حال دریافت جزء '+fa(currentJuz)+'…';
  try{
   currentJuzAyahs=await getJuzData(currentJuz);if(!currentJuzAyahs.length)throw Error('متنی برای این جزء دریافت نشد');
+  if(currentJuzAyahs[0].surah>1)await loadSurahAyahMeta(currentJuzAyahs[0].surah-1);
   let firstSurah=currentJuzAyahs[0].surah;$('surah').value=firstSurah;currentSurah=firstSurah;currentAyah=currentJuzAyahs[0].ayah;
-  $('qcontent').innerHTML=currentJuzAyahs.map(x=>'<div class="verse" id="verse-'+x.surah+'-'+x.ayah+'"><small>سوره '+names[x.surah-1]+' · آیه '+fa(x.ayah)+'</small><div class="arabic" id="arabic-'+x.surah+'-'+x.ayah+'">'+x.ar.trim().split(/\s+/).map((w,j)=>'<span class="qword" data-word="'+j+'">'+esc(w)+'</span>').join(' ')+'</div><div class="verseTools"><span class="muted">آیه '+fa(x.ayah)+'</span><button class="btn light" onclick="playAyah('+x.surah+','+x.ayah+')">▶ پخش آیه</button><button class="btn meaningToggle" onclick="toggleMeaning(this)">معنی</button></div><div class="translation" id="meaning-'+x.surah+'-'+x.ayah+'">'+esc(x.fa)+'</div></div>').join('');
+  $('qcontent').innerHTML=currentJuzAyahs.map((x,i)=>'<div class="verse" id="verse-'+x.surah+'-'+x.ayah+'">'+quranBoundaryLabel(x.surah,x.ayah,i===0)+'<small>سوره '+names[x.surah-1]+' · آیه '+fa(x.ayah)+'</small><div class="arabic" id="arabic-'+x.surah+'-'+x.ayah+'">'+x.ar.trim().split(/\s+/).map((w,j)=>'<span class="qword" data-word="'+j+'">'+esc(w)+'</span>').join(' ')+'</div><div class="verseTools"><span class="muted">آیه '+fa(x.ayah)+'</span><button class="btn light" onclick="playAyah('+x.surah+','+x.ayah+')">▶ پخش آیه</button><button class="btn meaningToggle" onclick="toggleMeaning(this)">معنی</button></div><div class="translation" id="meaning-'+x.surah+'-'+x.ayah+'">'+esc(x.fa)+'</div></div>').join('');
   $('playJuzBtn').disabled=false;$('playSurahBtn').disabled=true;$('juzTranslationControl').hidden=false;juzTranslationVisible=false;document.querySelectorAll('#qcontent .translation').forEach(x=>x.hidden=true);$('juzMeaningBtn').textContent='نمایش ترجمه همه آیات';$('selectedJuzLabel').textContent='جزء '+fa(currentJuz)+' ▾';$('audioBar').style.display='flex';$('qstatus').textContent='جزء '+fa(currentJuz)+' آماده مطالعه و پخش است؛ آغاز از نخستین آیه همین جزء.';
   let first=$('verse-'+currentJuzAyahs[0].surah+'-'+currentJuzAyahs[0].ayah);if(first){document.querySelectorAll('.verse.current-reading').forEach(x=>x.classList.remove('current-reading'));first.classList.add('current-reading')}
   updateQuranInfo(currentSurah,currentAyah);if(save)saveQuranStudy(false);
