@@ -191,9 +191,13 @@
       orientationStarted=false;
     }
 
+    let framePrepared=false;
     function onFrameReady(){
+      if(framePrepared)return;
       try{
         const doc=frame.contentDocument,win=frame.contentWindow;
+        if(!doc||!win)return;
+        framePrepared=true;
         // هدر داخلی در پوسته برنامک تکرار نشود؛ نسخه اصلی و داده‌های آن دست‌نخورده می‌ماند.
         const innerHeader=doc.querySelector('.head');if(innerHeader)innerHeader.style.display='none';
         const app=doc.querySelector('.app');if(app)app.style.paddingTop='8px';
