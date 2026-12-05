@@ -71,11 +71,11 @@
 
 ## ۵. تغییرات مرحله اول در شاخه مسابقه
 
-در شاخه `feat/tasbih-eitaa-competition` سه فایل افزوده شده است:
+در شاخه `feat/tasbih-eitaa-competition` چهار فایل افزوده شده است:
 
 - `tasbih/eitaa/index.html`: پوسته برنامک، اتصال SDK رسمی ایتا، دکمه بازگشت، بازخورد لمسی، پل جهت‌یابی و هدف روزانه.
 - `tasbih/eitaa/README_FA.md`: معماری، امکانات، محدودیت‌ها و نکات امنیتی.
-- `tasbih/eitaa/TEST-CHECKLIST.md`: فهرست آزمون دستی پیش از انتشار.
+- `tasbih/eitaa/TEST-CHECKLIST.md`: فهرست آزمون دستی پیش از انتشار.\n- `tasbih/eitaa/AUDIT_FA.md`: همین گزارش ممیزی و وضعیت اعتبارسنجی.
 
 فایل اصلی `tasbih/index.html` در شاخه مسابقه همان SHA نسخه مبنای `main` را دارد؛ بنابراین در این مرحله نسخه اصلی تغییر نکرده است.
 
