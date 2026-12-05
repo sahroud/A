@@ -432,7 +432,8 @@ async function updatePrayerTimes(lat,lon){
 }
 function prayerDistanceMeters(a,b,c,d){const rad=v=>v*Math.PI/180,R=6371000,dl=rad(c-a),dn=rad(d-b),q=Math.sin(dl/2)**2+Math.cos(rad(a))*Math.cos(rad(c))*Math.sin(dn/2)**2;return 2*R*Math.atan2(Math.sqrt(q),Math.sqrt(1-q))}
 function startPrayerLocationWatch(){if(!navigator.geolocation||prayerWatchId!==null)return;prayerWatchId=navigator.geolocation.watchPosition(p=>{const lat=p.coords.latitude,lon=p.coords.longitude;if(prayerLat===null||prayerDistanceMeters(prayerLat,prayerLon,lat,lon)>=750)updatePrayerTimes(lat,lon)},()=>{}, {enableHighAccuracy:true,timeout:30000,maximumAge:30000})}
-function locateForPrayer(){if(!navigator.geolocation||!isSecureContext){$('adhanStatus').textContent='مکان‌یابی در دسترس نیست؛ نسخه HTTPS و مجوز مکان را بررسی کنید.';return}$('adhanStatus').textContent='در حال دریافت موقعیت…';navigator.geolocation.getCurrentPosition(p=>{updatePrayerTimes(p.coords.latitude,p.coords.longitude);startPrayerLocationWatch()},e=>$('adhanStatus').textContent=e.code===1?'مجوز مکان رد شد؛ از تنظیمات مرورگر فعالش کنید.':'GPS در دسترس نیست؛ مکان‌یابی و اینترنت را روشن کنید.',{enableHighAccuracy:true,timeout:25000,maximumAge:60000})}
+const eitaaMiniAppMode=new URLSearchParams(window.location.search).get('eitaa')==='1';
+function locateForPrayer(){if(!navigator.geolocation||!isSecureContext){$('adhanStatus').textContent='مکان‌یابی در دسترس نیست؛ نسخه HTTPS و مجوز مکان را بررسی کنید.';return}$('adhanStatus').textContent='در حال دریافت موقعیت…';navigator.geolocation.getCurrentPosition(p=>{updatePrayerTimes(p.coords.latitude,p.coords.longitude);if(!eitaaMiniAppMode)startPrayerLocationWatch()},e=>$('adhanStatus').textContent=e.code===1?'مجوز مکان رد شد؛ از تنظیمات مرورگر فعالش کنید.':'GPS در دسترس نیست؛ مکان‌یابی و اینترنت را روشن کنید.',{enableHighAccuracy:true,timeout:25000,maximumAge:60000})}
 function optionOn(id,defaultValue=false){let v=localStorage.getItem('sahroud_'+id);return v===null?defaultValue:v==='true'}
 function savePrayerSettings(){
  for(let id of ['adhanEnabled','adhanFajr','adhanDhuhr','adhanAsr','adhanMaghrib','notifySunrise','notifySunset','notifyFajr','notifyDhuhr','notifyMaghrib'])localStorage.setItem('sahroud_'+id,$(id).checked?'true':'false');
@@ -556,8 +557,8 @@ window.addEventListener('pointerdown',()=>{
 },{once:true});
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)checkAdhanTime()});
 window.addEventListener('load',()=>{
- initSettings();getGPS();startCompass();$('adhanAudio').src=ADHAN_AUDIO_URL;initPrayerMethod();
- try{let p=JSON.parse(localStorage.getItem('sahroud_prayer_location')||'null');if(p&&Number.isFinite(p.lat)&&Number.isFinite(p.lon)){if(p.timezone)prayerTimezone=p.timezone;updatePrayerTimes(p.lat,p.lon)}else locateForPrayer()}catch(e){locateForPrayer()}
+ initSettings();if(!eitaaMiniAppMode){getGPS();startCompass();}$('adhanAudio').src=ADHAN_AUDIO_URL;initPrayerMethod();
+ try{let p=JSON.parse(localStorage.getItem('sahroud_prayer_location')||'null');if(p&&Number.isFinite(p.lat)&&Number.isFinite(p.lon)){if(p.timezone)prayerTimezone=p.timezone;updatePrayerTimes(p.lat,p.lon)}else if(!eitaaMiniAppMode)locateForPrayer()}catch(e){if(!eitaaMiniAppMode)locateForPrayer()}
 });
 
 const nahjCounts={khutba:239,nameh:79,hekmat:480};
