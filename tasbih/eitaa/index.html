@@ -202,16 +202,32 @@
         if(mode){
           const proximity=[...mode.options].find(o=>o.value==='proximity');
           if(proximity)proximity.hidden=true;
-          if(mode.value==='proximity')mode.value='touch';
-        }
-        try{win.rakatMode='touch'}catch(_){}
-        doc.addEventListener('click',event=>{
-          const target=event.target;
-          if(target?.closest?.('#beadTap')){
-            recordTap();
-            try{webApp?.HapticFeedback?.impactOccurred('light')}catch(_){}
+          if(mode.value==='proximity'){
+            const savedMode=localStorage.getItem('sahroud_rakat_settings_v1');
+            mode.value='touch';
+            try{win.saveRakatSettings?.()}catch(_){}
+            // تنظیم حالت لمسی فقط برای همین اجرای برنامک است؛ تنظیم نسخه اصلی بازگردانده می‌شود.
+            try{if(savedMode===null)localStorage.removeItem('sahroud_rakat_settings_v1');else localStorage.setItem('sahroud_rakat_settings_v1',savedMode)}catch(_){}
           }
-          if(target?.closest?.('[onclick*="startCompass"]'))startEitaaCompass();
+        }
+        const bead=doc.getElementById('beadTap');
+        if(bead&&typeof win.addTas==='function'){
+          const originalAdd=win.addTas;
+          bead.removeEventListener('click',originalAdd);
+          bead.addEventListener('click',()=>{
+            const beforeCount=doc.getElementById('mainCount')?.textContent;
+            const beforePhase=doc.getElementById('phase')?.textContent;
+            originalAdd.call(win);
+            const afterCount=doc.getElementById('mainCount')?.textContent;
+            const afterPhase=doc.getElementById('phase')?.textContent;
+            if(beforeCount!==afterCount||beforePhase!==afterPhase){
+              recordTap();
+              try{webApp?.HapticFeedback?.impactOccurred('light')}catch(_){}
+            }
+          });
+        }
+        doc.addEventListener('click',event=>{
+          if(event.target?.closest?.('[onclick*="startCompass"]'))startEitaaCompass();
         },true);
         const observer=new MutationObserver(()=>{
           updateBackButton();
@@ -223,6 +239,7 @@
       }catch(_){$('platformStatus').textContent='حالت پیش‌نمایش وب'}
     }
     frame.addEventListener('load',onFrameReady);
+    if(frame.contentDocument?.readyState==='complete')onFrameReady();
     if(webApp){
       $('platformStatus').textContent='اتصال به ایتا برقرار شد';
       try{webApp.ready();webApp.expand()}catch(_){}
