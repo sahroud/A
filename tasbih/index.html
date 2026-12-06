@@ -171,6 +171,51 @@ body{font-size:17px}.brand{font-size:20px}.brand small{font-size:13px}.btn{font-
 .quranVerseBoundary{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin:0 0 9px;padding:7px 10px;border:1px solid #c9a65f;border-right:4px solid #98702a;border-radius:9px;background:linear-gradient(90deg,#fbf5e7,#f1e4c8);color:#674b18;font-size:12px;font-weight:800}.quranVerseBoundary span{display:inline-block;padding:2px 7px;border-radius:6px;background:#fffaf0;color:#315b3c}.quranVerseBoundary .boundaryType{background:#315b3c;color:#fffaf0}
 @media(max-width:560px){.quranInfoBar{gap:4px;padding:6px}.quranInfoItem{min-width:48px;padding:3px 5px}.quranInfoItem small{font-size:10px}.quranInfoItem b{font-size:12px}.quranSaveBtn{font-size:11px!important;padding:7px 9px!important;min-height:38px!important}}
 .quranPauseBtn{background:linear-gradient(145deg,#cba95f,#94702f)!important;color:#fff!important}.verseTools{flex-wrap:wrap}.quranPauseBtn{min-width:94px}
+
+/* SAHROUD mobile fit + Quran reader polish, Dec 2026 */
+html,body{width:100%;max-width:100%;overflow-x:hidden}
+body{min-width:0}
+.app{width:100%;max-width:760px;min-width:0;margin-inline:auto;padding-left:clamp(10px,3vw,16px);padding-right:clamp(10px,3vw,16px);padding-bottom:calc(24px + env(safe-area-inset-bottom))}
+.page,.panel,.tile,.quranPanel,.quranWorkspace,.quranContent{min-width:0;max-width:100%}
+img,svg,video,iframe{max-width:100%}
+.head,.brand,.brandLine{min-width:0;max-width:100%}
+.brandLine{flex-wrap:wrap;gap:6px 10px}
+.appTitle{white-space:normal;overflow-wrap:anywhere;font-size:clamp(20px,5.5vw,30px);line-height:1.75}
+.quranInfoBar{flex-wrap:wrap;white-space:normal;overflow:visible;justify-content:space-between;gap:7px}
+.quranInfoItem{flex:1 1 20%;min-width:0;padding:5px 3px}
+.quranInfoItem small{font-size:13px}
+.quranInfoItem b{font-size:clamp(15px,4vw,18px);overflow-wrap:anywhere}
+.quranSaveBtn{flex:1 1 100%;font-size:14px!important;min-height:44px!important}
+.quranMetaNote{font-size:13px;line-height:2;overflow-wrap:anywhere}
+.quranPickers{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.quranPickerBtn{min-width:0;overflow-wrap:anywhere}
+.quranPickerBtn span{font-size:13px}
+.quranPickerBtn b{font-size:16px;line-height:1.8}
+.quranPanel .arabic,#quran .arabic{font-size:clamp(30px,7vw,37px);line-height:2.15;overflow-wrap:anywhere}
+.quranPanel .translation,#quran .translation{font-size:clamp(16px,4.2vw,19px);line-height:2.2;overflow-wrap:anywhere}
+#quran .quranSelectTitle{font-size:18px!important}
+#quran .quranLabel{font-size:16px!important}
+#quran select{max-width:100%;min-width:0}
+#quran .readerTop{flex-wrap:wrap}
+#quran .readerTop .btn{flex:1 1 auto}
+#quran .quranWorkspace{grid-template-columns:minmax(66px,82px) minmax(0,1fr);gap:7px;width:100%}
+#quran .surahSidebar{min-width:0;max-width:100%}
+#quran .surahItem{font-size:13px;overflow-wrap:anywhere}
+#quran .surahItem b{font-size:13px}
+#quran .surahItem span{font-size:12px;min-width:16px}
+#quran .quranContent{min-width:0;width:100%}
+#quran .verse{min-width:0;max-width:100%;overflow-wrap:anywhere}
+#quran .verseTools{justify-content:center}
+#quran .verseTools button{font-size:13px;max-width:100%}
+#quranStart{display:none!important}
+@media(max-width:380px){
+ .app{padding-left:9px;padding-right:9px}
+ .quranInfoItem{flex-basis:42%}
+ #quran .quranWorkspace{grid-template-columns:64px minmax(0,1fr);gap:5px}
+ #quran .surahItem{padding:7px 2px;font-size:12px}
+ #quran .surahItem b{font-size:12px}
+ .quranPickers{grid-template-columns:1fr}
+}
 </style></head><body><main class="app"><header class="head"><div class="brand"><div class="brandLine"><span class="brandName">SAHROUD TASBIH</span><span class="appTitle">همراه شما در ذکر، نماز و تلاوت</span></div><small>ذکر، تلاوت و نیایش روزانه</small></div><div class="seal">﷽</div></header>
 <section id="home" class="page active">
 <div class="homeVerseBg" aria-hidden="true"><div>أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ</div><small>آگاه باشید که با یاد خدا دل‌ها آرام می‌گیرد</small></div><div class="homeInfoRow"><section class="panel prayerPanel" id="prayerPanel"><div class="prayerHead"><span>🕌 اوقات شرعی محل شما</span><small id="prayerPlace">در انتظار تعیین موقعیت</small></div><div class="prayerTimes"><div><small>اذان صبح</small><b id="pFajr">—:—</b></div><div><small>طلوع آفتاب</small><b id="pSunrise">—:—</b></div><div><small>اذان ظهر</small><b id="pDhuhr">—:—</b></div><div><small>اذان مغرب</small><b id="pMaghrib">—:—</b></div></div></section><section class="panel todayCalendar" id="todayCalendar" aria-label="تقویم امروز"><div class="calendarHead">📅 تقویم امروز</div><div class="calendarLine"><span>روز هفته</span><b id="todayWeekday">—</b></div><div class="calendarLine"><span>تاریخ شمسی</span><b id="todaySolar">—</b></div><div class="calendarLine"><span>تاریخ قمری</span><b id="todayLunar">—</b></div></section></div>
@@ -179,7 +224,7 @@ body{font-size:17px}.brand{font-size:20px}.brand small{font-size:13px}.btn{font-
 <button class="tile mainTile" onclick="page('qibla')"><span>🧭</span><b>قبله‌نما</b><small>یافتن جهت قبله با موقعیت و حسگر گوشی</small></button>
 <button class="tile" onclick="openStudy('quran')"><span>۞</span><b>قرآن کریم</b><small>متن عربی، ترجمه مکارم و تلاوت استاد پرهیزگار</small></button>
 <button class="tile" onclick="openStudy('nahj')"><span>📜</span><b>نهج‌البلاغه</b><small>خطبه‌ها، نامه‌ها و حکمت‌ها با ترجمه فارسی</small></button>
-<button class="tile" onclick="continueStudy()"><span>🔖</span><b>ادامه مطالعه</b><small>بازگشت به آخرین محل مطالعه در قرآن یا نهج‌البلاغه</small></button>
+
 <button class="tile" onclick="page('dhikr')"><span>🤲</span><b>اذکار و شمارنده</b><small>شمارش مستقل اذکار دلخواه</small></button><button class="tile mainTile" onclick="page('rakat')"><span>🕌</span><b>رکعت‌شمار و مکبر نماز</b><small>شمارش لمسی یا مجاورت · قبله‌نما و مکبر صوتی</small></button><button class="tile" onclick="page('settings')"><span>⚙️</span><b>تنظیمات</b><small>تنظیم اذان، قرآن، نهج‌البلاغه و قبله‌نما</small></button>
 </div></section>
 
@@ -236,10 +281,10 @@ const names=['فاتحه','بقره','آل عمران','نساء','مائده','
 const $=id=>document.getElementById(id),fa=n=>Number(n).toLocaleString('fa-IR');let currentPage='home',pageChanging=false,ignoreStudyScrollUntil=0;
 function saveAppState(){try{const fields={};document.querySelectorAll('input[id],select[id],textarea[id]').forEach(e=>{if(e.type==='password')return;fields[e.id]=e.type==='checkbox'||e.type==='radio'?e.checked:e.value});const q=$('qAudio');if(q&&currentPage==='quran')saveQuranPlaybackState();localStorage.setItem('sahroud_app_state_v2',JSON.stringify({page:currentPage,fields,scrollY:window.scrollY,readerVisible:!!($('quranReader')&&$('quranReader').style.display!=='none'),quranMode:$('quranReader')?.dataset.mode||'text',savedAt:Date.now()}))}catch(e){}}
 function restoreAppFields(st){if(!st||!st.fields)return;Object.entries(st.fields).forEach(([id,v])=>{const e=$(id);if(!e)return;if(e.type==='checkbox'||e.type==='radio')e.checked=!!v;else e.value=v})}
-function page(id,fromPop=false){if(!$(id))return;if(currentPage&&currentPage!==id)saveAppState();document.querySelectorAll('.page').forEach(x=>x.classList.remove('active'));$(id).classList.add('active');currentPage=id;ignoreStudyScrollUntil=Date.now()+1200;if(!fromPop){try{history.pushState({sahroudPage:id},'','#'+id)}catch(e){}}scrollTo(0,0);if(id==='rakat'&&!rakatRunning&&!rakatPrayerSelected)rakatStart();if(id==='home'&&$('qAudio')&&!$('qAudio').paused){$('miniAudio').style.display='flex'}else if(id==='quran'){$('miniAudio').style.display='none'}if(id==='quran'){$('quranStart').style.display='block';$('quranReader').style.display='none';}if(id==='nahj'){if(readSaved('sahroud_study_nahj'))restoreNahjStudy();else loadNahj(false)}saveAppState()}
+function page(id,fromPop=false){if(!$(id))return;if(currentPage&&currentPage!==id)saveAppState();document.querySelectorAll('.page').forEach(x=>x.classList.remove('active'));$(id).classList.add('active');currentPage=id;ignoreStudyScrollUntil=Date.now()+1200;if(!fromPop){try{history.pushState({sahroudPage:id},'','#'+id)}catch(e){}}window.scrollTo(0,0);if(id==='rakat'&&!rakatRunning&&!rakatPrayerSelected)rakatStart();if(id==='home'&&$('qAudio')&&!$('qAudio').paused){$('miniAudio').style.display='flex'}else if(id==='quran'){$('miniAudio').style.display='none';$('quranStart').style.display='none';$('quranReader').style.display='block';enterQuranMode('text',true);}if(id==='nahj'){if(readSaved('sahroud_study_nahj'))restoreNahjStudy();else loadNahj(false)}saveAppState()}
 function openStudy(id){page(id)}
 function enterQuranMode(mode='text',goLast=false){$('quranStart').style.display='none';$('quranReader').style.display='block';updateQuranInfo(currentSurah,currentAyah);$('audioBar').style.display='flex';$('quranReader').dataset.mode='text';if(!quranListReady)renderJuzList();document.querySelectorAll('.quranListPanel').forEach(x=>x.hidden=true);if(goLast){goLastReadAyah()}else{stopAudio();$('qcontent').innerHTML='';$('playSurahBtn').disabled=true;$('playJuzBtn').disabled=true;$('juzTranslationControl').hidden=true;$('selectedSurahLabel').textContent='انتخاب سوره ▾';$('selectedJuzLabel').textContent='انتخاب جزء ▾';$('qstatus').textContent='ابتدا از فهرست بالا یک سوره یا جزء را انتخاب کنید؛ تا پیش از انتخاب، آیه‌ای نمایش داده نمی‌شود.';currentStudyMode='surah';currentJuzAyahs=[];}}
-function returnQuranHome(){stopAudio();$('quranReader').style.display='none';$('quranStart').style.display='block'}
+function returnQuranHome(){stopAudio();page('home')}
 function renderSurahSidebar(){let box=$('surahSidebar');if(!box)return;let keep=box.scrollTop;box.innerHTML='<div class="surahListTitle">فهرست سوره‌ها</div>'+names.map((n,i)=>'<button type="button" class="surahItem" onclick="selectSurahFromList('+(i+1)+')"><span>'+fa(i+1)+'</span><b>'+n+'</b></button>').join('');box.scrollTop=keep}
 function selectSurahFromList(ch){let saved=readSaved('sahroud_study_quran'),target=saved&&Number(saved.surah)===ch?Math.max(1,Number(saved.ayah)||1):1;$('surah').value=ch;currentSurah=ch;currentAyah=target;currentStudyMode='surah';showSurah(ch).then(()=>{let verse=$('verse-'+ch+'-'+target);if(verse){document.querySelectorAll('.verse.current-reading').forEach(x=>x.classList.remove('current-reading'));verse.classList.add('current-reading');verse.scrollIntoView({block:'start',behavior:'smooth'})}saveQuranStudy(false)})}
 function goLastReadAyah(){let p=readSaved('sahroud_study_quran');if(!p){$('qstatus').textContent='هنوز آیه‌ای برای ادامه مطالعه ذخیره نشده است.';return}if(currentPage!=='quran')page('quran');$('quranStart').style.display='none';$('quranReader').style.display='block';restoreQuranStudy()}
