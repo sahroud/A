@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
-<title>نبرد تانک - نسخه 2.0.0</title>
+<title>نبرد تانک - نسخه 2.0.1</title>
 <meta name="application-name" content="نبرد تانک">
 <meta property="og:title" content="نبرد تانک">
 <style>
@@ -13,21 +13,23 @@ canvas{display:block;width:100%;height:100%;background:#c6a96b}
 #ui{position:fixed;z-index:2;top:10px;left:12px;color:#fff;font-size:21px;text-shadow:0 2px 4px #000;pointer-events:none;display:flex;gap:15px;background:#101810b8;padding:5px 15px;border-radius:8px}
 #help{position:fixed;bottom:9px;left:50%;transform:translateX(-50%);z-index:2;padding:7px 12px;border-radius:10px;background:#101810b8;color:#fff;font-size:13px;white-space:nowrap;pointer-events:none}
 #over{position:fixed;inset:0;display:none;place-items:center;background:#000a;z-index:5}
-.panel{background:#171d18;color:white;text-align:center;padding:25px 34px;border:2px solid #9a2929;border-radius:16px;box-shadow:0 8px 32px #000;font-size:34px}
-.panel small{display:block;font-size:15px;margin:12px 0 20px;color:#ddd}
+.panel{background:linear-gradient(145deg,#202a22,#101510);color:white;text-align:center;padding:clamp(18px,4vw,30px) clamp(18px,5vw,38px);border:2px solid #d6a53a;border-radius:18px;box-shadow:0 8px 32px #000;font-size:clamp(25px,5vw,36px);width:min(92vw,520px);max-height:90vh;overflow:auto}
+.panel small{display:block;font-size:clamp(14px,2.7vw,17px);line-height:1.9;margin:12px 0 20px;color:#eee}
+.panel .festival{display:block;color:#ffd76b;font-weight:bold;font-size:clamp(16px,3vw,20px);margin-top:13px}
+.panel .producer{display:block;color:#fff;font-size:clamp(15px,2.8vw,18px);margin-top:5px}
 button{border:0;border-radius:10px;padding:11px 24px;background:#1976d2;color:#fff;font-size:19px}
 </style>
 </head>
 <body>
-<div id="ui"><div>نسخه: 2.0.0</div><div>جان: <span id="hp">❤️❤️❤️</span></div><div>| امتیاز: <span id="score">۰</span></div></div>
+<div id="ui"><div>نسخه: 2.0.1</div><div>جان: <span id="hp">❤️❤️❤️</span></div><div>| امتیاز: <span id="score">۰</span></div></div>
 <div id="help"> • حمله کنید...</div>
-<div id="over"><div class="panel">باختی! 💥<small>نسخه 2.0.0 · تانک آبی از بین رفت... یادت باشه لمس/کلیک: شلیک به جهت لمس • دوبار لمس: حرکت به آن نقطه </small><button onclick="location.reload()">دوباره بازی</button></div></div>
+<div id="over"><div class="panel">پایان نبرد 💥<small>تانک آبی از میدان خارج شد؛ اما هر شکست، آغاز تجربه‌ای تازه برای پیروزی بعدی است.<span class="festival">جشنواره فرهنگی و هنری ۱۴۰۵</span><span class="producer">تهیه‌کننده: علی نوری</span></small><button onclick="location.reload()">شروع دوباره</button></div></div>
 <canvas id="c"></canvas>
 <script>
 const c=document.getElementById('c'),ctx=c.getContext('2d'),hp=document.getElementById('hp'),scoreEl=document.getElementById('score'),over=document.getElementById('over');
-const GAME_VERSION="2.0.0";
+const GAME_VERSION="2.0.1";
 let W=innerWidth,H=innerHeight,D=Math.min(devicePixelRatio||1,2),last=0,gameOver=false,lives=3,score=0;
-let player={x:W/2,y:H/2,tx:W/2,ty:H/2,speed:4,fireLock:0};
+let player={x:W/2,y:H/2,tx:W/2,ty:H/2,speed:4,fireLock:0,turretAng:0,aimX:W/2+100,aimY:H/2,aimPending:false};
 let foes=[],shots=[],pShot=null,releasedShots=[],mines=[],fx=[],healBoxes=[],barbed=[],bunkers=[];
 let lastTap=0,tapX=0,tapY=0,spawnClock=0,mineClock=0,healClock=0,barbedClock=0,bunkerClock=0,clock=0;
 let chainPhase=0,playerMoving=false,lastPlayerX=player.x,lastPlayerY=player.y,collisionCooldown=0,blastFlash=0;
@@ -84,6 +86,8 @@ function tank(x,y,s,col,ang=0){
  let g=ctx.createLinearGradient(0,-s*.3,0,s*.3);g.addColorStop(0,'#ffffff30');g.addColorStop(.48,col);g.addColorStop(1,'#00000035');
  rr(-s*.57,-s*.30,s*1.14,s*.60,s*.15,g,'#111814');
  rr(s*.29,-s*.22,s*.19,s*.44,s*.07,'#ffffff18','#ffffff20');
+ // برجک و لوله مستقل از بدنه می‌چرخند تا دقیقاً به سمت هدف نشانه بروند.
+ ctx.rotate((arguments.length>5?arguments[5]:ang)-ang);
  rr(-s*.24,-s*.25,s*.57,s*.50,s*.16,col,'#1b211c');
  ctx.fillStyle='#ffffff26';ctx.beginPath();ctx.ellipse(-s*.015,-s*.13,s*.18,s*.07,0,0,TAU);ctx.fill();
  ctx.fillStyle='#202722';ctx.beginPath();ctx.arc(-s*.02,0,s*.16,0,TAU);ctx.fill();
@@ -331,9 +335,20 @@ function spawnGoliath(x,y){add(0,x,y,true)}
 
 function fire(x,y){
  if(clock<player.fireLock||gameOver)return;
- let a=Math.atan2(y-player.y,x-player.x);
- pShot={x:player.x+Math.cos(a)*23,y:player.y+Math.sin(a)*23,vx:Math.cos(a)*5.8,vy:Math.sin(a)*5.8,player:true};
- shotSound();
+ player.aimX=x;player.aimY=y;
+ player.aimPending=true;
+}
+function angleDelta(target,current){return Math.atan2(Math.sin(target-current),Math.cos(target-current))}
+function updatePlayerTurret(dt){
+ const desired=Math.atan2(player.aimY-player.y,player.aimX-player.x);
+ const delta=angleDelta(desired,player.turretAng);
+ const turnRate=.012*(dt||16.67);
+ player.turretAng+=clamp(delta,-turnRate,turnRate);
+ if(player.aimPending&&Math.abs(delta)<.075&&clock>=player.fireLock&&!pShot){
+  const a=player.turretAng;
+  pShot={x:player.x+Math.cos(a)*23,y:player.y+Math.sin(a)*23,vx:Math.cos(a)*5.8,vy:Math.sin(a)*5.8,player:true};
+  player.aimPending=false;shotSound();
+ }
 }
 c.addEventListener('pointerdown',e=>{
  startMotorAudio();
@@ -486,6 +501,7 @@ function frame(ts){
  let stuck=nearWire(player.x,player.y,20)||nearBunker(player.x,player.y,20);
  if(d>5&&!stuck){player.x+=dx/d*player.speed*dt/16.67;player.y+=dy/d*player.speed*dt/16.67}
  player.x=clamp(player.x,24,W-24);player.y=clamp(player.y,30,H-30);
+ updatePlayerTurret(dt);
 
  if(pShot){
   let absorber=foes.find(e=>e.type===13);
@@ -707,7 +723,7 @@ function render(){
  if(pShot)bullet(pShot);shots.forEach(bullet);releasedShots.forEach(b=>bullet({...b,player:true}));
  fx.forEach(p=>{ctx.globalAlpha=clamp(p.life/700,0,1);ctx.fillStyle=p.hot?(p.life>450?'#fff0a0':'#e65b20'):'#666b6b';ctx.beginPath();ctx.arc(p.x,p.y,p.r*(p.hot?1.15:1),0,TAU);ctx.fill();ctx.globalAlpha=1});
  if(blastFlash>0){ctx.fillStyle='rgba(255,210,130,'+(blastFlash/650)+')';ctx.fillRect(0,0,W,H)}
- tank(player.x,player.y,38,'#1976d2',Math.atan2(player.ty-player.y,player.tx-player.x));
+ tank(player.x,player.y,38,'#1976d2',Math.hypot(player.tx-player.x,player.ty-player.y)>5?Math.atan2(player.ty-player.y,player.tx-player.x):0,player.turretAng);
 
  if(smokePhase==='smoke'){
   ctx.fillStyle='rgba(0,0,0,.600)';ctx.fillRect(0,0,W,H);
