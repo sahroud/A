@@ -728,7 +728,7 @@ function render(){
  if(smokePhase==='smoke'){
   ctx.fillStyle='rgba(0,0,0,.600)';ctx.fillRect(0,0,W,H);
   foes.filter(e=>e.type===0).forEach(e=>{ctx.save();ctx.globalAlpha=.38;goliath(e);ctx.restore()});
-  ctx.save();ctx.globalAlpha=.38;tank(player.x,player.y,38,'#1976d2',Math.atan2(player.ty-player.y,player.tx-player.x));ctx.restore();
+  ctx.save();ctx.globalAlpha=.38;tank(player.x,player.y,38,'#1976d2',Math.hypot(player.tx-player.x,player.ty-player.y)>5?Math.atan2(player.ty-player.y,player.tx-player.x):0,player.turretAng);ctx.restore();
   if(pShot)bullet(pShot);shots.forEach(bullet);releasedShots.forEach(b=>bullet({...b,player:true}));
  }
 
