@@ -47,12 +47,12 @@ jobs:
           "$ANDROID_HOME/build-tools/35.0.0/aapt" dump badging "$APK" | head -n 8
           "$ANDROID_HOME/build-tools/35.0.0/apksigner" verify --verbose "$APK"
           mkdir -p dist
-          cp "$APK" dist/SAHROUD-Nabard-Tank-v2.0.0.apk
+          cp "$APK" dist/SAHROUD-Nabard-Tank-v2.0.1.apk
           sha256sum "$APK" > dist/SHA256SUMS.txt
       - name: Upload APK artifact
         uses: actions/upload-artifact@v4
         with:
-          name: SAHROUD-Nabard-Tank-v2.0.0
+          name: SAHROUD-Nabard-Tank-v2.0.1
           path: dist/*
           if-no-files-found: error
           retention-days: 30
