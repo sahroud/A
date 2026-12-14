@@ -912,7 +912,7 @@ function writeAyahNotes(list){try{localStorage.setItem('sahroud_quran_notes_v1',
 function startAyahNote(ch,ay){
  const verse=$('verse-'+ch+'-'+ay);if(!verse)return;
  const arabic=verse.querySelector('.arabic')?.innerText||'';
- const translation=verse.querySelector('.translation')?.innerText||$('meaning-'+ch+'-'+ay)?.innerText||'';
+ const translation=verse.querySelector('.translation')?.textContent?.trim()||$('meaning-'+ch+'-'+ay)?.textContent?.trim()||'';
  ayahNoteDraft={surah:Number(ch),ayah:Number(ay),arabic,translation};
  editingAyahNoteId=null;
  page('notes');renderAyahNotes();
