@@ -240,13 +240,34 @@ img,svg,video,iframe{max-width:100%}
   #home .tile small{font-size:16px;line-height:2}
 }
 
-</style></head><body><main class="app"><header class="head"><div class="brand"><div class="brandLine"><span class="brandName">SAHROUD TASBIH</span><span class="appTitle">همراه شما در ذکر، نماز و تلاوت</span></div><small>ذکر، تلاوت و نیایش روزانه</small></div><div class="seal">﷽</div></header>
+
+/* Tasbih 1.1.0: Quran verse notes and version label */
+.versionBadge{display:inline-flex;align-items:center;padding:4px 9px;border:1px solid #c49a4a;border-radius:20px;background:#fff8e9;color:#765522;font:700 12px Tahoma,Arial,sans-serif;white-space:nowrap}
+.noteAyahBtn{font-size:13px!important;min-height:40px!important}
+.noteEditor{border:1px solid #c7a45e;border-radius:16px;background:#fffaf0;padding:14px;margin:12px 0}
+.noteEditor h3{margin:0 0 10px;color:#214b35;font-size:19px}
+.noteVersePreview{padding:12px;border-radius:12px;background:#f3ead7;color:#314b37;line-height:2;margin:8px 0 12px}
+.noteVersePreview .noteArabic{font-family:"Traditional Arabic","Noto Naskh Arabic",serif;font-size:27px;text-align:center;line-height:2.2}
+.noteVersePreview .noteTranslation{font-size:16px;line-height:2;text-align:justify;margin-top:8px}
+.noteLabel{display:block;color:#6b5428;font-weight:800;margin:8px 0 3px}
+#noteDescriptionInput{min-height:110px;resize:vertical;line-height:2}
+.noteCard{border:1px solid #dfd0ae;border-radius:15px;background:linear-gradient(145deg,#fffdf7,#f5ecd9);padding:13px;margin:12px 0}
+.noteCard h3{margin:0 0 7px;color:#214b35;font-size:19px}
+.noteCard .noteMeta{font-size:13px;color:#8a6b32;margin-bottom:8px}
+.noteCard .noteArabic{font-family:"Traditional Arabic","Noto Naskh Arabic",serif;font-size:25px;line-height:2;text-align:center;color:#214b35}
+.noteCard .noteTranslation{font-size:16px;line-height:2;color:#655a45;margin-top:7px}
+.noteCard .noteDescription{font-size:16px;line-height:2;color:#453f33;white-space:pre-wrap;margin-top:9px;padding-top:8px;border-top:1px dashed #d8c79f}
+.noteCard .actions{justify-content:flex-start}
+@media(max-width:560px){.versionBadge{font-size:12px}.noteCard .actions .btn{font-size:15px!important;min-height:44px}.noteVersePreview .noteArabic{font-size:25px}}
+#quranStart{display:none!important}
+
+</style></head><body><main class="app"><header class="head"><div class="brand"><div class="brandLine"><span class="brandName">SAHROUD TASBIH</span><span class="versionBadge">نسخه 1.1.0</span><span class="appTitle">همراه شما در ذکر، نماز و تلاوت</span></div><small>ذکر، تلاوت و نیایش روزانه</small></div><div class="seal">﷽</div></header>
 <section id="home" class="page active">
 <div class="homeVerseBg" aria-hidden="true"><div>أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ</div><small>آگاه باشید که با یاد خدا دل‌ها آرام می‌گیرد</small></div><div class="homeInfoRow"><section class="panel prayerPanel" id="prayerPanel"><div class="prayerHead"><span>🕌 اوقات شرعی محل شما</span><small id="prayerPlace">در انتظار تعیین موقعیت</small></div><div class="prayerTimes"><div><small>اذان صبح</small><b id="pFajr">—:—</b></div><div><small>طلوع آفتاب</small><b id="pSunrise">—:—</b></div><div><small>اذان ظهر</small><b id="pDhuhr">—:—</b></div><div><small>اذان مغرب</small><b id="pMaghrib">—:—</b></div></div></section><section class="panel todayCalendar" id="todayCalendar" aria-label="تقویم امروز"><div class="calendarHead">📅 تقویم امروز</div><div class="calendarLine"><span>روز هفته</span><b id="todayWeekday">—</b></div><div class="calendarLine"><span>تاریخ شمسی</span><b id="todaySolar">—</b></div><div class="calendarLine"><span>تاریخ قمری</span><b id="todayLunar">—</b></div></section></div>
 <div class="homeLabel">درگاه نیایش</div><div class="grid homeGrid">
 <button class="tile mainTile" onclick="page('tasbih')"><span>📿</span><b>تسبیح</b><small>تسبیحات حضرت زهرا (س)<br>۳۴ · ۳۳ · ۳۳</small></button>
 <button class="tile mainTile" onclick="page('qibla')"><span>🧭</span><b>قبله‌نما</b><small>یافتن جهت قبله با موقعیت و حسگر گوشی</small></button>
-<button class="tile" onclick="openStudy('quran')"><span>۞</span><b>قرآن کریم</b><small>متن عربی، ترجمه مکارم و تلاوت استاد پرهیزگار</small></button>
+<button class="tile" onclick="openStudy('quran')"><span>۞</span><b>قرآن کریم</b><small>متن عربی، ترجمه مکارم و تلاوت استاد پرهیزگار</small></button><button class="tile" onclick="openAyahNotes()"><span>📝</span><b>یادداشت‌های قرآنی</b><small>آیات منتخب، ترجمه و توضیحات شخصی</small></button>
 <button class="tile" onclick="openStudy('nahj')"><span>📜</span><b>نهج‌البلاغه</b><small>خطبه‌ها، نامه‌ها و حکمت‌ها با ترجمه فارسی</small></button>
 
 <button class="tile" onclick="page('dhikr')"><span>🤲</span><b>اذکار و شمارنده</b><small>شمارش مستقل اذکار دلخواه</small></button><button class="tile mainTile" onclick="page('rakat')"><span>🕌</span><b>رکعت‌شمار و مکبر نماز</b><small>شمارش لمسی یا مجاورت · قبله‌نما و مکبر صوتی</small></button><button class="tile" onclick="page('settings')"><span>⚙️</span><b>تنظیمات</b><small>تنظیم اذان، قرآن، نهج‌البلاغه و قبله‌نما</small></button>
@@ -296,6 +317,8 @@ img,svg,video,iframe{max-width:100%}
 <div class="audioBar" id="audioBar"><div class="audioBarTitle">🎧 تلاوت استاد شهریار پرهیزگار</div><div class="audioActionRow"><button class="btn" id="playSurahBtn" onclick="playSurah()" disabled>▶ پخش سوره</button><button class="btn gold" id="playJuzBtn" onclick="playJuz()" disabled>▶ پخش جزء</button><button class="btn light" onclick="stopAudio()">■ توقف</button></div><div id="juzTranslationControl" hidden><button class="btn meaningToggle" id="juzMeaningBtn" onclick="toggleJuzTranslations()">نمایش ترجمه همه آیات</button></div><span id="audioStatus" class="status">ابتدا سوره یا جزء را انتخاب کنید.</span><div id="quranAudioDiag" hidden style="margin:10px 0;padding:12px;border:2px solid #b66b35;border-radius:13px;background:#fff0df;color:#58351f;font-size:13px;line-height:2;white-space:pre-wrap"><b>گزارش عیب‌یابی پخش قرآن</b><div id="quranAudioDiagText"></div><button class="btn gold" style="margin-top:8px" onclick="copyQuranAudioDiag()">کپی گزارش برای ارسال</button></div><div class="speedRow"><span class="muted">سرعت:</span><button class="btn light speedBtn" data-rate="1" onclick="setSpeed(1)">۱×</button><button class="btn light speedBtn" data-rate="1.5" onclick="setSpeed(1.5)">۱٫۵×</button><button class="btn light speedBtn" data-rate="2" onclick="setSpeed(2)">۲×</button></div></div><audio id="qAudio" preload="none"></audio>
 <div class="actions"><button class="btn light" onclick="downloadAll()">ذخیره متن برای استفاده آفلاین</button></div><div class="progress" style="margin-top:12px"><i id="dlbar"></i></div><div id="qstatus" class="status">برای شروع، یک سوره یا جزء را انتخاب کنید.</div><div id="qcontent" class="quranContent"></div>
 </div></div></section>
+
+<section id="notes" class="page"><button class="btn light back" onclick="page('home')">↩ بازگشت به برنامه</button><h2 class="title">یادداشت‌های قرآنی</h2><div class="panel quranPanel"><p class="status">آیات منتخب همراه ترجمه ذخیره می‌شوند. برای هر آیه می‌توانید عنوان و توضیح دلخواه بنویسید.</p><div id="noteEditor" class="noteEditor" hidden><h3 id="noteEditorTitle">ذخیره آیه</h3><div id="noteVersePreview" class="noteVersePreview"></div><label class="noteLabel" for="noteTitleInput">نام یا عنوان یادداشت</label><input id="noteTitleInput" class="field" maxlength="100" placeholder="مثلاً آیه آرامش قلب"><label class="noteLabel" for="noteDescriptionInput">توضیحات شخصی</label><textarea id="noteDescriptionInput" class="field" rows="4" maxlength="3000" placeholder="برداشت، نکته یا توضیح خود را بنویسید…"></textarea><div class="actions"><button class="btn gold" onclick="saveAyahNoteForm()">ذخیره</button><button class="btn light" onclick="cancelAyahNote()">انصراف</button></div></div><div id="notesList"></div></div></section>
 
 <section id="nahj" class="page"><button class="btn light back" onclick="page('home')">↩ بازگشت به برنامه</button><h2 class="title">نهج‌البلاغه</h2><div class="panel quranPanel"><div class="quranIntro">کلام امیرالمؤمنین علی (ع)</div><div class="nahjControls"><select id="nahjType" class="field" onchange="updateNahjRange();loadNahj()"><option value="khutba">خطبه‌ها</option><option value="nameh">نامه‌ها</option><option value="hekmat">حکمت‌ها</option></select><select id="nahjNumber" class="field" onchange="loadNahj()"></select></div><div id="nahjSelection" role="status" aria-live="polite" style="margin:10px 0;padding:11px 13px;border:1px solid #c9b477;border-radius:11px;background:#fff9e9;color:#493719;font-weight:700;text-align:center">انتخاب شما: همه خطبه‌ها</div><div id="nahjStatus" class="status">در حال آماده‌سازی…</div><div class="nahjTools" style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:10px 0"><button class="btn light" onclick="saveNahjBookmark()">★ ذخیره این مطلب</button><button class="btn light" onclick="showNahjBookmarks()">مطالب ذخیره‌شده</button><input id="nahjSearch" class="field" placeholder="جست‌وجوی عبارت در نهج‌البلاغه…" style="grid-column:1/-1;min-width:0"><button class="btn gold" onclick="searchNahjSource()" style="grid-column:1/-1">جست‌وجو در متن کامل نهج‌البلاغه ↗</button></div><div id="nahjBookmarks" hidden class="status" style="text-align:right"></div><div id="nahjContent"></div></div></section>
 <div id="miniAudio" style="display:none;position:fixed;bottom:10px;left:10px;right:10px;z-index:20;max-width:730px;margin:auto;background:#173d2c;color:#fff4dc;border:1px solid #c49a4a;border-radius:15px;padding:9px;box-shadow:0 5px 20px #0003;align-items:center;justify-content:space-between;gap:8px"><span id="miniAudioText" style="font-size:11px">تلاوت در حال پخش است</span><div style="display:flex;gap:6px"><button class="btn gold" onclick="page('quran')">بازگشت به قرآن</button><button class="btn light" onclick="stopAudio();$('miniAudio').style.display='none'">توقف</button></div></div>
@@ -399,7 +422,7 @@ async function showSurah(ch){
  stopAudio();currentStudyMode='surah';currentSurah=Number(ch);$('surah').value=currentSurah;currentJuzAyahs=[];$('playJuzBtn').disabled=true;$('playSurahBtn').disabled=true;$('qstatus').textContent='در حال دریافت سوره…';$('qcontent').innerHTML='';
  try{
   let tasks=[getSurahData(currentSurah)];if(currentSurah>1)tasks.push(loadSurahAyahMeta(currentSurah-1));let d=(await Promise.all(tasks))[0];
-  $('qcontent').innerHTML=d.ar.map((a,i)=>'<div class="verse" id="verse-'+currentSurah+'-'+(i+1)+'">'+quranBoundaryLabel(currentSurah,i+1)+'<small>آیه '+fa(i+1)+'</small><div class="arabic" id="arabic-'+currentSurah+'-'+(i+1)+'">'+a.trim().split(/\s+/).map((w,j)=>'<span class="qword" data-word="'+j+'">'+esc(w)+'</span>').join(' ')+'</div><div class="verseTools"><span class="muted">آیه '+fa(i+1)+'</span><button class="btn light" onclick="playAyah('+currentSurah+','+(i+1)+')">▶ پخش آیه</button><button class="btn gold quranPauseBtn" data-surah="'+currentSurah+'" data-ayah="'+(i+1)+'" onclick="toggleQuranPause('+currentSurah+','+(i+1)+')">Ⅱ مکث</button><button class="btn meaningToggle" onclick="toggleMeaning(this)">معنی</button></div><div class="translation" id="meaning-'+currentSurah+'-'+(i+1)+'">'+esc(d.fa[i])+'</div></div>').join('');
+  $('qcontent').innerHTML=d.ar.map((a,i)=>'<div class="verse" id="verse-'+currentSurah+'-'+(i+1)+'">'+quranBoundaryLabel(currentSurah,i+1)+'<small>آیه '+fa(i+1)+'</small><div class="arabic" id="arabic-'+currentSurah+'-'+(i+1)+'">'+a.trim().split(/\s+/).map((w,j)=>'<span class="qword" data-word="'+j+'">'+esc(w)+'</span>').join(' ')+'</div><div class="verseTools"><span class="muted">آیه '+fa(i+1)+'</span><button class="btn light" onclick="playAyah('+currentSurah+','+(i+1)+')">▶ پخش آیه</button><button class="btn gold quranPauseBtn" data-surah="'+currentSurah+'" data-ayah="'+(i+1)+'" onclick="toggleQuranPause('+currentSurah+','+(i+1)+')">Ⅱ مکث</button><button class="btn meaningToggle" onclick="toggleMeaning(this)">معنی</button><button class="btn light noteAyahBtn" onclick="startAyahNote('+currentSurah+','+(i+1)+')">☆ یادداشت</button></div><div class="translation" id="meaning-'+currentSurah+'-'+(i+1)+'">'+esc(d.fa[i])+'</div></div>').join('');
   $('playSurahBtn').disabled=false;$('playJuzBtn').disabled=true;$('juzTranslationControl').hidden=true;$('selectedSurahLabel').textContent='سوره '+fa(currentSurah)+' · '+names[currentSurah-1]+' ▾';$('audioBar').style.display='flex';$('qstatus').textContent='سوره '+names[currentSurah-1]+' آماده مطالعه و پخش است.';currentAyah=1;updateQuranInfo(currentSurah,currentAyah);
   if(currentAyah===1){let first=$('verse-'+currentSurah+'-1');if(first&&!readSaved('sahroud_study_quran'))first.classList.add('current-reading')}
  }catch(e){$('qstatus').textContent='دریافت سوره ناموفق بود؛ اتصال اینترنت را بررسی کنید. '+e.message}
@@ -415,7 +438,7 @@ async function loadJuz(j=Number($('juzSelect').value),save=true){
   currentJuzAyahs=await getJuzData(currentJuz);if(!currentJuzAyahs.length)throw Error('متنی برای این جزء دریافت نشد');
   if(currentJuzAyahs[0].surah>1)await loadSurahAyahMeta(currentJuzAyahs[0].surah-1);
   let firstSurah=currentJuzAyahs[0].surah;$('surah').value=firstSurah;currentSurah=firstSurah;currentAyah=currentJuzAyahs[0].ayah;
-  $('qcontent').innerHTML=currentJuzAyahs.map((x,i)=>'<div class="verse" id="verse-'+x.surah+'-'+x.ayah+'">'+quranBoundaryLabel(x.surah,x.ayah,i===0)+'<small>سوره '+names[x.surah-1]+' · آیه '+fa(x.ayah)+'</small><div class="arabic" id="arabic-'+x.surah+'-'+x.ayah+'">'+x.ar.trim().split(/\s+/).map((w,j)=>'<span class="qword" data-word="'+j+'">'+esc(w)+'</span>').join(' ')+'</div><div class="verseTools"><span class="muted">آیه '+fa(x.ayah)+'</span><button class="btn light" onclick="playAyah('+x.surah+','+x.ayah+')">▶ پخش آیه</button><button class="btn gold quranPauseBtn" data-surah="'+x.surah+'" data-ayah="'+x.ayah+'" onclick="toggleQuranPause('+x.surah+','+x.ayah+')">Ⅱ مکث</button><button class="btn meaningToggle" onclick="toggleMeaning(this)">معنی</button></div><div class="translation" id="meaning-'+x.surah+'-'+x.ayah+'">'+esc(x.fa)+'</div></div>').join('');
+  $('qcontent').innerHTML=currentJuzAyahs.map((x,i)=>'<div class="verse" id="verse-'+x.surah+'-'+x.ayah+'">'+quranBoundaryLabel(x.surah,x.ayah,i===0)+'<small>سوره '+names[x.surah-1]+' · آیه '+fa(x.ayah)+'</small><div class="arabic" id="arabic-'+x.surah+'-'+x.ayah+'">'+x.ar.trim().split(/\s+/).map((w,j)=>'<span class="qword" data-word="'+j+'">'+esc(w)+'</span>').join(' ')+'</div><div class="verseTools"><span class="muted">آیه '+fa(x.ayah)+'</span><button class="btn light" onclick="playAyah('+x.surah+','+x.ayah+')">▶ پخش آیه</button><button class="btn gold quranPauseBtn" data-surah="'+x.surah+'" data-ayah="'+x.ayah+'" onclick="toggleQuranPause('+x.surah+','+x.ayah+')">Ⅱ مکث</button><button class="btn meaningToggle" onclick="toggleMeaning(this)">معنی</button><button class="btn light noteAyahBtn" onclick="startAyahNote('+x.surah+','+x.ayah+')">☆ یادداشت</button></div><div class="translation" id="meaning-'+x.surah+'-'+x.ayah+'">'+esc(x.fa)+'</div></div>').join('');
   $('playJuzBtn').disabled=false;$('playSurahBtn').disabled=true;$('juzTranslationControl').hidden=false;juzTranslationVisible=false;document.querySelectorAll('#qcontent .translation').forEach(x=>x.hidden=true);$('juzMeaningBtn').textContent='نمایش ترجمه همه آیات';$('selectedJuzLabel').textContent='جزء '+fa(currentJuz)+' ▾';$('audioBar').style.display='flex';$('qstatus').textContent='جزء '+fa(currentJuz)+' آماده مطالعه و پخش است؛ آغاز از نخستین آیه همین جزء.';
   let first=$('verse-'+currentJuzAyahs[0].surah+'-'+currentJuzAyahs[0].ayah);if(first){document.querySelectorAll('.verse.current-reading').forEach(x=>x.classList.remove('current-reading'));first.classList.add('current-reading')}
   updateQuranInfo(currentSurah,currentAyah);if(save)saveQuranStudy(false);
@@ -848,7 +871,7 @@ function rakatReset(){rakatCancelSpeakTimers();rakatStopProximitySensor();rakatS
 
 </script>
 <!-- SAHROUD COUNTER shared analytics; activates after central API configuration and user consent -->
-<script>window.SAHROUD_COUNTER_CONFIG={appId:"tasbih",appName:"SAHROUD TASBIH",version:"1.0"};</script>
+<script>window.SAHROUD_COUNTER_CONFIG={appId:"tasbih",appName:"SAHROUD TASBIH",version:"1.1.0"};</script>
 <script src="https://sahroud.github.io/A/counter/config.js"></script>
 <script src="https://sahroud.github.io/A/counter/client.js" defer></script>
 <script>
@@ -881,5 +904,61 @@ let appRestoreDone=false;window.addEventListener('DOMContentLoaded',()=>{if(!app
 document.addEventListener('input',()=>saveAppState(),true);document.addEventListener('change',()=>saveAppState(),true);
 let appStateScrollTimer;window.addEventListener('scroll',()=>{clearTimeout(appStateScrollTimer);appStateScrollTimer=setTimeout(saveAppState,350)},{passive:true});
 window.addEventListener('pagehide',()=>{saveAppState();if(currentPage==='quran'&&$('quranReader').style.display!=='none'){saveQuranStudy(false);saveQuranPlaybackState()}if(currentPage==='nahj')saveNahjStudy(false)});
+
+/* Quran personal notes: locally stored with verse text and translation */
+let ayahNoteDraft=null,editingAyahNoteId=null;
+function readAyahNotes(){try{const a=JSON.parse(localStorage.getItem('sahroud_quran_notes_v1')||'[]');return Array.isArray(a)?a:[]}catch(e){return []}}
+function writeAyahNotes(list){try{localStorage.setItem('sahroud_quran_notes_v1',JSON.stringify(list));return true}catch(e){return false}}
+function startAyahNote(ch,ay){
+ const verse=$('verse-'+ch+'-'+ay);if(!verse)return;
+ const arabic=verse.querySelector('.arabic')?.innerText||'';
+ const translation=verse.querySelector('.translation')?.innerText||$('meaning-'+ch+'-'+ay)?.innerText||'';
+ ayahNoteDraft={surah:Number(ch),ayah:Number(ay),arabic,translation};
+ editingAyahNoteId=null;
+ page('notes');renderAyahNotes();
+ $('noteEditor').hidden=false;$('noteEditorTitle').textContent='ذخیره آیه '+fa(ay)+' از سوره '+names[ch-1];
+ $('noteVersePreview').innerHTML='<div class="noteArabic">'+esc(arabic)+'</div><div class="noteTranslation">'+esc(translation)+'</div>';
+ $('noteTitleInput').value='';$('noteDescriptionInput').value='';
+ $('noteTitleInput').focus();
+}
+function saveAyahNoteForm(){
+ if(!ayahNoteDraft)return;
+ const title=$('noteTitleInput').value.trim(),description=$('noteDescriptionInput').value.trim();
+ if(!title){$('noteTitleInput').focus();$('noteTitleInput').placeholder='لطفاً یک نام یا عنوان وارد کنید';return}
+ let list=readAyahNotes(),id=editingAyahNoteId||('n'+Date.now());
+ const old=list.find(x=>x.id===id);
+ const item={id,title,description,surah:ayahNoteDraft.surah,ayah:ayahNoteDraft.ayah,arabic:ayahNoteDraft.arabic,translation:ayahNoteDraft.translation,createdAt:old?.createdAt||Date.now(),updatedAt:Date.now()};
+ list=old?list.map(x=>x.id===id?item:x):[item,...list];
+ if(!writeAyahNotes(list)){alert('ذخیره یادداشت ممکن نشد؛ فضای ذخیره‌سازی مرورگر را بررسی کنید.');return}
+ ayahNoteDraft=null;editingAyahNoteId=null;$('noteEditor').hidden=true;renderAyahNotes();
+}
+function cancelAyahNote(){ayahNoteDraft=null;editingAyahNoteId=null;$('noteEditor').hidden=true}
+function openAyahNotes(){page('notes');renderAyahNotes()}
+function renderAyahNotes(){
+ const box=$('notesList');if(!box)return;const list=readAyahNotes();
+ if(!list.length){box.innerHTML='<div class="status" style="text-align:center;padding:22px">هنوز یادداشتی ذخیره نشده است. هنگام مطالعه قرآن، دکمه «یادداشت» کنار هر آیه را بزنید.</div>';return}
+ box.innerHTML='<h3 style="color:#214b35">یادداشت‌های ذخیره‌شده ('+fa(list.length)+')</h3>'+list.map(x=>'<article class="noteCard"><h3>'+esc(x.title)+'</h3><div class="noteMeta">سوره '+esc(names[Number(x.surah)-1]||'')+' · آیه '+fa(x.ayah)+'</div><div class="noteArabic">'+esc(x.arabic||'')+'</div><div class="noteTranslation">'+esc(x.translation||'')+'</div>'+(x.description?'<div class="noteDescription">'+esc(x.description)+'</div>':'')+'<div class="actions"><button class="btn gold" onclick="openAyahNote('+JSON.stringify(x.id)+')">رفتن به آیه</button><button class="btn light" onclick="editAyahNote('+JSON.stringify(x.id)+')">ویرایش توضیح</button><button class="btn light" onclick="deleteAyahNote('+JSON.stringify(x.id)+')">حذف</button></div></article>').join('');
+}
+function editAyahNote(id){
+ const x=readAyahNotes().find(n=>n.id===id);if(!x)return;
+ ayahNoteDraft={surah:x.surah,ayah:x.ayah,arabic:x.arabic,translation:x.translation};editingAyahNoteId=id;
+ $('noteEditor').hidden=false;$('noteEditorTitle').textContent='ویرایش یادداشت';
+ $('noteVersePreview').innerHTML='<div class="noteArabic">'+esc(x.arabic||'')+'</div><div class="noteTranslation">'+esc(x.translation||'')+'</div>';
+ $('noteTitleInput').value=x.title||'';$('noteDescriptionInput').value=x.description||'';
+ $('noteEditor').scrollIntoView({behavior:'smooth',block:'start'});
+}
+function deleteAyahNote(id){
+ if(!confirm('این یادداشت حذف شود؟'))return;
+ writeAyahNotes(readAyahNotes().filter(x=>x.id!==id));renderAyahNotes();
+}
+async function openAyahNote(id){
+ const x=readAyahNotes().find(n=>n.id===id);if(!x)return;
+ page('quran');$('quranStart').style.display='none';$('quranReader').style.display='block';
+ $('quranReader').dataset.mode='text';stopAudio();currentStudyMode='surah';currentSurah=Number(x.surah);currentAyah=Number(x.ayah);$('surah').value=currentSurah;
+ await showSurah(currentSurah);
+ const v=$('verse-'+x.surah+'-'+x.ayah);if(v){document.querySelectorAll('.verse.current-reading').forEach(e=>e.classList.remove('current-reading'));v.classList.add('current-reading');const m=v.querySelector('.translation');if(m)m.classList.add('show');ignoreStudyScrollUntil=Date.now()+1400;v.scrollIntoView({behavior:'smooth',block:'start'});}
+ saveQuranStudy(false);saveAppState();
+}
+
 </script>
 </body></html>
