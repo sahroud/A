@@ -919,14 +919,14 @@ async function chooseSurah(n){
  $('surahListPanel').hidden=true;$('juzListPanel').hidden=true;$('quranStart').style.display='none';$('quranReader').style.display='block';
  $('qstatus').textContent='در حال یافتن صفحه آغاز سوره…';
  await loadSurahAyahMeta(Number(n));const meta=quranAyahMeta[Number(n)+':1'];
- if(meta&&meta.page){currentMushafPage=Number(meta.page);await loadMushafPage(currentMushafPage)}
+ if(meta&&meta.page){currentMushafPage=Number(meta.page);await loadMushafPage(currentMushafPage);openLoadedAyah(Number(n),1)}
  else{await showSurah(Number(n));currentStudyMode='surah';currentAyah=1;saveQuranStudy(false)}
 }
 async function chooseJuz(n){
  $('juzSelect').value=n;$('selectedJuzLabel').textContent='جزء '+fa(n)+' ▾';
  $('juzListPanel').hidden=true;$('surahListPanel').hidden=true;$('quranStart').style.display='none';$('quranReader').style.display='block';
  $('qstatus').textContent='در حال یافتن صفحه آغاز جزء…';
- try{const data=await getJuzData(Number(n));if(!data.length)throw Error('جزء خالی است');const first=data[0],meta=quranAyahMeta[first.surah+':'+first.ayah];currentJuz=Number(n);if(meta&&meta.page){await loadMushafPage(Number(meta.page))}else{await loadJuz(Number(n));}}
+ try{const data=await getJuzData(Number(n));if(!data.length)throw Error('جزء خالی است');const first=data[0],meta=quranAyahMeta[first.surah+':'+first.ayah];currentJuz=Number(n);if(meta&&meta.page){await loadMushafPage(Number(meta.page));openLoadedAyah(first.surah,first.ayah);currentJuz=Number(n);$('selectedJuzLabel').textContent='جزء '+fa(n)+' ▾'}else{await loadJuz(Number(n));}}
  catch(e){$('qstatus').textContent='بارگذاری جزء ناموفق بود: '+e.message}
 }
 
