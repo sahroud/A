@@ -937,7 +937,7 @@ function openAyahNotes(){page('notes');renderAyahNotes()}
 function renderAyahNotes(){
  const box=$('notesList');if(!box)return;const list=readAyahNotes();
  if(!list.length){box.innerHTML='<div class="status" style="text-align:center;padding:22px">هنوز یادداشتی ذخیره نشده است. هنگام مطالعه قرآن، دکمه «یادداشت» کنار هر آیه را بزنید.</div>';return}
- box.innerHTML='<h3 style="color:#214b35">یادداشت‌های ذخیره‌شده ('+fa(list.length)+')</h3>'+list.map(x=>'<article class="noteCard"><h3>'+esc(x.title)+'</h3><div class="noteMeta">سوره '+esc(names[Number(x.surah)-1]||'')+' · آیه '+fa(x.ayah)+'</div><div class="noteArabic">'+esc(x.arabic||'')+'</div><div class="noteTranslation">'+esc(x.translation||'')+'</div>'+(x.description?'<div class="noteDescription">'+esc(x.description)+'</div>':'')+'<div class="actions"><button class="btn gold" onclick="openAyahNote('+JSON.stringify(x.id)+')">رفتن به آیه</button><button class="btn light" onclick="editAyahNote('+JSON.stringify(x.id)+')">ویرایش توضیح</button><button class="btn light" onclick="deleteAyahNote('+JSON.stringify(x.id)+')">حذف</button></div></article>').join('');
+ box.innerHTML='<h3 style="color:#214b35">یادداشت‌های ذخیره‌شده ('+fa(list.length)+')</h3>'+list.map(x=>{const safeId=encodeURIComponent(String(x.id));return '<article class="noteCard"><h3>'+esc(x.title)+'</h3><div class="noteMeta">سوره '+esc(names[Number(x.surah)-1]||'')+' · آیه '+fa(x.ayah)+'</div><div class="noteArabic">'+esc(x.arabic||'')+'</div><div class="noteTranslation">'+esc(x.translation||'')+'</div>'+(x.description?'<div class="noteDescription">'+esc(x.description)+'</div>':'')+'<div class="actions"><button type="button" class="btn gold" onclick="openAyahNote(decodeURIComponent(\''+safeId+'\'))">رفتن به آیه</button><button type="button" class="btn light" onclick="editAyahNote(decodeURIComponent(\''+safeId+'\'))">ویرایش توضیح</button><button type="button" class="btn light" onclick="deleteAyahNote(decodeURIComponent(\''+safeId+'\'))">حذف</button></div></article>'}).join('');
 }
 function editAyahNote(id){
  const x=readAyahNotes().find(n=>n.id===id);if(!x)return;
@@ -948,16 +948,39 @@ function editAyahNote(id){
  $('noteEditor').scrollIntoView({behavior:'smooth',block:'start'});
 }
 function deleteAyahNote(id){
- if(!confirm('این یادداشت حذف شود؟'))return;
- writeAyahNotes(readAyahNotes().filter(x=>x.id!==id));renderAyahNotes();
+ const list=readAyahNotes(),next=list.filter(x=>String(x.id)!==String(id));
+ if(next.length===list.length)return;
+ if(!confirm('یادداشت «'+(list.find(x=>String(x.id)===String(id))?.title||'')+'» حذف شود؟'))return;
+ if(!writeAyahNotes(next)){alert('حذف یادداشت ذخیره نشد؛ فضای ذخیره‌سازی مرورگر را بررسی کنید.');return}
+ if(editingAyahNoteId&&String(editingAyahNoteId)===String(id))cancelAyahNote();
+ renderAyahNotes();
 }
 async function openAyahNote(id){
- const x=readAyahNotes().find(n=>n.id===id);if(!x)return;
- window.__openNoteTarget=true;page('quran');window.__openNoteTarget=false;$('quranStart').style.display='none';$('quranReader').style.display='block';
- $('quranReader').dataset.mode='text';stopAudio();currentStudyMode='surah';currentSurah=Number(x.surah);currentAyah=Number(x.ayah);$('surah').value=currentSurah;
- await showSurah(currentSurah);
- const v=$('verse-'+x.surah+'-'+x.ayah);if(v){document.querySelectorAll('.verse.current-reading').forEach(e=>e.classList.remove('current-reading'));v.classList.add('current-reading');const m=v.querySelector('.translation');if(m)m.classList.add('show');ignoreStudyScrollUntil=Date.now()+1400;v.scrollIntoView({behavior:'smooth',block:'start'});}
- saveQuranStudy(false);saveAppState();
+ const x=readAyahNotes().find(n=>String(n.id)===String(id));if(!x)return;
+ try{
+  window.__openNoteTarget=true;page('quran');window.__openNoteTarget=false;
+  $('quranStart').style.display='none';$('quranReader').style.display='block';$('quranReader').dataset.mode='text';
+  stopAudio();currentStudyMode='surah';currentSurah=Number(x.surah);$('surah').value=currentSurah;
+  $('audioBar').style.display='flex';
+  await showSurah(currentSurah);
+  currentSurah=Number(x.surah);currentAyah=Number(x.ayah);currentStudyMode='surah';
+  const v=$('verse-'+currentSurah+'-'+currentAyah);
+  if(!v)throw new Error('آیه موردنظر در متن سوره پیدا نشد.');
+  document.querySelectorAll('.verse.current-reading,.verse.audio-reading').forEach(e=>e.classList.remove('current-reading','audio-reading'));
+  v.classList.add('current-reading');
+  const m=v.querySelector('.translation');if(m)m.classList.add('show');
+  const meaningBtn=v.querySelector('.meaningToggle');if(meaningBtn){meaningBtn.textContent='بستن معنی';meaningBtn.setAttribute('aria-expanded','true')}
+  updateQuranInfo(currentSurah,currentAyah);
+  $('selectedSurahLabel').textContent='سوره '+fa(currentSurah)+' · '+names[currentSurah-1]+' ▾';
+  $('qstatus').textContent='آیه انتخاب‌شده از یادداشت‌ها باز شد؛ همه امکانات مطالعه و تلاوت قرآن در دسترس است.';
+  ignoreStudyScrollUntil=Date.now()+1800;
+  localStorage.setItem('sahroud_study_quran',JSON.stringify({mode:'surah',juz:currentJuz,surah:currentSurah,ayah:currentAyah,savedAt:Date.now()}));
+  v.scrollIntoView({behavior:'smooth',block:'start'});
+  saveAppState();
+ }catch(err){
+  window.__openNoteTarget=false;
+  $('qstatus').textContent='بازکردن آیه ناموفق بود: '+err.message;
+ }
 }
 
 </script>
