@@ -940,7 +940,7 @@ function renderAyahNotes(){
  box.innerHTML='<h3 style="color:#214b35">یادداشت‌های ذخیره‌شده ('+fa(list.length)+')</h3>'+list.map(x=>{const safeId=encodeURIComponent(String(x.id));return '<article class="noteCard"><h3>'+esc(x.title)+'</h3><div class="noteMeta">سوره '+esc(names[Number(x.surah)-1]||'')+' · آیه '+fa(x.ayah)+'</div><div class="noteArabic">'+esc(x.arabic||'')+'</div><div class="noteTranslation">'+esc(x.translation||'')+'</div>'+(x.description?'<div class="noteDescription">'+esc(x.description)+'</div>':'')+'<div class="actions"><button type="button" class="btn gold" onclick="openAyahNote(decodeURIComponent(\''+safeId+'\'))">رفتن به آیه</button><button type="button" class="btn light" onclick="editAyahNote(decodeURIComponent(\''+safeId+'\'))">ویرایش توضیح</button><button type="button" class="btn light" onclick="deleteAyahNote(decodeURIComponent(\''+safeId+'\'))">حذف</button></div></article>'}).join('');
 }
 function editAyahNote(id){
- const x=readAyahNotes().find(n=>n.id===id);if(!x)return;
+ const x=readAyahNotes().find(n=>String(n.id)===String(id));if(!x)return;
  ayahNoteDraft={surah:x.surah,ayah:x.ayah,arabic:x.arabic,translation:x.translation};editingAyahNoteId=id;
  $('noteEditor').hidden=false;$('noteEditorTitle').textContent='ویرایش یادداشت';
  $('noteVersePreview').innerHTML='<div class="noteArabic">'+esc(x.arabic||'')+'</div><div class="noteTranslation">'+esc(x.translation||'')+'</div>';
