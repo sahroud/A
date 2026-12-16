@@ -912,6 +912,24 @@ function openLoadedAyah(ch,ay){const v=$('verse-'+ch+'-'+ay);if(!v)return;docume
 function saveQuranStudy(showMsg=false){const v=document.querySelector('.verse.current-reading')||document.querySelector('#qcontent .verse');if(!v)return;const z=v.id.split('-');currentSurah=Number(z[1]);currentAyah=Number(z[2]);const meta=quranAyahMeta[currentSurah+':'+currentAyah];const p=Number(meta?.page)||currentMushafPage||1;localStorage.setItem('sahroud_study_quran',JSON.stringify({mode:currentStudyMode==='page'?'page':currentStudyMode,juz:currentJuz,surah:currentSurah,ayah:currentAyah,page:p,savedAt:Date.now()}));updateQuranInfo(currentSurah,currentAyah);if(showMsg)$('qstatus').textContent='آخرین محل مطالعه ذخیره شد.'}
 function attachMushafSwipe(){const el=$('qcontent');if(!el||el.dataset.swipeReady)return;el.dataset.swipeReady='1';el.addEventListener('touchstart',e=>{if(e.touches.length===1)mushafTouchStart={x:e.touches[0].clientX,y:e.touches[0].clientY}},{passive:true});el.addEventListener('touchend',e=>{if(!mushafTouchStart)return;const dx=e.changedTouches[0].clientX-mushafTouchStart.x,dy=e.changedTouches[0].clientY-mushafTouchStart.y;mushafTouchStart=null;if(Math.abs(dx)>65&&Math.abs(dx)>Math.abs(dy)*1.25){changeMushafPage(dx<0?1:-1)}},{passive:true})}
 
+
+/* Route all Quran selections through the canonical Uthmani page layout */
+async function chooseSurah(n){
+ $('surah').value=n;$('selectedSurahLabel').textContent='سوره '+fa(n)+' · '+names[n-1]+' ▾';
+ $('surahListPanel').hidden=true;$('juzListPanel').hidden=true;$('quranStart').style.display='none';$('quranReader').style.display='block';
+ $('qstatus').textContent='در حال یافتن صفحه آغاز سوره…';
+ await loadSurahAyahMeta(Number(n));const meta=quranAyahMeta[Number(n)+':1'];
+ if(meta&&meta.page){currentMushafPage=Number(meta.page);await loadMushafPage(currentMushafPage)}
+ else{await showSurah(Number(n));currentStudyMode='surah';currentAyah=1;saveQuranStudy(false)}
+}
+async function chooseJuz(n){
+ $('juzSelect').value=n;$('selectedJuzLabel').textContent='جزء '+fa(n)+' ▾';
+ $('juzListPanel').hidden=true;$('surahListPanel').hidden=true;$('quranStart').style.display='none';$('quranReader').style.display='block';
+ $('qstatus').textContent='در حال یافتن صفحه آغاز جزء…';
+ try{const data=await getJuzData(Number(n));if(!data.length)throw Error('جزء خالی است');const first=data[0],meta=quranAyahMeta[first.surah+':'+first.ayah];currentJuz=Number(n);if(meta&&meta.page){await loadMushafPage(Number(meta.page))}else{await loadJuz(Number(n));}}
+ catch(e){$('qstatus').textContent='بارگذاری جزء ناموفق بود: '+e.message}
+}
+
 </script>
 <!-- SAHROUD COUNTER shared analytics; activates after central API configuration and user consent -->
 <script>window.SAHROUD_COUNTER_CONFIG={appId:"tasbih",appName:"SAHROUD TASBIH",version:"1.1.0"};</script>
