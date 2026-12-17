@@ -19,7 +19,7 @@
 <h2>خلاصه عملکرد</h2>
 <div class="grid">
 <div class="stat"><small>کل رویدادها در بازه</small><strong id="events">—</strong></div>
-<div class="stat"><small>کاربران یکتای ناشناس</small><strong id="visitors">—</strong></div>
+<div class="stat"><small>کاربران یکتا (شناسه مستعار)</small><strong id="visitors">—</strong></div>
 <div class="stat"><small>رویدادهای امروز</small><strong id="today">—</strong></div>
 <div class="stat"><small>رویدادهای ۳۰ روزه</small><strong id="month">—</strong></div>
 </div>
@@ -29,7 +29,7 @@
 <section class="card"><h2>شهرها و کشورها</h2><div class="tablewrap"><table><thead><tr><th>مکان</th><th>رویداد</th><th>کاربر یکتا</th></tr></thead><tbody id="cities"><tr><td colspan="3">هنوز داده‌ای دریافت نشده است.</td></tr></tbody></table></div></section>
 </div>
 <section class="card"><h2>روند روزانه استفاده</h2><div id="daily" class="muted">هنوز داده‌ای دریافت نشده است.</div></section>
-<section class="card"><h2>حریم خصوصی و دقت آمار</h2><p class="muted">مکان فقط از فراداده اتصال اینترنت در لبه سرور (شهر و کشور) استخراج می‌شود. GPS درخواست نمی‌شود. آدرس IP خام در جدول آمار ذخیره نمی‌شود؛ شناسه تصادفی کاربر با کلید محرمانه به هش تبدیل می‌شود. مکان ممکن است به‌علت VPN، اپراتور یا پایگاه داده IP اشتباه یا نامشخص باشد. کاربر در هر نرم‌افزار می‌تواند آمارگیری را نپذیرد و همچنان از آن استفاده کند.</p></section>
+<section class="card"><h2>حریم خصوصی و دقت آمار</h2><p class="muted">مکان فقط از فراداده اتصال اینترنت در لبه سرور (شهر و کشور) استخراج می‌شود. GPS درخواست نمی‌شود. آدرس IP خام در جدول آمار ذخیره نمی‌شود؛ شناسه تصادفی و مستعار هر کاربر با کلید محرمانه به هش تبدیل می‌شود؛ بنابراین این شناسه ناشناسِ مطلق نیست و فقط برای محاسبه کاربران یکتا به‌کار می‌رود. مکان ممکن است به‌علت VPN، اپراتور یا پایگاه داده IP اشتباه یا نامشخص باشد. کاربر در هر نرم‌افزار می‌تواند آمارگیری را نپذیرد و همچنان از آن استفاده کند.</p></section>
 </main>
 <script>
 const $=id=>document.getElementById(id),fmt=n=>Number(n||0).toLocaleString('fa-IR');
